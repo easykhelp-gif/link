@@ -1,5 +1,13 @@
 [
   {
+    "id": "hotnews_th_2a9e2433",
+    "date": "2026-11-28",
+    "ts": 1795856030000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/16/PYH2026091618440005300_P2.jpg",
+    "title": "คนงาน POSCO โหวตรับข้อเสนอค่าจ้างหลังเจรจา 5 เดือน",
+    "link": "https://en.yna.co.kr/view/AEN20261128001800320"
+  },
+  {
     "id": "hotnews_th_d9b3577e",
     "date": "2026-11-28",
     "ts": 1795849756000,
@@ -8,12 +16,60 @@
     "link": "https://www.koreaherald.com/article/10952493"
   },
   {
+    "id": "hotnews_th_a664fcc4",
+    "date": "2026-11-28",
+    "ts": 1795849200000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a2c3738258204adc84cb8079d04fd9b2_T1.jpg",
+    "title": "อัพกูจองโรเดโอ: จากย่านคนรวยสู่แหล่งวัยรุ่น",
+    "link": "https://www.koreaherald.com/article/10950724"
+  },
+  {
+    "id": "hotnews_th_abd59607",
+    "date": "2026-11-28",
+    "ts": 1795849200000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.c058ff0d853e449ea1a6c67f9438d1fc_T1.jpg",
+    "title": "ประกาศผลของที่ระลึกเกาหลีสุดยอดเยี่ยมประจำปี",
+    "link": "https://www.koreaherald.com/article/10950714"
+  },
+  {
+    "id": "hotnews_th_1fb68128",
+    "date": "2026-11-28",
+    "ts": 1795849200000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.0db9310db7fa4562b9d536ab6377a1b8_T1.png",
+    "title": "ทำความรู้จักกับ กิม สาหร่ายแห้งยอดฮิตในเกาหลี",
+    "link": "https://www.koreaherald.com/article/10950316"
+  },
+  {
+    "id": "hotnews_th_d974d8eb",
+    "date": "2026-11-28",
+    "ts": 1795849200000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.250b2eeabfcd4610a93f3c18d5e3387b_T1.png",
+    "title": "สัมผัสรสชาติซัปโปโรที่ย่านซองซูในกรุงโซล",
+    "link": "https://www.koreaherald.com/article/10950179"
+  },
+  {
+    "id": "hotnews_th_498f2994",
+    "date": "2026-11-28",
+    "ts": 1795849200000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/news-p.v1.20261125.61daca339d634c6db93504d70970ff69_T1.jpg",
+    "title": "กระแส Hyrox ในเกาหลีใต้ เชื่อมความสัมพันธ์คนต่างวัย",
+    "link": "https://www.koreaherald.com/article/10949832"
+  },
+  {
     "id": "hotnews_th_daee3a90",
     "date": "2026-11-28",
     "ts": 1795847974000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128001552315_04_i_P2.jpg",
     "title": "อี แจมยอง มุ่งผลักดันเกาหลีใต้สู่ผู้นำด้าน AI ระดับโลก",
     "link": "https://en.yna.co.kr/view/AEN20261128001552315"
+  },
+  {
+    "id": "hotnews_th_44d242d9",
+    "date": "2026-11-28",
+    "ts": 1795844243000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/news-p.v1.20261128.31562ac85f3845c8aaa0ca9a8f86795b_T1.png",
+    "title": "ประธาน DL Group ถูกวิจารณ์สั่งเรียกพนักงานหลายร้อยคนเข้าออฟฟิศดึก",
+    "link": "https://www.koreaherald.com/article/10952461"
   },
   {
     "id": "hotnews_th_b0e80872",
@@ -32,6 +88,22 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205889"
   },
   {
+    "id": "hotnews_th_e0839268",
+    "date": "2026-11-28",
+    "ts": 1795842000000,
+    "image": "",
+    "title": "เหตุการณ์สำคัญในประวัติศาสตร์เกาหลีที่เกิดขึ้นในวันนี้",
+    "link": "https://en.yna.co.kr/view/AEN20261128000800315"
+  },
+  {
+    "id": "hotnews_th_40df7e04",
+    "date": "2026-11-28",
+    "ts": 1795841874000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261128015350_63_e.jpg",
+    "title": "อี ช-ย็อง เผยศูนย์ข้อมูล AI ใหญ่ที่สุดในเอเชียจะกระตุ้นการลงทุน",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205888"
+  },
+  {
     "id": "hotnews_th_cb597352",
     "date": "2026-11-28",
     "ts": 1795840685000,
@@ -46,6 +118,14 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128001400315_02_i_P2.jpg",
     "title": "ไปingร-อินเทอร์เน็ต โพสต์ ออฟฟิศ ถูกแฮกข้อมูลรั่วไหล",
     "link": "https://en.yna.co.kr/view/AEN20261128001400315"
+  },
+  {
+    "id": "hotnews_th_81381c66",
+    "date": "2026-11-28",
+    "ts": 1795831337000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/rcv.YNA.20261025.PYH2026102501120004200_T1.jpg",
+    "title": "หน่วยข่าวกรองเกาหลีใต้จับตาคิมจองอึนเยือนจีน",
+    "link": "https://www.koreaherald.com/article/10952401"
   },
   {
     "id": "hotnews_th_94624e79",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P2.jpg",
     "title": "สรุปข่าวเด่นเกาหลี: ซัมซุงปรับโครงสร้างชิปและศาลรธน.ชี้กฎหมายห้ามต่างชาติเล่นการเมืองขัดรธน.",
     "link": "https://en.yna.co.kr/view/AEN20261126011600315"
-  },
-  {
-    "id": "hotnews_th_81fa4d51",
-    "date": "2026-11-26",
-    "ts": 1795680530000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.df6125a68c734adcaadb180613ee768a_T1.jpeg",
-    "title": "คังยูจอง รมว.วัฒนธรรมคนใหม่ชี้ น้ำแข็งความสัมพันธ์จีนเริ่มละลาย",
-    "link": "https://www.koreaherald.com/article/10950866"
-  },
-  {
-    "id": "hotnews_th_c214328b",
-    "date": "2026-11-26",
-    "ts": 1795679966000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.0bd68d5d993c4d93b623d55f6f56cd74_T1.jpg",
-    "title": "งาน Gangnam Festival 2026 ผู้ร่วมงานพุ่ง ชาวต่างชาติช่วยกระตุ้นยอดใช้จ่าย",
-    "link": "https://www.koreaherald.com/article/10950844"
-  },
-  {
-    "id": "hotnews_th_f8bab13f",
-    "date": "2026-11-26",
-    "ts": 1795679709000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/26/AEN20261126010600315_01_i_P2.jpg",
-    "title": "เกาหลีใต้ชนะคดี ISDS กับครอบครัว Dayyani ของอิرانอย่างเป็นทางการ",
-    "link": "https://en.yna.co.kr/view/AEN20261126010600315"
-  },
-  {
-    "id": "hotnews_th_493825fb",
-    "date": "2026-11-26",
-    "ts": 1795677482000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112611370001300_P2.jpg",
-    "title": "ธนาคารกลางเกาหลีขึ้นดอกเบี้ยครั้งที่ 3 รับอานิสงส์ชิป AI",
-    "link": "https://en.yna.co.kr/view/AEN20261126009300320"
-  },
-  {
-    "id": "hotnews_th_5b27aa87",
-    "date": "2026-11-26",
-    "ts": 1795677267000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202610/261022041816_82_k.jpg",
-    "title": "ศาลตัดสินห้ามชาวต่างชาติทำกิจกรรมทางการเมืองขัดต่อรัฐธรรมนูญ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205846"
-  },
-  {
-    "id": "hotnews_th_72dfd887",
-    "date": "2026-11-26",
-    "ts": 1795675628000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261126035032_15_e.jpg",
-    "title": "ว่าที่รัฐมนตรีต่างประเทศเกาหลีใต้ชี้ความสำคัญสหรัฐและจีน",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205843"
-  },
-  {
-    "id": "hotnews_th_5103a920",
-    "date": "2026-11-26",
-    "ts": 1795674057000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.ebe3e817c77d47c98ce8a9ab936b0107_T1.jpg",
-    "title": "ความสำคัญของตลาดญี่ปุ่นต่อวงการ K-pop เปลี่ยนแปลงไปอย่างไร",
-    "link": "https://www.koreaherald.com/article/10950632"
-  },
-  {
-    "id": "hotnews_th_74eb4a3f",
-    "date": "2026-11-26",
-    "ts": 1795673853000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/26/AEN20261126007551315_02_i_P2.jpg",
-    "title": "ศาลรัฐธรรมนูญเกาหลีชี้กฎหมายห้ามชาวต่างชาติทำกิจกรรมทางการเมืองขัดรัฐธรรมนูญ",
-    "link": "https://en.yna.co.kr/view/AEN20261126007551315"
-  },
-  {
-    "id": "hotnews_th_51641388",
-    "date": "2026-11-26",
-    "ts": 1795673467000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202610/261022090610_61_k.jpg",
-    "title": "สสภาพอากาศอบอุ่นจะดำเนินต่อไปในวันศุกร์ก่อนจะหนาวเย็นลงช่วงสั้นๆ สัปดาห์นี้",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205841"
-  },
-  {
-    "id": "hotnews_th_d8369028",
-    "date": "2026-11-26",
-    "ts": 1795672933000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-a.v1.20261126.d591b272f38d4232aaa7cb3af456c2a1_T1.jpg",
-    "title": "คดีฆาตกรรมพ่อแม่ในเกาหลีใต้เพิ่มขึ้น จุดประเด็นถกเถียงบทลงโทษ",
-    "link": "https://www.koreaherald.com/article/10950540"
   }
 ]
