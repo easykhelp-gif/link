@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_75bf3af3",
+    "date": "2026-11-29",
+    "ts": 1795934500000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/15/PYH2026101516420031500_P2.jpg",
+    "title": "Kim Jong-un có thể thăm Trung Quốc vào đầu tháng sau",
+    "link": "https://en.yna.co.kr/view/AEN20261129001900315"
+  },
+  {
+    "id": "hotnews_vi_9409adc4",
+    "date": "2026-11-29",
+    "ts": 1795934183000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.76db74f040ef4e2d9f3288cc4c538324_T1.jpg",
+    "title": "Enhypen biểu diễn chính tại lễ hội Mad Cool ở Tây Ban Nha",
+    "link": "https://www.koreaherald.com/article/10952900"
+  },
+  {
+    "id": "hotnews_vi_9b0594ff",
+    "date": "2026-11-29",
+    "ts": 1795932368000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261127.PYH2026112702820001300_T1.jpg",
+    "title": "Các tập đoàn tài chính lớn tăng quỹ bình ổn chứng khoán",
+    "link": "https://www.koreaherald.com/article/10952883"
+  },
+  {
+    "id": "hotnews_vi_04552013",
+    "date": "2026-11-29",
+    "ts": 1795931945000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261129023620_97_e.jpg",
+    "title": "Tổng thống Lee phê chuẩn bổ nhiệm Lee Yong-cheol",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205896"
+  },
+  {
+    "id": "hotnews_vi_65e5b064",
+    "date": "2026-11-29",
+    "ts": 1795930429000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-a.v1.20261129.733d939c7460440fb81c71a1c5c571de_T1.png",
+    "title": "Show sống còn thần tượng ảo K-pop dự kiến lên sóng 2028",
+    "link": "https://www.koreaherald.com/article/10952870"
+  },
+  {
+    "id": "hotnews_vi_92450c2e",
+    "date": "2026-11-29",
+    "ts": 1795928365000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.c1e3765766564261928b04d2a62223f3_T1.jpeg",
+    "title": "3 người Hàn Quốc bị trục xuất khỏi Indonesia vì tư vấn thẩm mỹ",
+    "link": "https://www.koreaherald.com/article/10952855"
+  },
+  {
+    "id": "hotnews_vi_83daa4b8",
+    "date": "2026-11-29",
+    "ts": 1795927350000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202603/260310115057_33_k.jpg",
+    "title": "Chính phủ ban hành hướng dẫn bảo vệ người làm việc ban đêm",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205893"
+  },
+  {
+    "id": "hotnews_vi_fe3ec6bf",
+    "date": "2026-11-29",
+    "ts": 1795923051000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.6bdf0f6ed72c4c57b224df7d3a29b627_T1.jpg",
+    "title": "Korea Eximbank tài trợ 700 tỷ won cho Doosan Enerbility",
+    "link": "https://www.koreaherald.com/article/10952829"
+  },
+  {
+    "id": "hotnews_vi_e3ba109c",
+    "date": "2026-11-29",
+    "ts": 1795922730000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PAP20261129015901009_T1.jpg",
+    "title": "Pochettino thua đậm trong trận sân nhà đầu tiên cùng Man United",
+    "link": "https://www.koreaherald.com/article/10952826"
+  },
+  {
+    "id": "hotnews_vi_75fb9002",
+    "date": "2026-11-29",
+    "ts": 1795921453000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PAP20261129018801009_T1.jpg",
+    "title": "Hơn 1.200 người di cư đến các đảo của Hy Lạp",
+    "link": "https://www.koreaherald.com/article/10952805"
+  },
+  {
     "id": "hotnews_vi_2a9e2433",
     "date": "2026-11-28",
     "ts": 1795856030000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/27/news-p.v1.20261127.eea43d89c8bd458ab95c384d1e5c2a4c_T1.jpg",
     "title": "Cựu lãnh đạo SC Bank dẫn dắt Hiệp hội Ngân hàng Hàn Quốc",
     "link": "https://www.koreaherald.com/article/10951896"
-  },
-  {
-    "id": "hotnews_vi_44a2d228",
-    "date": "2026-11-26",
-    "ts": 1795726814000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/26/AEN20261126007200320_01_i_P2.jpg",
-    "title": "Lợi nhuận ngân hàng Hàn Quốc tăng nhẹ nhờ thu nhập lãi",
-    "link": "https://en.yna.co.kr/view/AEN20261126007200320"
-  },
-  {
-    "id": "hotnews_vi_2955e13d",
-    "date": "2026-11-26",
-    "ts": 1795691766000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/26/AEN20261126011751315_01_i_P2.jpg",
-    "title": "Tổng thống Lee ca ngợi hệ thống tiền đặt cọc tàu cá Trung Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261126011751315"
-  },
-  {
-    "id": "hotnews_vi_510017e3",
-    "date": "2026-11-26",
-    "ts": 1795689671000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/11/26/85/PCM20261126000085004_P2.jpg",
-    "title": "Xin lệnh bắt giữ thủ khoa kỳ thi kế toán thuế gian lận bằng AI",
-    "link": "https://en.yna.co.kr/view/AEN20261126011900315"
-  },
-  {
-    "id": "hotnews_vi_5293f875",
-    "date": "2026-11-26",
-    "ts": 1795685993000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112602130005500_P2.jpg",
-    "title": "Công nhân KORAIL đình công tuân thủ quy định, 4 chuyến tàu hủy",
-    "link": "https://en.yna.co.kr/view/AEN20261126002452315"
-  },
-  {
-    "id": "hotnews_vi_97cee88f",
-    "date": "2026-11-26",
-    "ts": 1795684367000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261126032610_45_i.jpg",
-    "title": "Quốc hội thông qua mở rộng vùng hoạt động Cheonghae",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205853"
-  },
-  {
-    "id": "hotnews_vi_0f7eb04f",
-    "date": "2026-11-26",
-    "ts": 1795684115000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/rcv.YNA.20261126.PYH2026112613550001300_T1.jpg",
-    "title": "Phán quyết lịch sử thách thức lệnh cấm chính trị với người nước ngoài",
-    "link": "https://www.koreaherald.com/article/10950928"
-  },
-  {
-    "id": "hotnews_vi_4abcbab1",
-    "date": "2026-11-26",
-    "ts": 1795682738000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261126070642_88_e.jpg",
-    "title": "Ngân hàng BOK nâng lãi suất cơ bản lên 3,25%",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205852"
-  },
-  {
-    "id": "hotnews_vi_9577ffca",
-    "date": "2026-11-26",
-    "ts": 1795682219000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.6401a1756cf7402584f2be7edf9d8480_T1.jpg",
-    "title": "Hiểu đúng về K-pop trước khi đưa ra chỉ trích",
-    "link": "https://www.koreaherald.com/article/10950901"
-  },
-  {
-    "id": "hotnews_vi_e947c940",
-    "date": "2026-11-26",
-    "ts": 1795682210000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.49a66b86456c4145b906c0159ba53c55_T1.jpg",
-    "title": "Công ty mỹ phẩm APR mua lại thương hiệu Dr. Melaxin",
-    "link": "https://www.koreaherald.com/article/10950900"
-  },
-  {
-    "id": "hotnews_vi_e7795e8d",
-    "date": "2026-11-26",
-    "ts": 1795680586000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P2.jpg",
-    "title": "Tóm tắt tin tức Hàn Quốc ngày 26 tháng 11",
-    "link": "https://en.yna.co.kr/view/AEN20261126011600315"
   }
 ]
