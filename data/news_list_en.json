@@ -1,11 +1,115 @@
 [
   {
+    "id": "hotnews_en_8f276466",
+    "date": "2026-11-29",
+    "ts": 1795984140000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.0d77b67e2ef04e3c97dcd871a488125a_T1.jpg",
+    "title": "[Man-Ki Kim] Who speaks for a trillion-dollar Korea?",
+    "link": "https://www.koreaherald.com/article/10952992"
+  },
+  {
+    "id": "hotnews_en_c4857690",
+    "date": "2026-11-29",
+    "ts": 1795984140000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.dcbb958382f14c7885b50b387aef288b_T1.jpg",
+    "title": "[Lee Kyong-hee] Momentum for rebuilding inter-Korean relations",
+    "link": "https://www.koreaherald.com/article/10952991"
+  },
+  {
+    "id": "hotnews_en_a1452203",
+    "date": "2026-11-29",
+    "ts": 1795952145000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.4dfd270f02c147228b864d8ac48125d9_T1.png",
+    "title": "Iran reports explosions on tankers in the Strait of Hormuz",
+    "link": "https://www.koreaherald.com/article/10953046"
+  },
+  {
+    "id": "hotnews_en_2ed5d778",
+    "date": "2026-11-29",
+    "ts": 1795943624000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.d5a4cefb3dca4a509a24482ad1f999e7_T1.jpg",
+    "title": "Lee rejects alliance-autonomy divide after security reshuffle",
+    "link": "https://www.koreaherald.com/article/10953012"
+  },
+  {
+    "id": "hotnews_en_971db713",
+    "date": "2026-11-29",
+    "ts": 1795943255000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.6af4da22b6134a709fd910d5496a7a7c_T1.jpg",
+    "title": "Korea backs Hyundai AI project in W4.3tr growth fund approvals",
+    "link": "https://www.koreaherald.com/article/10953011"
+  },
+  {
+    "id": "hotnews_en_a0d46660",
+    "date": "2026-11-29",
+    "ts": 1795942759000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.6559be412634438caa7b24cee266db41_T1.jpg",
+    "title": "From worn-out boots to golf diplomacy: Lee's Sunday outing",
+    "link": "https://www.koreaherald.com/article/10953005"
+  },
+  {
+    "id": "hotnews_en_3c0d50f6",
+    "date": "2026-11-29",
+    "ts": 1795941946000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002351315_03_i_P2.jpg",
+    "title": "Lee says difficult to predict N. Korea-China summit",
+    "link": "https://en.yna.co.kr/view/AEN20261129002351315"
+  },
+  {
+    "id": "hotnews_en_a99275ae",
+    "date": "2026-11-29",
+    "ts": 1795941262000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PYH2026112902820001300_T1.jpg",
+    "title": "Snow glows white on Mudeungsan",
+    "link": "https://www.koreaherald.com/article/10952999"
+  },
+  {
+    "id": "hotnews_en_a480eab9",
+    "date": "2026-11-29",
+    "ts": 1795940869000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.9b0168b5eefa456ab19c49164f182ddc_T1.png",
+    "title": "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles",
+    "link": "https://www.koreaherald.com/article/10952994"
+  },
+  {
+    "id": "hotnews_en_e999086f",
+    "date": "2026-11-29",
+    "ts": 1795939791000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.8d496661a96946da90130f7d2ee900ab_T1.jpg",
+    "title": "Nonsan film set recreates 1930s Gyeongseong for spy drama '100 Days of Deception'",
+    "link": "https://www.koreaherald.com/article/10952986"
+  },
+  {
+    "id": "hotnews_en_82cccae2",
+    "date": "2026-11-29",
+    "ts": 1795939476000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002200315_01_i_P2.jpg",
+    "title": "Landers sign Japanese pitcher Iwashita as Asian quota player for 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261129002200315"
+  },
+  {
+    "id": "hotnews_en_2ad13631",
+    "date": "2026-11-29",
+    "ts": 1795937243000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129002000320_01_i_P2.jpg",
+    "title": "Lee approves appointment of justice minister",
+    "link": "https://en.yna.co.kr/view/AEN20261129002000320"
+  },
+  {
     "id": "hotnews_en_69bb2648",
     "date": "2026-11-29",
     "ts": 1795936617000,
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261126.23c6f2b0dcae4f898ecf117949470396_T1.jpg",
     "title": "[Global Finance Awards] Toss brings face payments into mainstream as digital finance push widens",
     "link": "https://www.koreaherald.com/article/10952941"
+  },
+  {
+    "id": "hotnews_en_63d755c7",
+    "date": "2026-11-29",
+    "ts": 1795936551000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261126.46a4e9cee2914b859b1b07608239e6e2_T1.jpg",
+    "title": "[Global Finance Awards] Mirae Asset Global Investments expands footprint while investing in future generations",
+    "link": "https://www.koreaherald.com/article/10952939"
   },
   {
     "id": "hotnews_en_75bf3af3",
@@ -192,6 +296,14 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205891"
   },
   {
+    "id": "hotnews_en_4b8a0c64",
+    "date": "2026-11-29",
+    "ts": 1795923393000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/201304/130404_kw_52.jpg",
+    "title": "Kyodo News: Signs Emerge of Possible Kim Jong-un Visit to China",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205890"
+  },
+  {
     "id": "hotnews_en_fe3ec6bf",
     "date": "2026-11-29",
     "ts": 1795923051000,
@@ -214,6 +326,14 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.c6d968d56df5497ea367034544d6ddbe_T1.png",
     "title": "Schalke suffers 8-1 defeat to Paderborn as Hwang comes off bench",
     "link": "https://www.koreaherald.com/article/10952825"
+  },
+  {
+    "id": "hotnews_en_c31b9acd",
+    "date": "2026-11-29",
+    "ts": 1795922123000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129000700320_01_i_P2.jpg",
+    "title": "Financial firms to discuss expanding stock stabilization fund",
+    "link": "https://en.yna.co.kr/view/AEN20261129000700320"
   },
   {
     "id": "hotnews_en_b246f7ae",
@@ -278,125 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261127.PRU20261127256001009_T1.jpg",
     "title": "Hackers breach US Air Force flagship Cloud One computing platform",
     "link": "https://www.koreaherald.com/article/10952806"
-  },
-  {
-    "id": "hotnews_en_75fb9002",
-    "date": "2026-11-29",
-    "ts": 1795921453000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PAP20261129018801009_T1.jpg",
-    "title": "Over 1,200 migrants reach Greek islands",
-    "link": "https://www.koreaherald.com/article/10952805"
-  },
-  {
-    "id": "hotnews_en_a434ab15",
-    "date": "2026-11-29",
-    "ts": 1795921274000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.383bfe6d271b444997bf08be6c981553_T1.png",
-    "title": "Anthony Kim says vision in right eye is at 40 percent, expects 3-4 more years in golf",
-    "link": "https://www.koreaherald.com/article/10952802"
-  },
-  {
-    "id": "hotnews_en_9e782ae7",
-    "date": "2026-11-29",
-    "ts": 1795921219000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/25/12/PCM20230825000012990_P2.jpg",
-    "title": "S. Korea's R&D spending up 6 pct on-year in 2025: report",
-    "link": "https://en.yna.co.kr/view/AEN20261127004600320"
-  },
-  {
-    "id": "hotnews_en_aba626ad",
-    "date": "2026-11-29",
-    "ts": 1795920673000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.912468390f994306b365dda93d87026d_T1.png",
-    "title": "Choi Min-jeong wins women's 1,000m gold at four straight short track events",
-    "link": "https://www.koreaherald.com/article/10952799"
-  },
-  {
-    "id": "hotnews_en_2bffc2a4",
-    "date": "2026-11-29",
-    "ts": 1795920117000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.aa4680360fc54faf9aab8ab5b524813a_T1.jpg",
-    "title": "What were this year's most-loved K-beauty items?",
-    "link": "https://www.koreaherald.com/article/10952796"
-  },
-  {
-    "id": "hotnews_en_2a9e2433",
-    "date": "2026-11-28",
-    "ts": 1795856030000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/16/PYH2026091618440005300_P2.jpg",
-    "title": "POSCO workers vote to accept pay deal",
-    "link": "https://en.yna.co.kr/view/AEN20261128001800320"
-  },
-  {
-    "id": "hotnews_en_d9b3577e",
-    "date": "2026-11-28",
-    "ts": 1795849756000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/rcv.YNA.20261124.PYH2026112401830001300_T1.jpg",
-    "title": "Global legal community raises alarm over push to impeach Korea's chief justice",
-    "link": "https://www.koreaherald.com/article/10952493"
-  },
-  {
-    "id": "hotnews_en_a664fcc4",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a2c3738258204adc84cb8079d04fd9b2_T1.jpg",
-    "title": "Apgujeong Rodeo, reinvented for a new generation",
-    "link": "https://www.koreaherald.com/article/10950724"
-  },
-  {
-    "id": "hotnews_en_abd59607",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.c058ff0d853e449ea1a6c67f9438d1fc_T1.jpg",
-    "title": "From royal bronzeware to doorbells: Korea’s best souvenirs revealed",
-    "link": "https://www.koreaherald.com/article/10950714"
-  },
-  {
-    "id": "hotnews_en_1fb68128",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.0db9310db7fa4562b9d536ab6377a1b8_T1.png",
-    "title": "A closer look at gim, a Korean pantry staple",
-    "link": "https://www.koreaherald.com/article/10950316"
-  },
-  {
-    "id": "hotnews_en_d974d8eb",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.250b2eeabfcd4610a93f3c18d5e3387b_T1.png",
-    "title": "A taste of Sapporo on a bitterly cold Seoul night",
-    "link": "https://www.koreaherald.com/article/10950179"
-  },
-  {
-    "id": "hotnews_en_498f2994",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.61daca339d634c6db93504d70970ff69_T1.jpg",
-    "title": "In Korea's Hyrox boom, the finish line means more when shared",
-    "link": "https://www.koreaherald.com/article/10949832"
-  },
-  {
-    "id": "hotnews_en_daee3a90",
-    "date": "2026-11-28",
-    "ts": 1795847974000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128001552315_04_i_P2.jpg",
-    "title": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
-    "link": "https://en.yna.co.kr/view/AEN20261128001552315"
-  },
-  {
-    "id": "hotnews_en_44d242d9",
-    "date": "2026-11-28",
-    "ts": 1795844243000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/news-p.v1.20261128.31562ac85f3845c8aaa0ca9a8f86795b_T1.png",
-    "title": "DL Group chairman draws criticism over late-night summons of hundreds of employees",
-    "link": "https://www.koreaherald.com/article/10952461"
-  },
-  {
-    "id": "hotnews_en_b0e80872",
-    "date": "2026-11-28",
-    "ts": 1795843213000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128000751315_03_i_P2.jpg",
-    "title": "Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit",
-    "link": "https://en.yna.co.kr/view/AEN20261128000751315"
   }
 ]
