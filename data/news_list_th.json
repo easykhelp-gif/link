@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_525b1511",
+    "date": "2026-12-02",
+    "ts": 1796181014000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.621ca2ab6e2b4ef88b35253cc5572abd_T1.jpg",
+    "title": "AIA Life Korea แต่งตั้ง Leo Ng เป็นซีอีโอคนใหม่",
+    "link": "https://www.koreaherald.com/article/10956613"
+  },
+  {
+    "id": "hotnews_th_4d575674",
+    "date": "2026-12-02",
+    "ts": 1796179906000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.0f941da48a164991a2a190ecccc35a2d_T1.jpg",
+    "title": "บริษัทแม่ Beauty of Joseon เปิดสาขาใหม่ในออสเตรเลีย",
+    "link": "https://www.koreaherald.com/article/10956602"
+  },
+  {
+    "id": "hotnews_th_7992c567",
+    "date": "2026-12-02",
+    "ts": 1796179580000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.32c99a55371a4f99b1c65774ad8ecfbf_T1.jpg",
+    "title": "หุ้นโซลปรับตัวขึ้นช่วงเช้าวันพุธตามตลาดวอลล์สตรีท",
+    "link": "https://www.koreaherald.com/article/10956600"
+  },
+  {
+    "id": "hotnews_th_776561df",
+    "date": "2026-12-02",
+    "ts": 1796178427000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/02/AEN20261202004800315_01_i_P2.jpg",
+    "title": "ประธานาธิบดีอีแจมยองสั่งสถานทูตดันวัฒนธรรมและธุรกิจเกาหลี",
+    "link": "https://en.yna.co.kr/view/AEN20261202004800315"
+  },
+  {
+    "id": "hotnews_th_b78b426e",
+    "date": "2026-12-02",
+    "ts": 1796178381000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/02/AEN20261202004900320_01_i_P2.jpg",
+    "title": "AMCHAM มอบรางวัลให้ 11 บริษัทและบุคคลส่งเสริมธุรกิจเกาหลี-สหรัฐฯ",
+    "link": "https://en.yna.co.kr/view/AEN20261202004900320"
+  },
+  {
+    "id": "hotnews_th_488ba3e9",
+    "date": "2026-12-02",
+    "ts": 1796177987000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.df2caed1826746ed883cdaf691d3e36c_T1.png",
+    "title": "คริส เอแวนส์ และ คริส เฮมส์เวิร์ธ เตรียมออกรายการ You Quiz on the Block",
+    "link": "https://www.koreaherald.com/article/10956490"
+  },
+  {
+    "id": "hotnews_th_2074e8ed",
+    "date": "2026-12-02",
+    "ts": 1796177688000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/rcv.YNA.20261202.PAP20261202049501009_T1.jpg",
+    "title": "ปารากวัยจับกุมอดีตสุภาพสตรีหมายเลขหนึ่งในคดีธนาคารล่ม",
+    "link": "https://www.koreaherald.com/article/10956464"
+  },
+  {
+    "id": "hotnews_th_d52e9337",
+    "date": "2026-12-02",
+    "ts": 1796177633000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.ffda4a63492849c6afedf41f51d2bd16_T1.jpg",
+    "title": "นักเรียนเกาหลีใต้ใช้ AI ปลอมใบรับแพทย์เพื่อโดดเรียน",
+    "link": "https://www.koreaherald.com/article/10956461"
+  },
+  {
+    "id": "hotnews_th_e77a28ac",
+    "date": "2026-12-02",
+    "ts": 1796174174000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120204050001300_P2.jpg",
+    "title": "พรรคการเมืองเกาหลีใต้บรรลุข้อตกลงงบประมาณปี 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261202003900315"
+  },
+  {
+    "id": "hotnews_th_47eaee1f",
+    "date": "2026-12-02",
+    "ts": 1796173960000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112007900001300_P2.jpg",
+    "title": "ธนาคารกลางเกาหลีคาดเงินเฟ้อพื้นฐานจ่อพุ่งราวร้อยละ 3",
+    "link": "https://en.yna.co.kr/view/AEN20261202003800320"
+  },
+  {
     "id": "hotnews_th_d564a3d7",
     "date": "2026-12-01",
     "ts": 1796093307000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PAP20261129018801009_T1.jpg",
     "title": "ผู้อพยพกว่า 1,200 คนเดินทางถึงเกาะต่างๆ ของกรีซ",
     "link": "https://www.koreaherald.com/article/10952805"
-  },
-  {
-    "id": "hotnews_th_2a9e2433",
-    "date": "2026-11-28",
-    "ts": 1795856030000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/16/PYH2026091618440005300_P2.jpg",
-    "title": "คนงาน POSCO โหวตรับข้อเสนอค่าจ้างหลังเจรจา 5 เดือน",
-    "link": "https://en.yna.co.kr/view/AEN20261128001800320"
-  },
-  {
-    "id": "hotnews_th_d9b3577e",
-    "date": "2026-11-28",
-    "ts": 1795849756000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/rcv.YNA.20261124.PYH2026112401830001300_T1.jpg",
-    "title": "สมาคมกฎหมายโลกกังวลแผนถอดถอนประธานศาลฎีกาเกาหลีใต้",
-    "link": "https://www.koreaherald.com/article/10952493"
-  },
-  {
-    "id": "hotnews_th_a664fcc4",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a2c3738258204adc84cb8079d04fd9b2_T1.jpg",
-    "title": "อัพกูจองโรเดโอ: จากย่านคนรวยสู่แหล่งวัยรุ่น",
-    "link": "https://www.koreaherald.com/article/10950724"
-  },
-  {
-    "id": "hotnews_th_abd59607",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.c058ff0d853e449ea1a6c67f9438d1fc_T1.jpg",
-    "title": "ประกาศผลของที่ระลึกเกาหลีสุดยอดเยี่ยมประจำปี",
-    "link": "https://www.koreaherald.com/article/10950714"
-  },
-  {
-    "id": "hotnews_th_1fb68128",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.0db9310db7fa4562b9d536ab6377a1b8_T1.png",
-    "title": "ทำความรู้จักกับ กิม สาหร่ายแห้งยอดฮิตในเกาหลี",
-    "link": "https://www.koreaherald.com/article/10950316"
-  },
-  {
-    "id": "hotnews_th_d974d8eb",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261125.250b2eeabfcd4610a93f3c18d5e3387b_T1.png",
-    "title": "สัมผัสรสชาติซัปโปโรที่ย่านซองซูในกรุงโซล",
-    "link": "https://www.koreaherald.com/article/10950179"
-  },
-  {
-    "id": "hotnews_th_498f2994",
-    "date": "2026-11-28",
-    "ts": 1795849200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/news-p.v1.20261125.61daca339d634c6db93504d70970ff69_T1.jpg",
-    "title": "กระแส Hyrox ในเกาหลีใต้ เชื่อมความสัมพันธ์คนต่างวัย",
-    "link": "https://www.koreaherald.com/article/10949832"
-  },
-  {
-    "id": "hotnews_th_daee3a90",
-    "date": "2026-11-28",
-    "ts": 1795847974000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128001552315_04_i_P2.jpg",
-    "title": "อี แจมยอง มุ่งผลักดันเกาหลีใต้สู่ผู้นำด้าน AI ระดับโลก",
-    "link": "https://en.yna.co.kr/view/AEN20261128001552315"
-  },
-  {
-    "id": "hotnews_th_44d242d9",
-    "date": "2026-11-28",
-    "ts": 1795844243000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/11/28/news-p.v1.20261128.31562ac85f3845c8aaa0ca9a8f86795b_T1.png",
-    "title": "ประธาน DL Group ถูกวิจารณ์สั่งเรียกพนักงานหลายร้อยคนเข้าออฟฟิศดึก",
-    "link": "https://www.koreaherald.com/article/10952461"
-  },
-  {
-    "id": "hotnews_th_b0e80872",
-    "date": "2026-11-28",
-    "ts": 1795843213000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/28/AEN20261128000751315_03_i_P2.jpg",
-    "title": "NIS ติดตามสถานการณ์ หลังมีกระแสข่าวคิมจองอึนอาจเยือนจีน",
-    "link": "https://en.yna.co.kr/view/AEN20261128000751315"
   }
 ]
