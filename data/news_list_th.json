@@ -1,5 +1,29 @@
 [
   {
+    "id": "hotnews_th_c3b28432",
+    "date": "2026-12-05",
+    "ts": 1796474311000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120503310004200_P2.jpg",
+    "title": "เกาหลีเหนือจัดงานครบรอบ 80 ปี สำนักข่าว KCNA",
+    "link": "https://en.yna.co.kr/view/AEN20261205002300315"
+  },
+  {
+    "id": "hotnews_th_2b6f7360",
+    "date": "2026-12-05",
+    "ts": 1796472389000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/05/AEN20261205000751320_01_i_P2.jpg",
+    "title": "เกาหลีใต้และกลุ่ม Mercosur เตรียมรื้อฟื้นเจรจา FTA",
+    "link": "https://en.yna.co.kr/view/AEN20261205000751320"
+  },
+  {
+    "id": "hotnews_th_152a1fd4",
+    "date": "2026-12-05",
+    "ts": 1796467349000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120503150001300_P2.jpg",
+    "title": "แทกู เอฟซี เลื่อนชั้นสู่ K League 1 สำเร็จ",
+    "link": "https://en.yna.co.kr/view/AEN20261205002200315"
+  },
+  {
     "id": "hotnews_th_74ec39d4",
     "date": "2026-12-05",
     "ts": 1796454018000,
@@ -48,12 +72,28 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206049"
   },
   {
+    "id": "hotnews_th_af426e17",
+    "date": "2026-12-05",
+    "ts": 1796451958000,
+    "image": "https://img.yna.co.kr/photo/etc/epa/2026/12/05/PEP20261205005001009_P2.jpg",
+    "title": "ทรัมป์เปรยความเป็นไปได้ในการพบกับผู้นำเกาหลีเหนือ",
+    "link": "https://en.yna.co.kr/view/AEN20261205000251315"
+  },
+  {
     "id": "hotnews_th_1a803d52",
     "date": "2026-12-05",
     "ts": 1796451705000,
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205030142_57_e.jpg",
     "title": "พรรคฝ่ายค้านเกาหลีวิจารณ์ผู้เสนอชื่อรัฐมนตรีมหาดไทย",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206048"
+  },
+  {
+    "id": "hotnews_th_58175818",
+    "date": "2026-12-05",
+    "ts": 1796449267000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/08/PYH2026110813430001300_P2.jpg",
+    "title": "ซัมซุง ไลออนส์ เสีย คริส แพดแดกส์ ซบทีมเบสบอลญี่ปุ่น",
+    "link": "https://en.yna.co.kr/view/AEN20261205001700315"
   },
   {
     "id": "hotnews_th_c4f77148",
@@ -70,6 +110,38 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/05/news-p.v1.20261205.e82efec186c740cf8e0aaed1f6e4009a_T1.png",
     "title": "คาดเลือกตั้งประธานสบอลเกาหลีใต้เสร็จสิ้นภายในเดือนมิถุนายน 2027",
     "link": "https://www.koreaherald.com/article/10960069"
+  },
+  {
+    "id": "hotnews_th_c8fb1a3a",
+    "date": "2026-12-05",
+    "ts": 1796447875000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120501700001300_P2.jpg",
+    "title": "คาดเลือกตั้งประธานสมาคมฟุตบอลเกาหลีใต้ไม่เกินกลางปี 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261205001600315"
+  },
+  {
+    "id": "hotnews_th_e23b4e6f",
+    "date": "2026-12-05",
+    "ts": 1796447828000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205030208_61_e.jpg",
+    "title": "พรรค DP โจมตี สส. พรรค PPP ปมกล่าวหาผู้เสนอชื่อทำผิดกฎหมายเลือกตั้ง",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206045"
+  },
+  {
+    "id": "hotnews_th_a887ae77",
+    "date": "2026-12-05",
+    "ts": 1796446802000,
+    "image": "",
+    "title": "เหตุการณ์สำคัญในเกาหลีใต้ตามบันทึกประวัติศาสตร์วันนี้",
+    "link": "https://en.yna.co.kr/view/AEN20261205000600315"
+  },
+  {
+    "id": "hotnews_th_4eaeed35",
+    "date": "2026-12-05",
+    "ts": 1796446614000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205022319_78_e.jpg",
+    "title": "ทรัมป์ยืนยันเจตนาพบกับคิม จองอึน ผู้นำเกาหลีเหนือ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206044"
   },
   {
     "id": "hotnews_th_202a8647",
@@ -94,6 +166,14 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120411860001300_P2.jpg",
     "title": "ผู้พิพากษาหัวหน้าศาลทั่วประเทศคัดค้านการถอดถอน โช ฮีแด",
     "link": "https://en.yna.co.kr/view/AEN20261204009451320"
+  },
+  {
+    "id": "hotnews_th_b1d74165",
+    "date": "2026-12-04",
+    "ts": 1796379129000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204030516_75_e.jpg",
+    "title": "ผู้บริหารศาลเกาหลีคัดค้านการผลักดันถอดถอนประธานศาลสูงสุด",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206040"
   },
   {
     "id": "hotnews_th_c1fa59dc",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/03/AEN20261203006600315_02_i_P2.jpg",
     "title": "รัฐมนตรีช่วยต่างประเทศเกาหลีใต้เชื่อจีนไม่สนับสนุนนิวเคลียร์เกาหลีเหนือ",
     "link": "https://en.yna.co.kr/view/AEN20261203006600315"
-  },
-  {
-    "id": "hotnews_th_525b1511",
-    "date": "2026-12-02",
-    "ts": 1796181014000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.621ca2ab6e2b4ef88b35253cc5572abd_T1.jpg",
-    "title": "AIA Life Korea แต่งตั้ง Leo Ng เป็นซีอีโอคนใหม่",
-    "link": "https://www.koreaherald.com/article/10956613"
-  },
-  {
-    "id": "hotnews_th_4d575674",
-    "date": "2026-12-02",
-    "ts": 1796179906000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.0f941da48a164991a2a190ecccc35a2d_T1.jpg",
-    "title": "บริษัทแม่ Beauty of Joseon เปิดสาขาใหม่ในออสเตรเลีย",
-    "link": "https://www.koreaherald.com/article/10956602"
-  },
-  {
-    "id": "hotnews_th_7992c567",
-    "date": "2026-12-02",
-    "ts": 1796179580000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.32c99a55371a4f99b1c65774ad8ecfbf_T1.jpg",
-    "title": "หุ้นโซลปรับตัวขึ้นช่วงเช้าวันพุธตามตลาดวอลล์สตรีท",
-    "link": "https://www.koreaherald.com/article/10956600"
-  },
-  {
-    "id": "hotnews_th_776561df",
-    "date": "2026-12-02",
-    "ts": 1796178427000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/02/AEN20261202004800315_01_i_P2.jpg",
-    "title": "ประธานาธิบดีอีแจมยองสั่งสถานทูตดันวัฒนธรรมและธุรกิจเกาหลี",
-    "link": "https://en.yna.co.kr/view/AEN20261202004800315"
-  },
-  {
-    "id": "hotnews_th_b78b426e",
-    "date": "2026-12-02",
-    "ts": 1796178381000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/02/AEN20261202004900320_01_i_P2.jpg",
-    "title": "AMCHAM มอบรางวัลให้ 11 บริษัทและบุคคลส่งเสริมธุรกิจเกาหลี-สหรัฐฯ",
-    "link": "https://en.yna.co.kr/view/AEN20261202004900320"
-  },
-  {
-    "id": "hotnews_th_488ba3e9",
-    "date": "2026-12-02",
-    "ts": 1796177987000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.df2caed1826746ed883cdaf691d3e36c_T1.png",
-    "title": "คริส เอแวนส์ และ คริส เฮมส์เวิร์ธ เตรียมออกรายการ You Quiz on the Block",
-    "link": "https://www.koreaherald.com/article/10956490"
-  },
-  {
-    "id": "hotnews_th_2074e8ed",
-    "date": "2026-12-02",
-    "ts": 1796177688000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/rcv.YNA.20261202.PAP20261202049501009_T1.jpg",
-    "title": "ปารากวัยจับกุมอดีตสุภาพสตรีหมายเลขหนึ่งในคดีธนาคารล่ม",
-    "link": "https://www.koreaherald.com/article/10956464"
-  },
-  {
-    "id": "hotnews_th_d52e9337",
-    "date": "2026-12-02",
-    "ts": 1796177633000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.ffda4a63492849c6afedf41f51d2bd16_T1.jpg",
-    "title": "นักเรียนเกาหลีใต้ใช้ AI ปลอมใบรับแพทย์เพื่อโดดเรียน",
-    "link": "https://www.koreaherald.com/article/10956461"
-  },
-  {
-    "id": "hotnews_th_e77a28ac",
-    "date": "2026-12-02",
-    "ts": 1796174174000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120204050001300_P2.jpg",
-    "title": "พรรคการเมืองเกาหลีใต้บรรลุข้อตกลงงบประมาณปี 2027",
-    "link": "https://en.yna.co.kr/view/AEN20261202003900315"
-  },
-  {
-    "id": "hotnews_th_47eaee1f",
-    "date": "2026-12-02",
-    "ts": 1796173960000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112007900001300_P2.jpg",
-    "title": "ธนาคารกลางเกาหลีคาดเงินเฟ้อพื้นฐานจ่อพุ่งราวร้อยละ 3",
-    "link": "https://en.yna.co.kr/view/AEN20261202003800320"
   }
 ]
