@@ -392,6 +392,32 @@
     border: 1px solid rgba(255,255,255,0.25);
   }
 
+  /* 제목 아래 한 줄: 퇴직금 검색어 + 언어 바꾸기 */
+  .hero-terms { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 14px; font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.72); margin: 0 0 10px; }
+  .hero-terms a { color: #ffffff; opacity: 0.92; text-decoration: underline; text-underline-offset: 3px; }
+  .hero-terms .sep { opacity: 0.4; }
+  .hero-langs { display: inline-flex; gap: 6px; white-space: nowrap; }
+  /* 월급: 기본 1칸, 누르면 3칸 */
+  .salary-inputs-grid:not(.multi) .salary-input-row:nth-child(n+2),
+  .salary-inputs-grid:not(.multi) .month-tag { display: none; }
+  .salary-more { margin-top: 8px; background: none; border: none; padding: 4px 0; font-size: 12.5px; font-weight: 700; color: var(--blue-accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-align: left; font-family: "Inter", sans-serif; }
+  @media (max-width: 420px) {
+    .salary-inputs-grid.multi .salary-input-row { flex-direction: column; align-items: stretch; gap: 4px; }
+    .salary-inputs-grid.multi .salary-input-row span.month-tag { width: auto; }
+  }
+  /* 상여금: 접어 둠 */
+  .bonus-details summary { cursor: pointer; list-style: none; padding: 4px 0; font-size: 13px; font-weight: 700; color: var(--text-secondary); font-family: "Inter", sans-serif; }
+  .bonus-details summary::-webkit-details-marker { display: none; }
+  .bonus-details summary::before { content: "+ "; color: var(--blue-accent); font-weight: 800; }
+  .bonus-details[open] summary::before { content: "\2212  "; }
+  .bonus-details[open] summary { margin-bottom: 8px; }
+  /* 결과 아래: 다음에 볼 가이드 */
+  .next-guides { margin-top: 20px; text-align: left; }
+  .next-guides-title { font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+  .next-guide { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; margin-bottom: 8px; border-radius: 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); color: #ffffff; text-decoration: none; font-size: 13.5px; font-weight: 700; line-height: 1.4; }
+  .next-guide span { color: #93c5fd; flex-shrink: 0; }
+  .next-guides-all { display: inline-block; margin-top: 4px; font-size: 12.5px; font-weight: 700; color: #93c5fd; }
+
   .notice-card {
     background: #f8fafc;
     border: 1px solid var(--border-color);
@@ -443,7 +469,8 @@
   <div class="wrap">
     <div class="hero-badge">พระราชบัญญัติมาตรฐานแรงงาน มาตรา 34</div>
     <h1>โปรแกรมคำนวณเงินชดเชยเกาหลี</h1>
-    <p>สิทธิตามกฎหมายที่ได้รับการคุ้มครองสำหรับแรงงานทุกคนที่ทำงานต่อเนื่อง 1 ปีขึ้นไปในเกาหลีใต้</p>
+    <div class="hero-terms"><span>เงินชดเชย (퇴직금)</span><span class="hero-langs"><a href="/link/severance-calculator.html" lang="en" hreflang="en">English</a><span class="sep">·</span><a href="/link/vi/severance-calculator.html" lang="vi" hreflang="vi">Tiếng Việt</a></span></div>
+    <p>ทำงานที่เดียวกันครบ 1 ปี สัปดาห์ละ 15 ชั่วโมงขึ้นไป? คุณมีสิทธิ์ได้รับเงินชดเชย แม้ไม่มีวีซ่า</p>
   </div>
 </section>
 
@@ -457,14 +484,14 @@
       </button>
       <button id="tabUndoc" class="tab-btn" onclick="setVisaStatus('undoc')">
         ไม่มีวีซ่า (ผีน้อย)
-        <small>ได้รับคุ้มครองสิทธิเงินชดเชยตามกฎหมาย</small>
+        <small>ยังมีสิทธิ์รับเงินชดเชย</small>
       </button>
     </div>
 
     <!-- Section 2: Last 3 Monthly Salaries (Thai) -->
     <div class="form-group">
       <label>
-        <span>2. เงินเดือน 3 เดือนล่าสุด (ก่อนหักภาษี)</span>
+        <span>2. เงินเดือน (ก่อนหักภาษี)</span>
         <span class="sub-hint">ตามสลิปเงินเดือน</span>
       </label>
       
@@ -493,6 +520,7 @@
           </div>
         </div>
       </div>
+      <button type="button" class="salary-more" onclick="showAllMonths(this)">เงินเดือนแต่ละเดือนไม่เท่ากัน? กรอก 3 เดือนล่าสุด</button>
     </div>
 
     <div class="form-group">
@@ -512,16 +540,13 @@
       </div>
     </div>
 
-    <div class="form-group">
-      <label>
-        <span>4. โบนัสประจำปีตลอด 12 เดือนล่าสุด</span>
-        <span class="sub-hint">ถ้ามี (เช่น 1,000,000)</span>
-      </label>
+    <details class="form-group bonus-details">
+      <summary>4. เพิ่มโบนัสประจำปี (ถ้ามี)</summary>
       <div class="input-wrapper">
         <input type="text" id="annualBonus" class="form-input" inputmode="numeric" placeholder="0" oninput="formatNumberInput(this)">
         <span class="input-unit">KRW</span>
       </div>
-    </div>
+    </details>
 
     <button type="button" class="btn-calculate" onclick="calculateSeverance()">
       <span>คำนวณเงินชดเชย</span>
@@ -558,6 +583,14 @@
         <button type="button" class="action-btn share" onclick="shareCalculator()">
           แชร์ลิงก์โปรแกรม
         </button>
+      </div>
+
+      <div class="next-guides">
+        <div class="next-guides-title">ขั้นตอนต่อไป</div>
+        <a class="next-guide" href="/link/th/guides/korea/severance_pay/" onclick="trackEvent('guide_click', { guide: 'severance_pay', source: 'calculator_result' })">วิธีขอรับเงินชดเชย ทีละขั้นตอน<span aria-hidden="true">&rarr;</span></a>
+        <a class="next-guide" href="/link/th/guides/korea/guide_unpaid_wages/" onclick="trackEvent('guide_click', { guide: 'guide_unpaid_wages', source: 'calculator_result' })">นายจ้างไม่จ่าย? ขอรับผ่านรัฐบาลเกาหลี<span aria-hidden="true">&rarr;</span></a>
+        <a class="next-guide" href="/link/th/guides/korea/departure_insurance/" onclick="trackEvent('guide_click', { guide: 'departure_insurance', source: 'calculator_result' })">E-9 · H-2: เงินประกันได้น้อยกว่านี้? นายจ้างต้องจ่ายส่วนต่าง<span aria-hidden="true">&rarr;</span></a>
+        <a class="next-guides-all" href="/link/th/guides/" onclick="trackEvent('guide_click', { guide: 'all_guides', source: 'calculator_result' })">คู่มือทั้งหมดของ Kori Care</a>
       </div>
     </div>
   </div>
@@ -617,7 +650,7 @@
 
     function updateCounter(currentTime) {
       const elapsed = currentTime - startTime;
-      const progress = Math.min(elapsed / duration, 1);
+      const progress = Math.max(0, Math.min(elapsed / duration, 1));
       render(targetVal * (1 - Math.pow(1 - progress, 2)));
       if (progress < 1) {
         requestAnimationFrame(updateCounter);
@@ -680,6 +713,17 @@
     });
 
     resultCard.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  // 월급 칸: 처음엔 1칸, 달마다 다르면 3칸을 연다. 1칸 값은 나머지 칸에 미리 채운다 (평균 결과는 같음).
+  function showAllMonths(btn) {
+    document.querySelector(".salary-inputs-grid").classList.add("multi");
+    btn.style.display = "none";
+    const v = document.getElementById("salaryMonth1").value;
+    ["salaryMonth2", "salaryMonth3"].forEach(function (id) {
+      const el = document.getElementById(id);
+      if (!el.value) el.value = v;
+    });
   }
 
   function shareCalculator() {
