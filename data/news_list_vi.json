@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_a53e1c91",
+    "date": "2026-12-07",
+    "ts": 1796632770000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/rcv.YNA.20260824.PYH2026082406690001300_T1.jpg",
+    "title": "FTC điều tra Shinsegae Duty Free vì cáo buộc ưu đãi giảm giá",
+    "link": "https://www.koreaherald.com/article/10961682"
+  },
+  {
+    "id": "hotnews_vi_64c6290c",
+    "date": "2026-12-07",
+    "ts": 1796631750000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207009400315_01_i_P2.jpg",
+    "title": "Tân Tư lệnh Lục quân Hàn Quốc thị sát đơn vị tiền tuyến",
+    "link": "https://en.yna.co.kr/view/AEN20261207009400315"
+  },
+  {
+    "id": "hotnews_vi_9b183356",
+    "date": "2026-12-07",
+    "ts": 1796631620000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.1f24bcfee117406294c259b3b1b4e30a_T1.jpg",
+    "title": "Nợ thuế hải quan tại Hàn Quốc vượt 1,5 nghìn tỷ won",
+    "link": "https://www.koreaherald.com/article/10961666"
+  },
+  {
+    "id": "hotnews_vi_2a84e64d",
+    "date": "2026-12-07",
+    "ts": 1796629419000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207002951315_03_i_P2.jpg",
+    "title": "Tổng thống Lee Jae Myung làm việc từ dinh thự Cheong Wa Dae",
+    "link": "https://en.yna.co.kr/view/AEN20261207002951315"
+  },
+  {
+    "id": "hotnews_vi_10139846",
+    "date": "2026-12-07",
+    "ts": 1796628028000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/rcv.YNA.20261201.PYH2026120117790001300_T1.jpg",
+    "title": "Hàn Quốc bố trí nhân viên an ninh tại mọi trường học",
+    "link": "https://www.koreaherald.com/article/10961589"
+  },
+  {
+    "id": "hotnews_vi_17ac0181",
+    "date": "2026-12-07",
+    "ts": 1796625878000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207006700315_02_i_P2.jpg",
+    "title": "Thẩm phán Tòa án Seoul phản đối luận tội Chánh án Tối cao",
+    "link": "https://en.yna.co.kr/view/AEN20261207006700315"
+  },
+  {
+    "id": "hotnews_vi_98099823",
+    "date": "2026-12-07",
+    "ts": 1796625752000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207006800315_01_i_P2.jpg",
+    "title": "Park Jin-young quyên góp 1 tỷ won hỗ trợ trẻ em bệnh nặng",
+    "link": "https://en.yna.co.kr/view/AEN20261207006800315"
+  },
+  {
+    "id": "hotnews_vi_833264b9",
+    "date": "2026-12-07",
+    "ts": 1796624233000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120708940001300_P2.jpg",
+    "title": "Chris Hemsworth đóng Thor trưởng thành hơn nhờ làm cha",
+    "link": "https://en.yna.co.kr/view/AEN20261207006100315"
+  },
+  {
+    "id": "hotnews_vi_443da5f0",
+    "date": "2026-12-07",
+    "ts": 1796623118000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207005700315_01_i_P2.jpg",
+    "title": "Quan hệ chia sẻ tình báo Mỹ - Hàn gần như trở lại bình thường",
+    "link": "https://en.yna.co.kr/view/AEN20261207005700315"
+  },
+  {
+    "id": "hotnews_vi_bad4b66e",
+    "date": "2026-12-07",
+    "ts": 1796622737000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.437028c7fd864b19b0abf4d6e9a9aea9_T1.jpg",
+    "title": "Tấn công mạng làm gián đoạn sản xuất toàn cầu của LG Energy Solution",
+    "link": "https://www.koreaherald.com/article/10961452"
+  },
+  {
     "id": "hotnews_vi_e39cf582",
     "date": "2026-12-06",
     "ts": 1796589000000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/04/AEN20261204006952315_03_i_P2.jpg",
     "title": "Cựu Tổng thống Yoon Suk Yeol được giảm án tù xuống 23 năm",
     "link": "https://en.yna.co.kr/view/AEN20261204006952315"
-  },
-  {
-    "id": "hotnews_vi_707aee7f",
-    "date": "2026-12-04",
-    "ts": 1796379522000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120411860001300_P2.jpg",
-    "title": "Các chánh án Hàn Quốc phản đối việc luận tội Chánh án Tòa án Tối cao",
-    "link": "https://en.yna.co.kr/view/AEN20261204009451320"
-  },
-  {
-    "id": "hotnews_vi_b1d74165",
-    "date": "2026-12-04",
-    "ts": 1796379129000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204030516_75_e.jpg",
-    "title": "Chánh án các tòa án Hàn Quốc phản đối luận tội Chánh án tối cao",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206040"
-  },
-  {
-    "id": "hotnews_vi_c1fa59dc",
-    "date": "2026-12-04",
-    "ts": 1796378401000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617110005100_P2.jpg",
-    "title": "OECD nâng dự báo tăng trưởng kinh tế Hàn Quốc năm 2026 lên 3,8%",
-    "link": "https://en.yna.co.kr/view/AEN20261204007300320"
-  },
-  {
-    "id": "hotnews_vi_c94b923b",
-    "date": "2026-12-04",
-    "ts": 1796377353000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204065321_60_e.jpg",
-    "title": "Đại sứ Kang Kyung-wha: Đối thoại Mỹ - Triều vẫn có thể",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206038"
-  },
-  {
-    "id": "hotnews_vi_7e86fd78",
-    "date": "2026-12-04",
-    "ts": 1796377226000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120405460001300_P2.jpg",
-    "title": "Tổng thống Lee muốn đưa Taekwondo thành di sản chung tại UNESCO",
-    "link": "https://en.yna.co.kr/view/AEN20261204009300320"
-  },
-  {
-    "id": "hotnews_vi_02ef798e",
-    "date": "2026-12-04",
-    "ts": 1796375887000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202602/260219044144_65_k.jpg",
-    "title": "138 người trúng cử bầu cử địa phương bị truy tố",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206036"
-  },
-  {
-    "id": "hotnews_vi_e79016d8",
-    "date": "2026-12-04",
-    "ts": 1796375276000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204040927_74_e.jpg",
-    "title": "Tòa phúc thẩm giữ nguyên phán quyết vụ drone của Yoon",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206034"
-  },
-  {
-    "id": "hotnews_vi_f57ae38d",
-    "date": "2026-12-04",
-    "ts": 1796375130000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204062157_64_e.jpg",
-    "title": "Triển lãm về lịch sử Triều Tiên và Đại Hàn Đế quốc tại World Expo",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206033"
-  },
-  {
-    "id": "hotnews_vi_12eaeee5",
-    "date": "2026-12-04",
-    "ts": 1796375057000,
-    "image": "https://img.yna.co.kr/photo/cms/2025/10/26/34/PCM20251026000034990_P2.jpg",
-    "title": "Ngân hàng KDB phát hiện dấu hiệu tấn công mạng",
-    "link": "https://en.yna.co.kr/view/AEN20261204009000320"
-  },
-  {
-    "id": "hotnews_vi_e33fc2a6",
-    "date": "2026-12-04",
-    "ts": 1796370797000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.39dfd776a122476db9f4d2a575046958_T1.jpg",
-    "title": "Hyundai Card trưng bày di sản thiết kế tại Seoul Design Festival",
-    "link": "https://www.koreaherald.com/article/10959667"
   }
 ]
