@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_bca19233",
+    "date": "2026-12-08",
+    "ts": 1796696884000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102923060005400_P2.jpg",
+    "title": "Kia Tigers tái ký hợp đồng với cầu thủ Shirakawa",
+    "link": "https://en.yna.co.kr/view/AEN20261208004200315"
+  },
+  {
+    "id": "hotnews_vi_b808d7d7",
+    "date": "2026-12-08",
+    "ts": 1796695947000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-a.v1.20261208.8018b6bd4e5a4b92b05853f31d942a7f_T1.jpg",
+    "title": "Cổ phiếu Hybe giảm do điều tra gian lận IPO",
+    "link": "https://www.koreaherald.com/article/10962346"
+  },
+  {
+    "id": "hotnews_vi_5cbd752c",
+    "date": "2026-12-08",
+    "ts": 1796695275000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208094201_26_k.jpg",
+    "title": "Phim 'Possible Love' nhận 4 đề cử Quả Cầu Vàng",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206082"
+  },
+  {
+    "id": "hotnews_vi_3a97eed0",
+    "date": "2026-12-08",
+    "ts": 1796695213000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.b078de6328014597b0d235fcce8a27f5_T1.jpg",
+    "title": "Chris Hemsworth dẫn bản tin thời tiết trên đài KBS Hàn Quốc",
+    "link": "https://www.koreaherald.com/article/10962315"
+  },
+  {
+    "id": "hotnews_vi_ce7aacc6",
+    "date": "2026-12-08",
+    "ts": 1796692057000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208095725_78_k.jpg",
+    "title": "Hàn Quốc đạt thặng dư tài khoản vãng lai lớn thứ hai",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206080"
+  },
+  {
+    "id": "hotnews_vi_3f38817e",
+    "date": "2026-12-07",
+    "ts": 1796683492000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208001000315_01_i_P2.jpg",
+    "title": "Tổng thống Lee Jae Myung kêu gọi đảng cầm quyền đoàn kết",
+    "link": "https://en.yna.co.kr/view/AEN20261208001000315"
+  },
+  {
+    "id": "hotnews_vi_d2bbc7ee",
+    "date": "2026-12-07",
+    "ts": 1796665926000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120202280031500_P2.jpg",
+    "title": "Tập Cận Bình có thể truyền đạt ý kiến của Kim Jong-un tới ông Trump",
+    "link": "https://en.yna.co.kr/view/AEN20261208000300315"
+  },
+  {
+    "id": "hotnews_vi_c778d8e6",
+    "date": "2026-12-07",
+    "ts": 1796660386000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208000200315_01_i_P2.jpg",
+    "title": "Hyundai Motor vào danh sách 'Brands That Matter 2026' tại Mỹ",
+    "link": "https://en.yna.co.kr/view/AEN20261208000200315"
+  },
+  {
+    "id": "hotnews_vi_9f27b3c7",
+    "date": "2026-12-07",
+    "ts": 1796648642000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.29a52776a3614b6397e12a1da76c5b08_T1.jpg",
+    "title": "Nam Kyung-joo kháng cáo bản án tù vì tấn công tình dục",
+    "link": "https://www.koreaherald.com/article/10961788"
+  },
+  {
+    "id": "hotnews_vi_4753199c",
+    "date": "2026-12-07",
+    "ts": 1796641548000,
+    "image": "https://img.yna.co.kr/photo/cms/2018/03/14/01/C0A8CAE20000016222DF61E800000E04_P2.jpg",
+    "title": "SM Entertainment kiện 2 fan cuồng nước ngoài vì đột nhập nhà nghệ sĩ",
+    "link": "https://en.yna.co.kr/view/AEN20261207009800315"
+  },
+  {
     "id": "hotnews_vi_a53e1c91",
     "date": "2026-12-07",
     "ts": 1796632770000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/photo/etc/epa/2026/12/05/PEP20261205005001009_P2.jpg",
     "title": "Trump lại bóng gió khả năng gặp nhà lãnh đạo Triều Tiên",
     "link": "https://en.yna.co.kr/view/AEN20261205000251315"
-  },
-  {
-    "id": "hotnews_vi_1a803d52",
-    "date": "2026-12-05",
-    "ts": 1796451705000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205030142_57_e.jpg",
-    "title": "Đảng đối lập chỉ trích ứng viên Bộ trưởng Nội vụ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206048"
-  },
-  {
-    "id": "hotnews_vi_58175818",
-    "date": "2026-12-05",
-    "ts": 1796449267000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/08/PYH2026110813430001300_P2.jpg",
-    "title": "Samsung Lions mất Chris Paddack sang giải Nhật Bản",
-    "link": "https://en.yna.co.kr/view/AEN20261205001700315"
-  },
-  {
-    "id": "hotnews_vi_c4f77148",
-    "date": "2026-12-05",
-    "ts": 1796449204000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205024402_32_e.jpg",
-    "title": "Hơn 600 tài xế uống rượu bia bị bắt trong đợt quét đêm",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206047"
-  },
-  {
-    "id": "hotnews_vi_3fb8d3e5",
-    "date": "2026-12-05",
-    "ts": 1796448779000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/05/news-p.v1.20261205.e82efec186c740cf8e0aaed1f6e4009a_T1.png",
-    "title": "Bầu cử chủ tịch bóng đá Hàn Quốc dự kiến trước tháng 6 năm sau",
-    "link": "https://www.koreaherald.com/article/10960069"
-  },
-  {
-    "id": "hotnews_vi_c8fb1a3a",
-    "date": "2026-12-05",
-    "ts": 1796447875000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120501700001300_P2.jpg",
-    "title": "Bầu cử chủ tịch bóng đá Hàn Quốc dự kiến trước giữa 2027",
-    "link": "https://en.yna.co.kr/view/AEN20261205001600315"
-  },
-  {
-    "id": "hotnews_vi_e23b4e6f",
-    "date": "2026-12-05",
-    "ts": 1796447828000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205030208_61_e.jpg",
-    "title": "Đảng DP chỉ trích nghị sĩ PPP buộc tội ứng viên vi phạm luật bầu cử",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206045"
-  },
-  {
-    "id": "hotnews_vi_a887ae77",
-    "date": "2026-12-05",
-    "ts": 1796446802000,
-    "image": "",
-    "title": "Các sự kiện lịch sử Hàn Quốc ngày nay qua các năm",
-    "link": "https://en.yna.co.kr/view/AEN20261205000600315"
-  },
-  {
-    "id": "hotnews_vi_4eaeed35",
-    "date": "2026-12-05",
-    "ts": 1796446614000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205022319_78_e.jpg",
-    "title": "Trump tái khẳng định ý định gặp Kim Jong Un",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206044"
-  },
-  {
-    "id": "hotnews_vi_202a8647",
-    "date": "2026-12-04",
-    "ts": 1796410457000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/05/AEN20261205000300315_01_i_P2.jpg",
-    "title": "Phim \"Possible Love\" nhận 3 đề cử Critics Choice Awards",
-    "link": "https://en.yna.co.kr/view/AEN20261205000300315"
-  },
-  {
-    "id": "hotnews_vi_d8e6027a",
-    "date": "2026-12-04",
-    "ts": 1796380570000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/04/AEN20261204006952315_03_i_P2.jpg",
-    "title": "Cựu Tổng thống Yoon Suk Yeol được giảm án tù xuống 23 năm",
-    "link": "https://en.yna.co.kr/view/AEN20261204006952315"
   }
 ]
