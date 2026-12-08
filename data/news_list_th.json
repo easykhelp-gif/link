@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_8a6ef4fa",
+    "date": "2026-12-08",
+    "ts": 1796749317000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/09/AEN20261209000251315_02_i_P2.jpg",
+    "title": "ที่ปรึกษาความมั่นคงเกาหลีใต้เยือนสหรัฐฯ เร่งเครื่องประเด็นสำคัญ",
+    "link": "https://en.yna.co.kr/view/AEN20261209000251315"
+  },
+  {
+    "id": "hotnews_th_692832c5",
+    "date": "2026-12-08",
+    "ts": 1796733764000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120815360001300_P2.jpg",
+    "title": "พรรคประชาธิปไตยเตรียมยื่นญัตติถอดถอน โช ฮีแด วันพุธนี้",
+    "link": "https://en.yna.co.kr/view/AEN20261208004652315"
+  },
+  {
+    "id": "hotnews_th_5b1c523f",
+    "date": "2026-12-08",
+    "ts": 1796727656000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.3f549a812d504d1596d5ef6b14eceac0_T1.png",
+    "title": "ป๊อปอัปสโตร์ภาพยนตร์ Love Actually เปิดในโซล",
+    "link": "https://www.koreaherald.com/article/10963109"
+  },
+  {
+    "id": "hotnews_th_5a39d681",
+    "date": "2026-12-08",
+    "ts": 1796725818000,
+    "image": "https://img.yna.co.kr/photo/cms/2024/11/03/50/PCM20241103000050990_P2.jpg",
+    "title": "ฮุนไดการ์ดเผยข้อมูลเจ้าของร้านค้า 8 แสนรายรั่วไหล",
+    "link": "https://en.yna.co.kr/view/AEN20261208010700315"
+  },
+  {
+    "id": "hotnews_th_8c0665b7",
+    "date": "2026-12-08",
+    "ts": 1796724350000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208065346_48_e.jpg",
+    "title": "สannes ยกเลิกผลสอบผู้ได้คะแนนสูงสุดสอบภาษีหลังสารภาพโกงด้วย AI",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206097"
+  },
+  {
+    "id": "hotnews_th_db6eb8d2",
+    "date": "2026-12-08",
+    "ts": 1796720709000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208060715_39_e.jpg",
+    "title": "เจรจาสหภาพแรงงานการรถไฟเกาหลีหยุดชะงักก่อนการนัดหยุดงาน",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206093"
+  },
+  {
+    "id": "hotnews_th_6ec3298f",
+    "date": "2026-12-08",
+    "ts": 1796719041000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208050342_67_e.jpg",
+    "title": "กระทรวงยุติธรรมเกาหลีผลักดันกฎหมายลงโทษเด็กอายุ 13 ปี",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206092"
+  },
+  {
+    "id": "hotnews_th_0153048c",
+    "date": "2026-12-08",
+    "ts": 1796716807000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810700006002_P2.jpg",
+    "title": "รมว.กลาโหมเกาหลีใต้ชี้ AI จะทรงพลังยิ่งกว่าอาวุธนิวเคลียร์",
+    "link": "https://en.yna.co.kr/view/AEN20261208004751315"
+  },
+  {
+    "id": "hotnews_th_49150e25",
+    "date": "2026-12-08",
+    "ts": 1796714745000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P2.jpg",
+    "title": "เกาหลีใต้พิจารณาคำขอเงินงวดที่ 2 สำหรับโครงการพลังงานเท็กซัส",
+    "link": "https://en.yna.co.kr/view/AEN20261208007151320"
+  },
+  {
+    "id": "hotnews_th_2ce9da22",
+    "date": "2026-12-08",
+    "ts": 1796713618000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/06/08/PYH2026060820080001300_P2.jpg",
+    "title": "เกาหลีใต้จับมือ Nvidia ตั้งศูนย์วิจัยและทดสอบ AI-RAN",
+    "link": "https://en.yna.co.kr/view/AEN20261208007200320"
+  },
+  {
     "id": "hotnews_th_364aae89",
     "date": "2026-12-08",
     "ts": 1796696589000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261203.3a562c3e988b4022911914ad9eb55bc3_T1.png",
     "title": "อุซเบกิสถานดึงดูดนักลงทุนเกาหลีด้วยที่ดินราคาถูกและภาษีต่ำ",
     "link": "https://www.koreaherald.com/article/10960355"
-  },
-  {
-    "id": "hotnews_th_c3b28432",
-    "date": "2026-12-05",
-    "ts": 1796474311000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120503310004200_P2.jpg",
-    "title": "เกาหลีเหนือจัดงานครบรอบ 80 ปี สำนักข่าว KCNA",
-    "link": "https://en.yna.co.kr/view/AEN20261205002300315"
-  },
-  {
-    "id": "hotnews_th_2b6f7360",
-    "date": "2026-12-05",
-    "ts": 1796472389000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/05/AEN20261205000751320_01_i_P2.jpg",
-    "title": "เกาหลีใต้และกลุ่ม Mercosur เตรียมรื้อฟื้นเจรจา FTA",
-    "link": "https://en.yna.co.kr/view/AEN20261205000751320"
-  },
-  {
-    "id": "hotnews_th_152a1fd4",
-    "date": "2026-12-05",
-    "ts": 1796467349000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120503150001300_P2.jpg",
-    "title": "แทกู เอฟซี เลื่อนชั้นสู่ K League 1 สำเร็จ",
-    "link": "https://en.yna.co.kr/view/AEN20261205002200315"
-  },
-  {
-    "id": "hotnews_th_74ec39d4",
-    "date": "2026-12-05",
-    "ts": 1796454018000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261204030357_100_e.jpg",
-    "title": "พรรคการเมืองเกาหลีใต้เสียงแตกประเด็นถอดถอนประธานศาลสูงสุด",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206050"
-  },
-  {
-    "id": "hotnews_th_fad964de",
-    "date": "2026-12-05",
-    "ts": 1796454000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/03/news-p.v1.20261202.f72ef93fe8d84f7bba40fefabd755163_T1.jpg",
-    "title": "ฤดูกาลเล่นสกีเกาหลี 2026-27 เริ่มแล้ว พร้อมตั๋วซีซั่นพาสและโปรโมชั่นใหม่",
-    "link": "https://www.koreaherald.com/article/10958528"
-  },
-  {
-    "id": "hotnews_th_d300038b",
-    "date": "2026-12-05",
-    "ts": 1796454000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261202.39dd50bb170c49918bcda5bcfee8ec06_T1.jpg",
-    "title": "ตลาดปลาโนรยางจิน: อิ่มอร่อยกับปลาแทบังออสดๆ ในหน้าหนาว",
-    "link": "https://www.koreaherald.com/article/10959415"
-  },
-  {
-    "id": "hotnews_th_2f457b8a",
-    "date": "2026-12-05",
-    "ts": 1796454000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/03/news-p.v1.20261201.ed39d34fffbe41038d0c952c7d9bb404_T1.png",
-    "title": "นิทรรศการศิลปะที่พิพิธภัณฑสถานแห่งชาติเกาหลี",
-    "link": "https://www.koreaherald.com/article/10958521"
-  },
-  {
-    "id": "hotnews_th_71608a2d",
-    "date": "2026-12-05",
-    "ts": 1796454000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/03/news-p.v1.20261203.fa4eb6c666fc49d8955a5d9381f37931_T1.jpg",
-    "title": "คิมยงบอมนำทีมปฏิรูปตลาดทุนเกาหลีใต้",
-    "link": "https://www.koreaherald.com/article/10958333"
-  },
-  {
-    "id": "hotnews_th_12204ae2",
-    "date": "2026-12-05",
-    "ts": 1796453373000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261205044443_29_e.jpg",
-    "title": "ทรัมป์ขู่เก็บภาษีสูงถึง 300% บริษัทต่างชาติไม่สร้างโรงงานในสหรัฐ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206049"
-  },
-  {
-    "id": "hotnews_th_af426e17",
-    "date": "2026-12-05",
-    "ts": 1796451958000,
-    "image": "https://img.yna.co.kr/photo/etc/epa/2026/12/05/PEP20261205005001009_P2.jpg",
-    "title": "ทรัมป์เปรยความเป็นไปได้ในการพบกับผู้นำเกาหลีเหนือ",
-    "link": "https://en.yna.co.kr/view/AEN20261205000251315"
   }
 ]
