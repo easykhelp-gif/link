@@ -397,13 +397,11 @@
   .hero-terms a { color: #ffffff; opacity: 0.92; text-decoration: underline; text-underline-offset: 3px; }
   .hero-terms .sep { opacity: 0.4; }
   .hero-langs { display: inline-flex; gap: 6px; white-space: nowrap; }
-  /* 월급: 기본 1칸, 누르면 3칸 */
-  .salary-inputs-grid:not(.multi) .salary-input-row:nth-child(n+2),
-  .salary-inputs-grid:not(.multi) .month-tag { display: none; }
-  .salary-more { margin-top: 8px; background: none; border: none; padding: 4px 0; font-size: 12.5px; font-weight: 700; color: var(--blue-accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-align: left; font-family: "Inter", sans-serif; }
+  /* 월급: 3칸 모두 보임. 매달 같으면 첫 칸만 넣어도 됨 (빈 칸은 평균에서 빠짐) */
+  .salary-same-hint { margin: 8px 0 0; font-size: 12px; font-weight: 600; color: var(--text-secondary); }
   @media (max-width: 420px) {
-    .salary-inputs-grid.multi .salary-input-row { flex-direction: column; align-items: stretch; gap: 4px; }
-    .salary-inputs-grid.multi .salary-input-row span.month-tag { width: auto; }
+    .salary-input-row { flex-direction: column; align-items: stretch; gap: 4px; }
+    .salary-input-row span.month-tag { width: auto; }
   }
   /* 상여금: 접어 둠 */
   .bonus-details summary { cursor: pointer; list-style: none; padding: 4px 0; font-size: 13px; font-weight: 700; color: var(--text-secondary); font-family: "Inter", sans-serif; }
@@ -520,7 +518,7 @@
           </div>
         </div>
       </div>
-      <button type="button" class="salary-more" onclick="showAllMonths(this)">เงินเดือนแต่ละเดือนไม่เท่ากัน? กรอก 3 เดือนล่าสุด</button>
+      <p class="salary-same-hint">ถ้าเงินเดือนเท่ากันทุกเดือน กรอกแค่ช่องเดือนที่แล้ว</p>
     </div>
 
     <div class="form-group">
@@ -713,17 +711,6 @@
     });
 
     resultCard.scrollIntoView({ behavior: "smooth", block: "center" });
-  }
-
-  // 월급 칸: 처음엔 1칸, 달마다 다르면 3칸을 연다. 1칸 값은 나머지 칸에 미리 채운다 (평균 결과는 같음).
-  function showAllMonths(btn) {
-    document.querySelector(".salary-inputs-grid").classList.add("multi");
-    btn.style.display = "none";
-    const v = document.getElementById("salaryMonth1").value;
-    ["salaryMonth2", "salaryMonth3"].forEach(function (id) {
-      const el = document.getElementById(id);
-      if (!el.value) el.value = v;
-    });
   }
 
   function shareCalculator() {
