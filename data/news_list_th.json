@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_e83f8a93",
+    "date": "2026-12-10",
+    "ts": 1796871612000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/10/AEN20261210002700320_01_i_P2.jpg",
+    "title": "ยอดหนี้ครัวเรือนเกาหลีใต้พุ่งทำสถิติใหม่ในเดือนพฤศจิกายน",
+    "link": "https://en.yna.co.kr/view/AEN20261210002700320"
+  },
+  {
+    "id": "hotnews_th_265874ab",
+    "date": "2026-12-10",
+    "ts": 1796871602000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/10/AEN20261210005900320_01_i_P2.jpg",
+    "title": "ธนาคารเกาหลีใต้เตรียมสำรองเงินเพิ่มสำหรับสินเชื่อบ้านเสี่ยงสูง",
+    "link": "https://en.yna.co.kr/view/AEN20261210005900320"
+  },
+  {
+    "id": "hotnews_th_c1cee777",
+    "date": "2026-12-10",
+    "ts": 1796870653000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.658cd8e685f64c1c9b2d1caf7a1ddd78_T1.jpeg",
+    "title": "แต่งตั้ง คิม อิล-ดง นำหน่วยงานจัดซื้ออาวุธ DAPA",
+    "link": "https://www.koreaherald.com/article/10965448"
+  },
+  {
+    "id": "hotnews_th_e4c82b69",
+    "date": "2026-12-10",
+    "ts": 1796869974000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261209.ec143e0fa959433ba58ce3a90340b77b_T1.jpg",
+    "title": "Gaon Cable เพิ่มเป้ารายได้สาขาในสหรัฐปี 2027 เป็น 2 ล้านล้านวอน",
+    "link": "https://www.koreaherald.com/article/10965411"
+  },
+  {
+    "id": "hotnews_th_aca16329",
+    "date": "2026-12-10",
+    "ts": 1796869961000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-a.v1.20261210.d630e524321c43039903c87f4fe21243_T1.png",
+    "title": "อودی เกาหลี แต่งตั้ง พัคจินยอง เป็นแบรนด์แอมบาสเดอร์คนใหม่",
+    "link": "https://www.koreaherald.com/article/10965409"
+  },
+  {
+    "id": "hotnews_th_826056a8",
+    "date": "2026-12-10",
+    "ts": 1796869871000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.4e9f396390db42c28f3058a29f8dcebb_T1.jpg",
+    "title": "Twice เป็นเกิร์ลกรุ๊ป K-pop หนึ่งเดียวติดอันดับ Billboard Top Tours",
+    "link": "https://www.koreaherald.com/article/10965400"
+  },
+  {
+    "id": "hotnews_th_451b6cac",
+    "date": "2026-12-10",
+    "ts": 1796869652000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.f1d9af01732641cda0a3a329a3515c0d_T1.jpg",
+    "title": "สภาทนายความสหรัฐฯ เตือนเรื่องการถอดถอนประธานศาลสูงสุดเกาหลีใต้",
+    "link": "https://www.koreaherald.com/article/10965378"
+  },
+  {
+    "id": "hotnews_th_595be3b2",
+    "date": "2026-12-10",
+    "ts": 1796869386000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/10/AEN20261210005800315_01_i_P2.jpg",
+    "title": "ประธานาธิบดีอีแจมยองเตือนตลาดที่อยู่อาศัยผันผวน",
+    "link": "https://en.yna.co.kr/view/AEN20261210005800315"
+  },
+  {
+    "id": "hotnews_th_09d27824",
+    "date": "2026-12-10",
+    "ts": 1796868160000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-a.v1.20261210.204d549078894503938f988fc0f8817f_T1.jpg",
+    "title": "กองทุนเติบโตสาธารณะเตรียมลงทุน 40 ล้านล้านวอนในปีหน้า",
+    "link": "https://www.koreaherald.com/article/10965270"
+  },
+  {
+    "id": "hotnews_th_462e0ecf",
+    "date": "2026-12-10",
+    "ts": 1796867703000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/10/AEN20261210003600315_01_i_P2.jpg",
+    "title": "ผู้นำทหารเกาหลีใต้และสหรัฐฯ ยืนยันความพร้อมด้านการป้องกันประเทศ",
+    "link": "https://en.yna.co.kr/view/AEN20261210003600315"
+  },
+  {
     "id": "hotnews_th_607f3896",
     "date": "2026-12-09",
     "ts": 1796811661000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.437028c7fd864b19b0abf4d6e9a9aea9_T1.jpg",
     "title": "แฮกเกอร์โจมตีระบบ LG Energy Solution กระทบผลิตทั่วโลก",
     "link": "https://www.koreaherald.com/article/10961452"
-  },
-  {
-    "id": "hotnews_th_e39cf582",
-    "date": "2026-12-06",
-    "ts": 1796589000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.fc25bfd871994de29a239e524ffcd2ad_T1.jpg",
-    "title": "รัสเซียเตรียมส่งดาวเทียมติดอาวุธนิวเคลียร์ขึ้นสู่อวกาศ",
-    "link": "https://www.koreaherald.com/article/10960522"
-  },
-  {
-    "id": "hotnews_th_f7f84a95",
-    "date": "2026-12-06",
-    "ts": 1796589000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.2cc7aeb4dad349749fab67bb551c5a38_T1.jpg",
-    "title": "ธนาคารกลางเกาหลีใต้ขึ้นดอกเบี้ย แต่เศรษฐกิจรากหญ้ายังซบเซา",
-    "link": "https://www.koreaherald.com/article/10960516"
-  },
-  {
-    "id": "hotnews_th_67d7edbf",
-    "date": "2026-12-06",
-    "ts": 1796560502000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072203590001300_P2.jpg",
-    "title": "นายกเทศมนตรีแดกู ชู คยองโฮ ถูกสอบปมแทรกแซงแปรรูป YTN",
-    "link": "https://en.yna.co.kr/view/AEN20261206001751315"
-  },
-  {
-    "id": "hotnews_th_e32e50e8",
-    "date": "2026-12-06",
-    "ts": 1796558573000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-a.v1.20261204.48fef637553c451ea9d39e75c305c4f6_T1.png",
-    "title": "ตลาดควบรวมกิจการ K-beauty ยังคงคึกคักอย่างต่อเนื่อง",
-    "link": "https://www.koreaherald.com/article/10960582"
-  },
-  {
-    "id": "hotnews_th_6069465b",
-    "date": "2026-12-06",
-    "ts": 1796556232000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.3b85d772515c469d8aae09b17ad65732_T1.jpg",
-    "title": "Toss ยกเลิกซีรีส์เว็บโชว์ที่มี Min Hee-jin ร่วมแสดง",
-    "link": "https://www.koreaherald.com/article/10960577"
-  },
-  {
-    "id": "hotnews_th_8037b01c",
-    "date": "2026-12-06",
-    "ts": 1796555109000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.f7c76abaf70b427e99a2de08907e0207_T1.jpg",
-    "title": "บุตรสาวอดีตประธาน LG และสามีพ้นมลทินคดีปั่นหุ้น",
-    "link": "https://www.koreaherald.com/article/10960568"
-  },
-  {
-    "id": "hotnews_th_650fb801",
-    "date": "2026-12-06",
-    "ts": 1796554921000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.f21c74ed0e5040ffad0e04bbef4c9cb5_T1.jpg",
-    "title": "เกาหลีเตรียมแจกซับซิปชัน AI ฟรีให้",
-    "link": "https://www.koreaherald.com/article/10960565"
-  },
-  {
-    "id": "hotnews_th_b2f35891",
-    "date": "2026-12-06",
-    "ts": 1796553047000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/news-p.v1.20261206.00c5040f8c7d4cca98d19eede2c33e9f_T1.jpg",
-    "title": "LG Energy Solution ปิดระบบ IT ทั่วโลกหลังถูกโจมตีไซเบอร์",
-    "link": "https://www.koreaherald.com/article/10960562"
-  },
-  {
-    "id": "hotnews_th_117a2797",
-    "date": "2026-12-06",
-    "ts": 1796543963000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/06/rcv.YNA.20261206.PYH2026120605650005600_T1.jpg",
-    "title": "พายุลูกเห็บถล่มเกาะเชจู",
-    "link": "https://www.koreaherald.com/article/10960517"
-  },
-  {
-    "id": "hotnews_th_5b162da3",
-    "date": "2026-12-06",
-    "ts": 1796540605000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120605540001300_P2.jpg",
-    "title": "ประธานาธิบดีอี แจ-มยอง ย้ายเข้าทำเนียบลองวาแดแล้ว",
-    "link": "https://en.yna.co.kr/view/AEN20261206001800315"
   }
 ]
