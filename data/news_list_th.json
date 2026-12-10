@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_60393e1b",
+    "date": "2026-12-10",
+    "ts": 1796943447000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/11/AEN20261211001100315_01_i_P2.jpg",
+    "title": "เกาหลีเหนือยังคงเงียบเกี่ยวกับการยิงมิสไซล์เป็นวันที่สอง",
+    "link": "https://en.yna.co.kr/view/AEN20261211001100315"
+  },
+  {
+    "id": "hotnews_th_52b18c4a",
+    "date": "2026-12-10",
+    "ts": 1796940973000,
+    "image": "",
+    "title": "ฮันจุนโฮผู้เสนอชื่อรมว.มหาดไทยเผชิญเสียงวิจารณ์เรื่องความซื่อสัตย์",
+    "link": "https://en.yna.co.kr/view/AEN20261211001000315"
+  },
+  {
+    "id": "hotnews_th_4b0c058d",
+    "date": "2026-12-10",
+    "ts": 1796903551000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.5dafa1b6821a4d36bde93d6bea338b83_T1.jpg",
+    "title": "ประธานศาลสูงสุดเกาหลีใต้แสดงความเสียใจหลังสภาลงมติถอดถอน",
+    "link": "https://www.koreaherald.com/article/10966115"
+  },
+  {
+    "id": "hotnews_th_eb8a05aa",
+    "date": "2026-12-10",
+    "ts": 1796898583000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P2.jpg",
+    "title": "เกาหลีเหนือยิงขีปนาวุธพิสัยใกล้หลายลูกก่อนประชุม G20",
+    "link": "https://en.yna.co.kr/view/AEN20261210009953315"
+  },
+  {
+    "id": "hotnews_th_6956cb7f",
+    "date": "2026-12-10",
+    "ts": 1796895030000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210062207_80_e.jpg",
+    "title": "ลีเตรียมร่วมประชุม G20 ที่ไมอามีและเยือนเปรูสัปดาห์หน้า",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206140"
+  },
+  {
+    "id": "hotnews_th_48077a7d",
+    "date": "2026-12-10",
+    "ts": 1796893640000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.da5e9cecf4804748b16423c861046dad_T1.jpg",
+    "title": "ผู้ก่อตั้ง Simone เผยเบื้องหลังการผลิตกระเป๋าแบรนด์หรู",
+    "link": "https://www.koreaherald.com/article/10966012"
+  },
+  {
+    "id": "hotnews_th_d6a2f19e",
+    "date": "2026-12-10",
+    "ts": 1796893294000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.b4ea32143a594d139de35e3e0bb34e76_T1.jpg",
+    "title": "เกฮลี อดีตไอดอลวง Unis ดังเปรี้ยงในฟิลิปปินส์",
+    "link": "https://www.koreaherald.com/article/10966000"
+  },
+  {
+    "id": "hotnews_th_9b47a7b3",
+    "date": "2026-12-10",
+    "ts": 1796893200000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/10/AEN20261210010700320_02_i_P2.jpg",
+    "title": "โคเรียนแอร์เตรียมปรับตารางบินหลังควบรวมเอเชียน่าแอร์ไลน์",
+    "link": "https://en.yna.co.kr/view/AEN20261210010700320"
+  },
+  {
+    "id": "hotnews_th_03e15fe3",
+    "date": "2026-12-10",
+    "ts": 1796890603000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.99b44fda79584a8cb43bfc21514825a8_T1.jpg",
+    "title": "เรื่องราวของ Wayf Boys หูฟังหน้าใหม่ K-pop ที่รวมตัวจากเพื่อน",
+    "link": "https://www.koreaherald.com/article/10965953"
+  },
+  {
+    "id": "hotnews_th_108d9101",
+    "date": "2026-12-10",
+    "ts": 1796890051000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210050853_17_e.jpg",
+    "title": "ประธานสภาแห่งชาติถูกขังในห้องทำงานหลัง สส. พรรค PPP ขวางประตู",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206137"
+  },
+  {
     "id": "hotnews_th_e83f8a93",
     "date": "2026-12-10",
     "ts": 1796871612000,
@@ -318,85 +398,5 @@
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261207043247_81_e.jpg",
     "title": "อีเรียกร้องส่งเสริมการท่องเที่ยวภูมิภาคท่ามกลางนักท่องเที่ยวต่างชาติ",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206076"
-  },
-  {
-    "id": "hotnews_th_a53e1c91",
-    "date": "2026-12-07",
-    "ts": 1796632770000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/rcv.YNA.20260824.PYH2026082406690001300_T1.jpg",
-    "title": "FTC สอบสวน Shinsegae Duty Free ปมให้ส่วนลดพิเศษ",
-    "link": "https://www.koreaherald.com/article/10961682"
-  },
-  {
-    "id": "hotnews_th_64c6290c",
-    "date": "2026-12-07",
-    "ts": 1796631750000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207009400315_01_i_P2.jpg",
-    "title": "ผู้บัญชาการทหารบกคนใหม่ลงพื้นที่ตรวจความพร้อมแนวหน้า",
-    "link": "https://en.yna.co.kr/view/AEN20261207009400315"
-  },
-  {
-    "id": "hotnews_th_9b183356",
-    "date": "2026-12-07",
-    "ts": 1796631620000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.1f24bcfee117406294c259b3b1b4e30a_T1.jpg",
-    "title": "ภาษีศุลกากรค้างชำระในเกาหลีใต้พุ่งทะลุ 1.5 ล้านล้านวอน",
-    "link": "https://www.koreaherald.com/article/10961666"
-  },
-  {
-    "id": "hotnews_th_2a84e64d",
-    "date": "2026-12-07",
-    "ts": 1796629419000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207002951315_03_i_P2.jpg",
-    "title": "อี แจมยอง เริ่มทำงานจากบ้านพักแห่งใหม่ในชองวาแดเป็นครั้งแรก",
-    "link": "https://en.yna.co.kr/view/AEN20261207002951315"
-  },
-  {
-    "id": "hotnews_th_10139846",
-    "date": "2026-12-07",
-    "ts": 1796628028000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/rcv.YNA.20261201.PYH2026120117790001300_T1.jpg",
-    "title": "เกาหลีใต้เตรียมจัดเจ้าหน้าที่รักษาความปลอดภัยทุกโรงเรียน",
-    "link": "https://www.koreaherald.com/article/10961589"
-  },
-  {
-    "id": "hotnews_th_17ac0181",
-    "date": "2026-12-07",
-    "ts": 1796625878000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207006700315_02_i_P2.jpg",
-    "title": "ผู้พิพากษาศาลแขวงกลางกรุงโซลคัดค้านการถอดถอนประธานศาลสูงสุด",
-    "link": "https://en.yna.co.kr/view/AEN20261207006700315"
-  },
-  {
-    "id": "hotnews_th_98099823",
-    "date": "2026-12-07",
-    "ts": 1796625752000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207006800315_01_i_P2.jpg",
-    "title": "พัคจินยอง ผู้ก่อตั้ง JYP บริจาคเงิน 1 พันล้านวอนช่วยเหลือเด็กป่วย",
-    "link": "https://en.yna.co.kr/view/AEN20261207006800315"
-  },
-  {
-    "id": "hotnews_th_833264b9",
-    "date": "2026-12-07",
-    "ts": 1796624233000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120708940001300_P2.jpg",
-    "title": "คริส เฮมส์เวิร์ธ เผยบทบาทพ่อช่วยให้เล่น Thor ได้โตขึ้น",
-    "link": "https://en.yna.co.kr/view/AEN20261207006100315"
-  },
-  {
-    "id": "hotnews_th_443da5f0",
-    "date": "2026-12-07",
-    "ts": 1796623118000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/07/AEN20261207005700315_01_i_P2.jpg",
-    "title": "ทำเนียบ ปธน.เผยสหรัฐฯ แชร์ข่าวกรองเกาหลีใต้เกือบปกติแล้ว",
-    "link": "https://en.yna.co.kr/view/AEN20261207005700315"
-  },
-  {
-    "id": "hotnews_th_bad4b66e",
-    "date": "2026-12-07",
-    "ts": 1796622737000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.437028c7fd864b19b0abf4d6e9a9aea9_T1.jpg",
-    "title": "แฮกเกอร์โจมตีระบบ LG Energy Solution กระทบผลิตทั่วโลก",
-    "link": "https://www.koreaherald.com/article/10961452"
   }
 ]
