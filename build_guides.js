@@ -35,6 +35,12 @@ const RELATED = {
   travel_seoraksan_sokcho:   ['travel_seoul_free', 'travel_incheon_ocean'],
   // 사기 — 계좌·통장이 임금 수령과 맞닿는다
   scam_prevention_bank_sim:  ['guide_unpaid_wages'],
+  // 겨울 — 추위 대비와 보일러·동파는 같은 집 이야기, 축제는 같은 강원 겨울 여행
+  korean_winter:              ['winter_boiler_frozen_pipes', 'ice_fishing_festivals'],
+  winter_boiler_frozen_pipes: ['korean_winter'],
+  ice_fishing_festivals:      ['korean_winter', 'travel_seoraksan_sokcho'],
+  // 연말정산 — 퇴사할 때 받는 원천징수영수증, 월급에서 떼는 세금
+  year_end_tax_settlement:    ['severance_pay', 'minimum_wage'],
 };
 
 const RELATED_LABEL = {

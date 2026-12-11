@@ -273,6 +273,48 @@
     ]
   },
   {
+    "loc": "https://www.koricare.kr/link/en/guides/travel/ice_fishing_festivals/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_ice_fishing_hero.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_ice_fishing_lake.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_sculpture_fish.webp",
+      "https://www.koricare.kr/link/news/images/festival_trout_on_snow.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_sokcho_snow_mountains.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_fishing_cold.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/th/guides/travel/ice_fishing_festivals/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_ice_fishing_hero.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_ice_fishing_lake.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_sculpture_fish.webp",
+      "https://www.koricare.kr/link/news/images/festival_trout_on_snow.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_sokcho_snow_mountains.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_fishing_cold.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/vi/guides/travel/ice_fishing_festivals/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_ice_fishing_hero.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_ice_fishing_lake.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_sculpture_fish.webp",
+      "https://www.koricare.kr/link/news/images/festival_trout_on_snow.webp",
+      "https://www.koricare.kr/link/news/images/gangwon_sokcho_snow_mountains.webp",
+      "https://www.koricare.kr/link/news/images/festival_ice_fishing_cold.webp"
+    ]
+  },
+  {
     "loc": "https://www.koricare.kr/link/en/guides/korea/industrial_accident/",
     "lastmod": "2026-09-14",
     "changefreq": "monthly",
@@ -309,6 +351,84 @@
       "https://www.koricare.kr/link/news/images/terms_injury_vi_2.webp",
       "https://www.koricare.kr/link/news/images/terms_injury_vi_3.webp",
       "https://www.koricare.kr/link/news/images/terms_injury_vi_4.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/en/guides/korea/korean_winter/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_korean_winter_hero.webp",
+      "https://www.koricare.kr/link/news/images/winter_small_snowman.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_christmas_lights.webp",
+      "https://www.koricare.kr/link/news/images/winter_palace_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_myeongdong_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeonju_hanok_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeju_snow_trees.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_crater.webp",
+      "https://www.koricare.kr/link/news/images/winter_mountain_ridges.webp",
+      "https://www.koricare.kr/link/news/images/winter_sokcho_mountains.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_snow_panorama.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_city_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_snowy_street_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_cleared_path.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_bus_stop_night.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_crossing_snow.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/th/guides/korea/korean_winter/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_korean_winter_hero.webp",
+      "https://www.koricare.kr/link/news/images/winter_small_snowman.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_christmas_lights.webp",
+      "https://www.koricare.kr/link/news/images/winter_palace_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_myeongdong_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeonju_hanok_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeju_snow_trees.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_crater.webp",
+      "https://www.koricare.kr/link/news/images/winter_mountain_ridges.webp",
+      "https://www.koricare.kr/link/news/images/winter_sokcho_mountains.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_snow_panorama.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_city_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_snowy_street_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_cleared_path.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_bus_stop_night.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_crossing_snow.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/vi/guides/korea/korean_winter/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_korean_winter_hero.webp",
+      "https://www.koricare.kr/link/news/images/winter_small_snowman.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_christmas_lights.webp",
+      "https://www.koricare.kr/link/news/images/winter_palace_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_myeongdong_snow_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeonju_hanok_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_jeju_snow_trees.webp",
+      "https://www.koricare.kr/link/news/images/winter_hallasan_crater.webp",
+      "https://www.koricare.kr/link/news/images/winter_mountain_ridges.webp",
+      "https://www.koricare.kr/link/news/images/winter_sokcho_mountains.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_snow_panorama.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_night_city_snow.webp",
+      "https://www.koricare.kr/link/news/images/winter_snowy_street_walk.webp",
+      "https://www.koricare.kr/link/news/images/winter_cleared_path.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_bus_stop_night.webp",
+      "https://www.koricare.kr/link/news/images/winter_seoul_crossing_snow.webp"
     ]
   },
   {
@@ -474,20 +594,74 @@
     ]
   },
   {
+    "loc": "https://www.koricare.kr/link/en/guides/korea/winter_boiler_frozen_pipes/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_boiler_hero.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/th/guides/korea/winter_boiler_frozen_pipes/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_boiler_hero.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/vi/guides/korea/winter_boiler_frozen_pipes/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_boiler_hero.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/en/guides/korea/year_end_tax_settlement/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_year_end_tax_hero.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/th/guides/korea/year_end_tax_settlement/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_year_end_tax_hero.webp"
+    ]
+  },
+  {
+    "loc": "https://www.koricare.kr/link/vi/guides/korea/year_end_tax_settlement/",
+    "lastmod": "2026-12-10",
+    "changefreq": "monthly",
+    "priority": 0.7,
+    "images": [
+      "https://www.koricare.kr/link/news/images/guide_year_end_tax_hero.webp"
+    ]
+  },
+  {
     "loc": "https://www.koricare.kr/link/en/guides/",
-    "lastmod": "2026-11-06",
+    "lastmod": "2026-12-10",
     "changefreq": "weekly",
     "priority": 0.8
   },
   {
     "loc": "https://www.koricare.kr/link/th/guides/",
-    "lastmod": "2026-11-06",
+    "lastmod": "2026-12-10",
     "changefreq": "weekly",
     "priority": 0.8
   },
   {
     "loc": "https://www.koricare.kr/link/vi/guides/",
-    "lastmod": "2026-11-06",
+    "lastmod": "2026-12-10",
     "changefreq": "weekly",
     "priority": 0.8
   }
