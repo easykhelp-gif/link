@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_2dcd7cb1",
+    "date": "2026-12-11",
+    "ts": 1796994241000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.ccbb8c132bb94f6091c30984b1f35f43_T1.jpg",
+    "title": "อิหร่านประกาศวันหยุดเพิ่มเพื่อประหยัดพลังงาน",
+    "link": "https://www.koreaherald.com/article/10967290"
+  },
+  {
+    "id": "hotnews_th_7af70609",
+    "date": "2026-12-11",
+    "ts": 1796993784000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.4c4d985ce8ee45e49e0b5161f5b22bda_T1.jpg",
+    "title": "ญี่ปุ่นทุ่มงบกลาโหม 4.1 แสนล้านดอลลาร์",
+    "link": "https://www.koreaherald.com/article/10967289"
+  },
+  {
+    "id": "hotnews_th_212e7c18",
+    "date": "2026-12-11",
+    "ts": 1796991803000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.21e06a18702a42b989e86eef3a21ee7c_T1.jpg",
+    "title": "รัสเซียโจมตีหลายพื้นที่ในยูเครนทำลายล้างหนัก เสียชีวิตกว่าสิบราย",
+    "link": "https://www.koreaherald.com/article/10967277"
+  },
+  {
+    "id": "hotnews_th_3fef88ee",
+    "date": "2026-12-11",
+    "ts": 1796989916000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.9a8b024f739848e281afcf10c6fd397a_T1.jpg",
+    "title": "แฮกเกอร์เผยข้อมูลพาสปอร์ตคนดังและผู้นำระดับโลก",
+    "link": "https://www.koreaherald.com/article/10967272"
+  },
+  {
+    "id": "hotnews_th_9702f074",
+    "date": "2026-12-11",
+    "ts": 1796989224000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.0ba76a379adc4e3598c88008badf2bc8_T1.jpg",
+    "title": "โซลปฏิเสธข้อกล่าวหาแอบส่งทหารร่วมรบในช่องแคบฮอร์มุ兹",
+    "link": "https://www.koreaherald.com/article/10967269"
+  },
+  {
+    "id": "hotnews_th_3a9fc4da",
+    "date": "2026-12-11",
+    "ts": 1796979712000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210091739_13_k.jpg",
+    "title": "ภาพยนตร์ Possible Love คว้าภาพยนตร์ต่างประเทศยอดเยี่ยมจากชิคาโก",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206161"
+  },
+  {
+    "id": "hotnews_th_fc4aabce",
+    "date": "2026-12-11",
+    "ts": 1796979601000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120114390001300_P2.jpg",
+    "title": "เกาหลีใต้ปรับลดเพดานราคาน้ำมันลง 60 วอนต่อลิตร",
+    "link": "https://en.yna.co.kr/view/AEN20261211005700320"
+  },
+  {
+    "id": "hotnews_th_78dbf379",
+    "date": "2026-12-11",
+    "ts": 1796975566000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P2.jpg",
+    "title": "ศาลรัฐธรรมนูญเตรียมประชุมตุลาการสัปดาห์หน้าคดีถอดถอน โจ ฮีแด",
+    "link": "https://en.yna.co.kr/view/AEN20261211002652315"
+  },
+  {
+    "id": "hotnews_th_21352fae",
+    "date": "2026-12-11",
+    "ts": 1796970771000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "หุ้นโซลร่วงกว่า 5% จากความกังวลทุน AI และดอกเบี้ยเฟด",
+    "link": "https://en.yna.co.kr/view/AEN20261211005900320"
+  },
+  {
+    "id": "hotnews_th_28fc4462",
+    "date": "2026-12-11",
+    "ts": 1796967705000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.6de6635f1a2841f080dc86a59e161409_T1.jpg",
+    "title": "พรรคฝ่ายค้านเกาหลีใต้เดินหน้าค้านการถอดถอนประธานศาลฎีกาผ่านสื่อต่างชาติ",
+    "link": "https://www.koreaherald.com/article/10966893"
+  },
+  {
     "id": "hotnews_th_60393e1b",
     "date": "2026-12-10",
     "ts": 1796943447000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/06/08/PYH2026060820080001300_P2.jpg",
     "title": "เกาหลีใต้จับมือ Nvidia ตั้งศูนย์วิจัยและทดสอบ AI-RAN",
     "link": "https://en.yna.co.kr/view/AEN20261208007200320"
-  },
-  {
-    "id": "hotnews_th_364aae89",
-    "date": "2026-12-08",
-    "ts": 1796696589000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208003900320_01_i_P2.jpg",
-    "title": "Genesis BBQ เปิดสาขาใหม่ 2 แห่งแรกในสิงคโปร์",
-    "link": "https://en.yna.co.kr/view/AEN20261208003900320"
-  },
-  {
-    "id": "hotnews_th_6b7f16c5",
-    "date": "2026-12-08",
-    "ts": 1796696544000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.7195dda01cc34472976d6560d7354501_T1.jpg",
-    "title": "เผยคลิปวิดีโอชายถือไม้ทำร้ายชาวเอเชียในนิวยอร์ก",
-    "link": "https://www.koreaherald.com/article/10962375"
-  },
-  {
-    "id": "hotnews_th_b808d7d7",
-    "date": "2026-12-08",
-    "ts": 1796695947000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-a.v1.20261208.8018b6bd4e5a4b92b05853f31d942a7f_T1.jpg",
-    "title": "หุ้น Hybe ร่วงหลังอัยการสอบสวนคดีทุจริตหุ้น IPO",
-    "link": "https://www.koreaherald.com/article/10962346"
-  },
-  {
-    "id": "hotnews_th_5cbd752c",
-    "date": "2026-12-08",
-    "ts": 1796695275000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208094201_26_k.jpg",
-    "title": "ภาพยนตร์ Possible Love ชิง 4 รางวัลลูกโลกทองคำ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206082"
-  },
-  {
-    "id": "hotnews_th_3f38817e",
-    "date": "2026-12-07",
-    "ts": 1796683492000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208001000315_01_i_P2.jpg",
-    "title": "อี แจ-มยอง เน้นย้ำความสามัคคีในพรรคประชาธิปไตย",
-    "link": "https://en.yna.co.kr/view/AEN20261208001000315"
-  },
-  {
-    "id": "hotnews_th_d2bbc7ee",
-    "date": "2026-12-07",
-    "ts": 1796665926000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120202280031500_P2.jpg",
-    "title": "สี จิ้นผิง อาจส่งสารจาก คิม จองอึน ให้ ทรัมป์ ในการประชุม G20",
-    "link": "https://en.yna.co.kr/view/AEN20261208000300315"
-  },
-  {
-    "id": "hotnews_th_c778d8e6",
-    "date": "2026-12-07",
-    "ts": 1796660386000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208000200315_01_i_P2.jpg",
-    "title": "Hyundai Motor ติดอันดับแบรนด์ที่สร้างผลกระทบต่อสังคมปี 2026 จากนิตยสาร Fast Company",
-    "link": "https://en.yna.co.kr/view/AEN20261208000200315"
-  },
-  {
-    "id": "hotnews_th_9f27b3c7",
-    "date": "2026-12-07",
-    "ts": 1796648642000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.29a52776a3614b6397e12a1da76c5b08_T1.jpg",
-    "title": "นัมคยองจู ยื่นอุทธรณ์คดีล่วงละเมิดทางเพศนักศึกษา",
-    "link": "https://www.koreaherald.com/article/10961788"
-  },
-  {
-    "id": "hotnews_th_4753199c",
-    "date": "2026-12-07",
-    "ts": 1796641548000,
-    "image": "https://img.yna.co.kr/photo/cms/2018/03/14/01/C0A8CAE20000016222DF61E800000E04_P2.jpg",
-    "title": "SM Entertainment แจingความ 2 แฟนคลับต่างชาติบุกรุกบ้านศิลปิน",
-    "link": "https://en.yna.co.kr/view/AEN20261207009800315"
-  },
-  {
-    "id": "hotnews_th_96cc081f",
-    "date": "2026-12-07",
-    "ts": 1796639562000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261207043247_81_e.jpg",
-    "title": "อีเรียกร้องส่งเสริมการท่องเที่ยวภูมิภาคท่ามกลางนักท่องเที่ยวต่างชาติ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206076"
   }
 ]

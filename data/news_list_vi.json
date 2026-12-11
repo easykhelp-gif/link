@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_2dcd7cb1",
+    "date": "2026-12-11",
+    "ts": 1796994241000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.ccbb8c132bb94f6091c30984b1f35f43_T1.jpg",
+    "title": "Iran nghỉ lễ thêm để tiết kiệm năng lượng",
+    "link": "https://www.koreaherald.com/article/10967290"
+  },
+  {
+    "id": "hotnews_vi_7af70609",
+    "date": "2026-12-11",
+    "ts": 1796993784000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.4c4d985ce8ee45e49e0b5161f5b22bda_T1.jpg",
+    "title": "Nhật Bản chi 410 tỷ USD cho kế hoạch quốc phòng 5 năm",
+    "link": "https://www.koreaherald.com/article/10967289"
+  },
+  {
+    "id": "hotnews_vi_212e7c18",
+    "date": "2026-12-11",
+    "ts": 1796991803000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.21e06a18702a42b989e86eef3a21ee7c_T1.jpg",
+    "title": "Hơn 10 người thiệt mạng trong các cuộc không kích của Nga vào Ukraine",
+    "link": "https://www.koreaherald.com/article/10967277"
+  },
+  {
+    "id": "hotnews_vi_3fef88ee",
+    "date": "2026-12-11",
+    "ts": 1796989916000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.9a8b024f739848e281afcf10c6fd397a_T1.jpg",
+    "title": "Lộ thông tin hộ chiếu của nhiều người nổi tiếng và chính trị gia",
+    "link": "https://www.koreaherald.com/article/10967272"
+  },
+  {
+    "id": "hotnews_vi_3a9fc4da",
+    "date": "2026-12-11",
+    "ts": 1796979712000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210091739_13_k.jpg",
+    "title": "Phim 'Possible Love' thắng giải Phim nước ngoài xuất sắc",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206161"
+  },
+  {
+    "id": "hotnews_vi_fc4aabce",
+    "date": "2026-12-11",
+    "ts": 1796979601000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120114390001300_P2.jpg",
+    "title": "Seoul hạ giá trần xăng dầu thêm 60 won mỗi lít từ thứ Bảy",
+    "link": "https://en.yna.co.kr/view/AEN20261211005700320"
+  },
+  {
+    "id": "hotnews_vi_78dbf379",
+    "date": "2026-12-11",
+    "ts": 1796975566000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P2.jpg",
+    "title": "Tòa án Hiến pháp họp về vụ luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261211002652315"
+  },
+  {
+    "id": "hotnews_vi_40d89196",
+    "date": "2026-12-11",
+    "ts": 1796975199000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/10/26/40/PCM20261026000040990_P2.jpg",
+    "title": "Diễn viên Kim Soo-hyun quyên góp 300 triệu won cho binh sĩ bị thương",
+    "link": "https://en.yna.co.kr/view/AEN20261211007400315"
+  },
+  {
+    "id": "hotnews_vi_21352fae",
+    "date": "2026-12-11",
+    "ts": 1796970771000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Chứng khoán Seoul giảm hơn 5% do lo ngại về AI và Fed",
+    "link": "https://en.yna.co.kr/view/AEN20261211005900320"
+  },
+  {
+    "id": "hotnews_vi_28fc4462",
+    "date": "2026-12-11",
+    "ts": 1796967705000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.6de6635f1a2841f080dc86a59e161409_T1.jpg",
+    "title": "Phe đối lập Hàn Quốc đưa vụ luận tội Chánh án ra quốc tế",
+    "link": "https://www.koreaherald.com/article/10966893"
+  },
+  {
     "id": "hotnews_vi_60393e1b",
     "date": "2026-12-10",
     "ts": 1796943447000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/06/08/PYH2026060820080001300_P2.jpg",
     "title": "Hàn Quốc và Nvidia hợp tác lập trung tâm R&D AI-RAN",
     "link": "https://en.yna.co.kr/view/AEN20261208007200320"
-  },
-  {
-    "id": "hotnews_vi_bca19233",
-    "date": "2026-12-08",
-    "ts": 1796696884000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102923060005400_P2.jpg",
-    "title": "Kia Tigers tái ký hợp đồng với cầu thủ Shirakawa",
-    "link": "https://en.yna.co.kr/view/AEN20261208004200315"
-  },
-  {
-    "id": "hotnews_vi_b808d7d7",
-    "date": "2026-12-08",
-    "ts": 1796695947000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-a.v1.20261208.8018b6bd4e5a4b92b05853f31d942a7f_T1.jpg",
-    "title": "Cổ phiếu Hybe giảm do điều tra gian lận IPO",
-    "link": "https://www.koreaherald.com/article/10962346"
-  },
-  {
-    "id": "hotnews_vi_5cbd752c",
-    "date": "2026-12-08",
-    "ts": 1796695275000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208094201_26_k.jpg",
-    "title": "Phim 'Possible Love' nhận 4 đề cử Quả Cầu Vàng",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206082"
-  },
-  {
-    "id": "hotnews_vi_3a97eed0",
-    "date": "2026-12-08",
-    "ts": 1796695213000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.b078de6328014597b0d235fcce8a27f5_T1.jpg",
-    "title": "Chris Hemsworth dẫn bản tin thời tiết trên đài KBS Hàn Quốc",
-    "link": "https://www.koreaherald.com/article/10962315"
-  },
-  {
-    "id": "hotnews_vi_ce7aacc6",
-    "date": "2026-12-08",
-    "ts": 1796692057000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261208095725_78_k.jpg",
-    "title": "Hàn Quốc đạt thặng dư tài khoản vãng lai lớn thứ hai",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206080"
-  },
-  {
-    "id": "hotnews_vi_3f38817e",
-    "date": "2026-12-07",
-    "ts": 1796683492000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208001000315_01_i_P2.jpg",
-    "title": "Tổng thống Lee Jae Myung kêu gọi đảng cầm quyền đoàn kết",
-    "link": "https://en.yna.co.kr/view/AEN20261208001000315"
-  },
-  {
-    "id": "hotnews_vi_d2bbc7ee",
-    "date": "2026-12-07",
-    "ts": 1796665926000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120202280031500_P2.jpg",
-    "title": "Tập Cận Bình có thể truyền đạt ý kiến của Kim Jong-un tới ông Trump",
-    "link": "https://en.yna.co.kr/view/AEN20261208000300315"
-  },
-  {
-    "id": "hotnews_vi_c778d8e6",
-    "date": "2026-12-07",
-    "ts": 1796660386000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/08/AEN20261208000200315_01_i_P2.jpg",
-    "title": "Hyundai Motor vào danh sách 'Brands That Matter 2026' tại Mỹ",
-    "link": "https://en.yna.co.kr/view/AEN20261208000200315"
-  },
-  {
-    "id": "hotnews_vi_9f27b3c7",
-    "date": "2026-12-07",
-    "ts": 1796648642000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.29a52776a3614b6397e12a1da76c5b08_T1.jpg",
-    "title": "Nam Kyung-joo kháng cáo bản án tù vì tấn công tình dục",
-    "link": "https://www.koreaherald.com/article/10961788"
-  },
-  {
-    "id": "hotnews_vi_4753199c",
-    "date": "2026-12-07",
-    "ts": 1796641548000,
-    "image": "https://img.yna.co.kr/photo/cms/2018/03/14/01/C0A8CAE20000016222DF61E800000E04_P2.jpg",
-    "title": "SM Entertainment kiện 2 fan cuồng nước ngoài vì đột nhập nhà nghệ sĩ",
-    "link": "https://en.yna.co.kr/view/AEN20261207009800315"
   }
 ]
