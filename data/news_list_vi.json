@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_9806279d",
+    "date": "2026-12-15",
+    "ts": 1797335478000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121519130006100_P2.jpg",
+    "title": "Quân đội Mỹ lần đầu trưng bày hệ thống IBCS tại Hàn Quốc",
+    "link": "https://en.yna.co.kr/view/AEN20261215011000315"
+  },
+  {
+    "id": "hotnews_vi_a81efd40",
+    "date": "2026-12-15",
+    "ts": 1797332496000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/15/AEN20261215010751315_02_i_P2.jpg",
+    "title": "Thẩm phán nhiều tòa án tại Hàn Quốc tiếc nuối vụ luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261215010751315"
+  },
+  {
+    "id": "hotnews_vi_7706cfde",
+    "date": "2026-12-15",
+    "ts": 1797326350000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502520001300_P2.jpg",
+    "title": "Bộ trưởng Nội vụ Han Jun-ho cam kết làm việc hiệu quả",
+    "link": "https://en.yna.co.kr/view/AEN20261215002551315"
+  },
+  {
+    "id": "hotnews_vi_5f79e115",
+    "date": "2026-12-15",
+    "ts": 1797326045000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121516530001300_P2.jpg",
+    "title": "Cố cầu thủ Choi Dong-won vào Sảnh Danh vọng Thể thao",
+    "link": "https://en.yna.co.kr/view/AEN20261215010500315"
+  },
+  {
+    "id": "hotnews_vi_92f9f422",
+    "date": "2026-12-15",
+    "ts": 1797325001000,
+    "image": "https://img.yna.co.kr/photo/cms/2024/07/26/92/PCM20240726000192003_P2.jpg",
+    "title": "LG Innotek đầu tư 1.100 tỷ won vào chất bán dẫn",
+    "link": "https://en.yna.co.kr/view/AEN20261215010400320"
+  },
+  {
+    "id": "hotnews_vi_11a4eb8e",
+    "date": "2026-12-15",
+    "ts": 1797324263000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.3cdabca225514ed48ce3b678ba627f07_T1.jpg",
+    "title": "Nghệ sĩ Refik Anadol mang triển lãm AI lớn nhất đến Seoul",
+    "link": "https://www.koreaherald.com/article/10970407"
+  },
+  {
+    "id": "hotnews_vi_8d0637cb",
+    "date": "2026-12-15",
+    "ts": 1797321033000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P2.jpg",
+    "title": "Tòa án Tối cao tuyên án cựu Tổng thống Yoon Suk Yeol ngày 24/12",
+    "link": "https://en.yna.co.kr/view/AEN20261215008700315"
+  },
+  {
+    "id": "hotnews_vi_519230d4",
+    "date": "2026-12-15",
+    "ts": 1797318252000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408530001300_P2.jpg",
+    "title": "Lạm phát tại Hàn Quốc dự kiến duy trì ở mức cao",
+    "link": "https://en.yna.co.kr/view/AEN20261215004551320"
+  },
+  {
+    "id": "hotnews_vi_78340bab",
+    "date": "2026-12-15",
+    "ts": 1797315480000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121509480001300_P2.jpg",
+    "title": "Cặp gấu trúc sinh đôi sinh tại Hàn Quốc lên đường về Trung Quốc",
+    "link": "https://en.yna.co.kr/view/AEN20261215006500315"
+  },
+  {
+    "id": "hotnews_vi_bcbf60b5",
+    "date": "2026-12-15",
+    "ts": 1797315406000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
+    "title": "Người giữ visa E tại Hàn Quốc cần xin phép khi đổi việc",
+    "link": "https://www.koreaherald.com/article/10970178"
+  },
+  {
     "id": "hotnews_vi_cf0896ce",
     "date": "2026-12-14",
     "ts": 1797257916000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.4c4d985ce8ee45e49e0b5161f5b22bda_T1.jpg",
     "title": "Nhật Bản chi 410 tỷ USD cho kế hoạch quốc phòng 5 năm",
     "link": "https://www.koreaherald.com/article/10967289"
-  },
-  {
-    "id": "hotnews_vi_212e7c18",
-    "date": "2026-12-11",
-    "ts": 1796991803000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.21e06a18702a42b989e86eef3a21ee7c_T1.jpg",
-    "title": "Hơn 10 người thiệt mạng trong các cuộc không kích của Nga vào Ukraine",
-    "link": "https://www.koreaherald.com/article/10967277"
-  },
-  {
-    "id": "hotnews_vi_3fef88ee",
-    "date": "2026-12-11",
-    "ts": 1796989916000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.9a8b024f739848e281afcf10c6fd397a_T1.jpg",
-    "title": "Lộ thông tin hộ chiếu của nhiều người nổi tiếng và chính trị gia",
-    "link": "https://www.koreaherald.com/article/10967272"
-  },
-  {
-    "id": "hotnews_vi_3a9fc4da",
-    "date": "2026-12-11",
-    "ts": 1796979712000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210091739_13_k.jpg",
-    "title": "Phim 'Possible Love' thắng giải Phim nước ngoài xuất sắc",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206161"
-  },
-  {
-    "id": "hotnews_vi_fc4aabce",
-    "date": "2026-12-11",
-    "ts": 1796979601000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120114390001300_P2.jpg",
-    "title": "Seoul hạ giá trần xăng dầu thêm 60 won mỗi lít từ thứ Bảy",
-    "link": "https://en.yna.co.kr/view/AEN20261211005700320"
-  },
-  {
-    "id": "hotnews_vi_6f4c42a9",
-    "date": "2026-12-11",
-    "ts": 1796976188000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261211035441_2_j.jpg",
-    "title": "Quyền Chánh án cân nhắc kỹ phạm vi thẩm quyền và Hội đồng toàn thể",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206159"
-  },
-  {
-    "id": "hotnews_vi_78dbf379",
-    "date": "2026-12-11",
-    "ts": 1796975566000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P2.jpg",
-    "title": "Tòa án Hiến pháp họp về vụ luận tội Chánh án Jo Hee-de",
-    "link": "https://en.yna.co.kr/view/AEN20261211002652315"
-  },
-  {
-    "id": "hotnews_vi_40d89196",
-    "date": "2026-12-11",
-    "ts": 1796975199000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/10/26/40/PCM20261026000040990_P2.jpg",
-    "title": "Diễn viên Kim Soo-hyun quyên góp 300 triệu won cho binh sĩ bị thương",
-    "link": "https://en.yna.co.kr/view/AEN20261211007400315"
-  },
-  {
-    "id": "hotnews_vi_45bc2b4d",
-    "date": "2026-12-11",
-    "ts": 1796974441000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114670001300_P2.jpg",
-    "title": "Chứng khoán Seoul giảm mạnh hơn 5% do lo ngại về AI và Fed",
-    "link": "https://en.yna.co.kr/view/AEN20261211005852320"
-  },
-  {
-    "id": "hotnews_vi_21352fae",
-    "date": "2026-12-11",
-    "ts": 1796970771000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "Chứng khoán Seoul giảm hơn 5% do lo ngại về AI và Fed",
-    "link": "https://en.yna.co.kr/view/AEN20261211005900320"
-  },
-  {
-    "id": "hotnews_vi_28fc4462",
-    "date": "2026-12-11",
-    "ts": 1796967705000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.6de6635f1a2841f080dc86a59e161409_T1.jpg",
-    "title": "Phe đối lập Hàn Quốc đưa vụ luận tội Chánh án ra quốc tế",
-    "link": "https://www.koreaherald.com/article/10966893"
   }
 ]

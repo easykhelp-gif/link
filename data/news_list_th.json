@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_9806279d",
+    "date": "2026-12-15",
+    "ts": 1797335478000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121519130006100_P2.jpg",
+    "title": "กองทัพสหรัฐฯ ในเกาหลีใต้โชว์ระบบป้องกันภัยทางอากาศ IBCS",
+    "link": "https://en.yna.co.kr/view/AEN20261215011000315"
+  },
+  {
+    "id": "hotnews_th_a81efd40",
+    "date": "2026-12-15",
+    "ts": 1797332496000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/15/AEN20261215010751315_02_i_P2.jpg",
+    "title": "ผู้พิพากษาและนักศึกษาเกาหลีใต้แสดงความกังวลต่อการถอดถอน โจ ฮีแด",
+    "link": "https://en.yna.co.kr/view/AEN20261215010751315"
+  },
+  {
+    "id": "hotnews_th_7706cfde",
+    "date": "2026-12-15",
+    "ts": 1797326350000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502520001300_P2.jpg",
+    "title": "รัฐมนตรีมหาดไทยคนใหม่ฮันจุนโฮเริ่มปฏิบัติหน้าที่แล้ว",
+    "link": "https://en.yna.co.kr/view/AEN20261215002551315"
+  },
+  {
+    "id": "hotnews_th_5f79e115",
+    "date": "2026-12-15",
+    "ts": 1797326045000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121516530001300_P2.jpg",
+    "title": "ชเว ดง-วอน ตำนานเบสบอลเกาหลี ได้รับเลือกเข้าหอเกียรติยศ",
+    "link": "https://en.yna.co.kr/view/AEN20261215010500315"
+  },
+  {
+    "id": "hotnews_th_92f9f422",
+    "date": "2026-12-15",
+    "ts": 1797325001000,
+    "image": "https://img.yna.co.kr/photo/cms/2024/07/26/92/PCM20240726000192003_P2.jpg",
+    "title": "LG Innotek ทุ่ม 1.1 ล้านล้านวอนลงทุนด้านเซมิคอนดักเตอร์",
+    "link": "https://en.yna.co.kr/view/AEN20261215010400320"
+  },
+  {
+    "id": "hotnews_th_11a4eb8e",
+    "date": "2026-12-15",
+    "ts": 1797324263000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.3cdabca225514ed48ce3b678ba627f07_T1.jpg",
+    "title": "นิทรรศการศิลปะ AI ของ Refik Anadol จัดขึ้นที่เกาหลี",
+    "link": "https://www.koreaherald.com/article/10970407"
+  },
+  {
+    "id": "hotnews_th_8d0637cb",
+    "date": "2026-12-15",
+    "ts": 1797321033000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P2.jpg",
+    "title": "ศาลสูงสุดเตรียมตัดสินคดีอดีตประธานาธิบดี ยุน ซอกยอล 24 ธ.ค.นี้",
+    "link": "https://en.yna.co.kr/view/AEN20261215008700315"
+  },
+  {
+    "id": "hotnews_th_519230d4",
+    "date": "2026-12-15",
+    "ts": 1797318252000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408530001300_P2.jpg",
+    "title": "ธนาคารกลางเกาหลีใต้เผยอัตราเงินเฟ้อจะสูงกว่าเป้าหมาย",
+    "link": "https://en.yna.co.kr/view/AEN20261215004551320"
+  },
+  {
+    "id": "hotnews_th_78340bab",
+    "date": "2026-12-15",
+    "ts": 1797315480000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121509480001300_P2.jpg",
+    "title": "แพนด้าแฝด รุ่ยเป่า และ ฮุ่ยเป่า ออกเดินทางไปจีนแล้ว",
+    "link": "https://en.yna.co.kr/view/AEN20261215006500315"
+  },
+  {
+    "id": "hotnews_th_bcbf60b5",
+    "date": "2026-12-15",
+    "ts": 1797315406000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
+    "title": "แรงงานต่างชาติถือวีซ่า E ในเกาหลีใต้เรียกร้องยกเลิกใบยินยอมเปลี่ยนงาน",
+    "link": "https://www.koreaherald.com/article/10970178"
+  },
+  {
     "id": "hotnews_th_cf0896ce",
     "date": "2026-12-14",
     "ts": 1797257916000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.21e06a18702a42b989e86eef3a21ee7c_T1.jpg",
     "title": "รัสเซียโจมตีหลายพื้นที่ในยูเครนทำลายล้างหนัก เสียชีวิตกว่าสิบราย",
     "link": "https://www.koreaherald.com/article/10967277"
-  },
-  {
-    "id": "hotnews_th_3fef88ee",
-    "date": "2026-12-11",
-    "ts": 1796989916000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.9a8b024f739848e281afcf10c6fd397a_T1.jpg",
-    "title": "แฮกเกอร์เผยข้อมูลพาสปอร์ตคนดังและผู้นำระดับโลก",
-    "link": "https://www.koreaherald.com/article/10967272"
-  },
-  {
-    "id": "hotnews_th_9702f074",
-    "date": "2026-12-11",
-    "ts": 1796989224000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.0ba76a379adc4e3598c88008badf2bc8_T1.jpg",
-    "title": "โซลปฏิเสธข้อกล่าวหาแอบส่งทหารร่วมรบในช่องแคบฮอร์มุ兹",
-    "link": "https://www.koreaherald.com/article/10967269"
-  },
-  {
-    "id": "hotnews_th_3a9fc4da",
-    "date": "2026-12-11",
-    "ts": 1796979712000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261210091739_13_k.jpg",
-    "title": "ภาพยนตร์ Possible Love คว้าภาพยนตร์ต่างประเทศยอดเยี่ยมจากชิคาโก",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206161"
-  },
-  {
-    "id": "hotnews_th_fc4aabce",
-    "date": "2026-12-11",
-    "ts": 1796979601000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120114390001300_P2.jpg",
-    "title": "เกาหลีใต้ปรับลดเพดานราคาน้ำมันลง 60 วอนต่อลิตร",
-    "link": "https://en.yna.co.kr/view/AEN20261211005700320"
-  },
-  {
-    "id": "hotnews_th_6f4c42a9",
-    "date": "2026-12-11",
-    "ts": 1796976188000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261211035441_2_j.jpg",
-    "title": "ผู้รักษาราชการแทนประธานศาลสูงสุดจะพิจารณาขอบเขตอำนาจอย่างรอบคอบ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206159"
-  },
-  {
-    "id": "hotnews_th_78dbf379",
-    "date": "2026-12-11",
-    "ts": 1796975566000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P2.jpg",
-    "title": "ศาลรัฐธรรมนูญเตรียมประชุมตุลาการสัปดาห์หน้าคดีถอดถอน โจ ฮีแด",
-    "link": "https://en.yna.co.kr/view/AEN20261211002652315"
-  },
-  {
-    "id": "hotnews_th_40d89196",
-    "date": "2026-12-11",
-    "ts": 1796975199000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/10/26/40/PCM20261026000040990_P2.jpg",
-    "title": "คิมซูฮยอนบริจาค 300 ล้านวอนให้ทหารบาดเจ็บจากระเบิด DMZ",
-    "link": "https://en.yna.co.kr/view/AEN20261211007400315"
-  },
-  {
-    "id": "hotnews_th_45bc2b4d",
-    "date": "2026-12-11",
-    "ts": 1796974441000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114670001300_P2.jpg",
-    "title": "หุ้นโซลร่วงกว่า 5 เปอร์เซ็นต์จากความกังวลเรื่องเงินทุน AI และอัตราดอกเบี้ย Fed",
-    "link": "https://en.yna.co.kr/view/AEN20261211005852320"
-  },
-  {
-    "id": "hotnews_th_21352fae",
-    "date": "2026-12-11",
-    "ts": 1796970771000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "หุ้นโซลร่วงกว่า 5% จากความกังวลทุน AI และดอกเบี้ยเฟด",
-    "link": "https://en.yna.co.kr/view/AEN20261211005900320"
-  },
-  {
-    "id": "hotnews_th_28fc4462",
-    "date": "2026-12-11",
-    "ts": 1796967705000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.6de6635f1a2841f080dc86a59e161409_T1.jpg",
-    "title": "พรรคฝ่ายค้านเกาหลีใต้เดินหน้าค้านการถอดถอนประธานศาลฎีกาผ่านสื่อต่างชาติ",
-    "link": "https://www.koreaherald.com/article/10966893"
   }
 ]
