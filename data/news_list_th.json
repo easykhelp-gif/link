@@ -1,11 +1,91 @@
 [
   {
+    "id": "hotnews_th_d6b971b2",
+    "date": "2026-12-17",
+    "ts": 1797514751000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.f1267a3ad863420faa15ca4acd3a4c98_T1.jpg",
+    "title": "งานประกาศรางวัลส่งท้ายปีสำหรับครีเอเตอร์ชาวต่างชาติในเกาหลี",
+    "link": "https://www.koreaherald.com/article/10973303"
+  },
+  {
+    "id": "hotnews_th_00f141ad",
+    "date": "2026-12-17",
+    "ts": 1797501962000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217010100320_01_i_P2.jpg",
+    "title": "SK Innovation ขายหุ้น SK Incheon Petrochem ให้ Vitol",
+    "link": "https://en.yna.co.kr/view/AEN20261217010100320"
+  },
+  {
+    "id": "hotnews_th_5daa95a4",
+    "date": "2026-12-17",
+    "ts": 1797501214000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217065816_1_e.jpg",
+    "title": "ทีมพิเศษขอหมายจับเจ้าหน้าที่ NEC 3 รายปมข้อมูลลงคะแนนเท็จ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206263"
+  },
+  {
+    "id": "hotnews_th_32e9aea0",
+    "date": "2026-12-17",
+    "ts": 1797499986000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121717120001300_P2.jpg",
+    "title": "ผู้เสนอชื่อประธาน JCS เกาหลีใต้ปัดข่าวการยุบกองกำลังผสมสหรัฐฯ-เกาหลีใต้",
+    "link": "https://en.yna.co.kr/view/AEN20261217008351315"
+  },
+  {
+    "id": "hotnews_th_3cfc8426",
+    "date": "2026-12-17",
+    "ts": 1797499091000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202603/260309090438_94_k.jpg",
+    "title": "กรมอุตุฯ เกาหลีเตือนพื้นที่ตอนกลางมีฝนหรือหิมะ อุณหภูมิลดต่ำวันศุกร์",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206262"
+  },
+  {
+    "id": "hotnews_th_530160bc",
+    "date": "2026-12-17",
+    "ts": 1797497417000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024109_32_k.jpg",
+    "title": "รัฐบาลเกาหลีใต้เริ่มกองทุนตอบ 201.5 ล้านล้านวอน",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206260"
+  },
+  {
+    "id": "hotnews_th_e86703d3",
+    "date": "2026-12-17",
+    "ts": 1797493070000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217034427_30_e.jpg",
+    "title": "ตุลาการศาลรัฐธรรมนูญเผชิญข้อกังวลเรื่องผลประโยชน์ทับซ้อน",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206258"
+  },
+  {
+    "id": "hotnews_th_d4f547ed",
+    "date": "2026-12-17",
+    "ts": 1797492706000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg",
+    "title": "หหุ้นโซลพุ่งขึ้นกว่าร้อยละ 2 จากความหวังเรื่อง AI",
+    "link": "https://en.yna.co.kr/view/AEN20261217006752320"
+  },
+  {
+    "id": "hotnews_th_8568135c",
+    "date": "2026-12-17",
+    "ts": 1797489474000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
+    "title": "รัฐมนตรีต่างประเทศคาดประชุมสุดยอดอี-ทรัมป์ดันความมั่นคง",
+    "link": "https://en.yna.co.kr/view/AEN20261217002652315"
+  },
+  {
     "id": "hotnews_th_0372f91a",
     "date": "2026-12-17",
     "ts": 1797488521000,
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
     "title": "ชาวเกาหลีแห่ฝากเงินเยน หลังค่าเงินร่วงแตะระดับต่ำสุดในรอบ 19 ปี",
     "link": "https://www.koreaherald.com/article/10972899"
+  },
+  {
+    "id": "hotnews_th_3df0d73c",
+    "date": "2026-12-17",
+    "ts": 1797488313000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217040528_8_e.jpg",
+    "title": "สายการบิน Korean Air ควบรวมกิจการ Asiana สำเร็จใน 6 ปี",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206256"
   },
   {
     "id": "hotnews_th_9698f25c",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
     "title": "แรงงานต่างชาติถือวีซ่า E ในเกาหลีใต้เรียกร้องยกเลิกใบยินยอมเปลี่ยนงาน",
     "link": "https://www.koreaherald.com/article/10970178"
-  },
-  {
-    "id": "hotnews_th_cf0896ce",
-    "date": "2026-12-14",
-    "ts": 1797257916000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/rcv.YNA.20261214.PYH2026121408440006200_T1.jpg",
-    "title": "หิมะตกหนักถล่มคังวอน หิมะสะสมบนซอรัคซานทะลุ 1 เมตร",
-    "link": "https://www.koreaherald.com/article/10969264"
-  },
-  {
-    "id": "hotnews_th_109a291f",
-    "date": "2026-12-14",
-    "ts": 1797254774000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/rcv.YNA.20261211.PYH2026121111650001300_T1.jpg",
-    "title": "โครงการ AI ของเกาหลีใต้ได้รับความสนใจนอกวงการเทคโนโลยี",
-    "link": "https://www.koreaherald.com/article/10969260"
-  },
-  {
-    "id": "hotnews_th_a3d8c855",
-    "date": "2026-12-14",
-    "ts": 1797254527000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/14/AEN20261214010800315_02_i_P2.jpg",
-    "title": "รถไฟใต้ดินโซลสาย 1 เปิดให้บริการบางส่วนหลังขัดข้องหลายชั่วโมง",
-    "link": "https://en.yna.co.kr/view/AEN20261214010800315"
-  },
-  {
-    "id": "hotnews_th_ab8f3da6",
-    "date": "2026-12-14",
-    "ts": 1797246721000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/14/AEN20261214009451320_02_i_P2.jpg",
-    "title": "รมว.อุตสาหกรรมเกาหลีใต้เยือนสหรัฐฯ ถกแผนลงทุน",
-    "link": "https://en.yna.co.kr/view/AEN20261214009451320"
-  },
-  {
-    "id": "hotnews_th_fce22cce",
-    "date": "2026-12-14",
-    "ts": 1797243609000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/news-p.v1.20261210.93f2c87c48724a41804869ec10547420_T1.png",
-    "title": "ธนาคารกลางเกาหลีใต้ซื้อทองคำในประเทศ 350 กก. ครั้งแรกในรอบ 13 ปี",
-    "link": "https://www.koreaherald.com/article/10969196"
-  },
-  {
-    "id": "hotnews_th_452df48f",
-    "date": "2026-12-14",
-    "ts": 1797242505000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121403750001300_P2.jpg",
-    "title": "ศาลรัฐธรรมนูญเกาหลีใต้เริ่มกระบวนการถอดถอน โช ฮีแด",
-    "link": "https://en.yna.co.kr/view/AEN20261214008951315"
-  },
-  {
-    "id": "hotnews_th_ef141a37",
-    "date": "2026-12-14",
-    "ts": 1797242416000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214071156_24_e.jpg",
-    "title": "พื้นที่ชายฝั่งตะวันออกเตรียมรับหิมะตกเพิ่มขึ้น",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206199"
-  },
-  {
-    "id": "hotnews_th_78dd68f4",
-    "date": "2026-12-14",
-    "ts": 1797237962000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214050602_96_e.jpg",
-    "title": "พป.คว่ำบาตรการไต่สวนรัฐมนตรีว่าการกระทรวงการรวมชาติ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206196"
-  },
-  {
-    "id": "hotnews_th_503bd378",
-    "date": "2026-12-14",
-    "ts": 1797231727000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/18/PYH2026111801130001300_P2.jpg",
-    "title": "ซน ฮึง-มิน คว้านักกีฬาเกาหลียอดเยี่ยม 10 ปีซ้อน",
-    "link": "https://en.yna.co.kr/view/AEN20261214008300315"
-  },
-  {
-    "id": "hotnews_th_c94f7716",
-    "date": "2026-12-14",
-    "ts": 1797231633000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214025324_80_e.jpg",
-    "title": "พบการละเมิดความปลอดภัย 798 จุดที่ HD Hyundai Heavy Industries",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206191"
   }
 ]

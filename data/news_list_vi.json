@@ -1,11 +1,91 @@
 [
   {
+    "id": "hotnews_vi_d6b971b2",
+    "date": "2026-12-17",
+    "ts": 1797514751000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.f1267a3ad863420faa15ca4acd3a4c98_T1.jpg",
+    "title": "Nghệ sĩ nước ngoài tại Hàn Quốc tụ hội tại lễ trao giải cuối năm",
+    "link": "https://www.koreaherald.com/article/10973303"
+  },
+  {
+    "id": "hotnews_vi_00f141ad",
+    "date": "2026-12-17",
+    "ts": 1797501962000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217010100320_01_i_P2.jpg",
+    "title": "SK Innovation bán 50% cổ phần SK Incheon Petrochem",
+    "link": "https://en.yna.co.kr/view/AEN20261217010100320"
+  },
+  {
+    "id": "hotnews_vi_5daa95a4",
+    "date": "2026-12-17",
+    "ts": 1797501214000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217065816_1_e.jpg",
+    "title": "Đội điều tra xin lệnh bắt giữ 3 quan chức NEC vì dữ liệu bầu cử giả",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206263"
+  },
+  {
+    "id": "hotnews_vi_32e9aea0",
+    "date": "2026-12-17",
+    "ts": 1797499986000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121717120001300_P2.jpg",
+    "title": "Ứng cử viên JCS Kim Gyu-ha bác bỏ khả năng giải thể CFC",
+    "link": "https://en.yna.co.kr/view/AEN20261217008351315"
+  },
+  {
+    "id": "hotnews_vi_3cfc8426",
+    "date": "2026-12-17",
+    "ts": 1797499091000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202603/260309090438_94_k.jpg",
+    "title": "Miền Trung Hàn Quốc sắp có mưa hoặc tuyết",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206262"
+  },
+  {
+    "id": "hotnews_vi_530160bc",
+    "date": "2026-12-17",
+    "ts": 1797497417000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024109_32_k.jpg",
+    "title": "Chính phủ khởi động Quỹ ứng phó tương lai 201.500 tỷ won",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206260"
+  },
+  {
+    "id": "hotnews_vi_e86703d3",
+    "date": "2026-12-17",
+    "ts": 1797493070000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217034427_30_e.jpg",
+    "title": "Lo ngại xung đột lợi ích của Thẩm phán Tòa án Hiến pháp",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206258"
+  },
+  {
+    "id": "hotnews_vi_d4f547ed",
+    "date": "2026-12-17",
+    "ts": 1797492706000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg",
+    "title": "Chứng khoán Seoul tăng hơn 2% nhờ lạc quan về ngành AI",
+    "link": "https://en.yna.co.kr/view/AEN20261217006752320"
+  },
+  {
+    "id": "hotnews_vi_8568135c",
+    "date": "2026-12-17",
+    "ts": 1797489474000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
+    "title": "Tân Bộ trưởng Ngoại giao Lim Woong-soon kỳ vọng về hội nghị Lee-Trump",
+    "link": "https://en.yna.co.kr/view/AEN20261217002652315"
+  },
+  {
     "id": "hotnews_vi_0372f91a",
     "date": "2026-12-17",
     "ts": 1797488521000,
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
     "title": "Người Hàn Quốc ồ ạt gửi tiền tiết kiệm đồng yên",
     "link": "https://www.koreaherald.com/article/10972899"
+  },
+  {
+    "id": "hotnews_vi_3df0d73c",
+    "date": "2026-12-17",
+    "ts": 1797488313000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217040528_8_e.jpg",
+    "title": "Korean Air hoàn tất sáp nhập Asiana sau 6 năm",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206256"
   },
   {
     "id": "hotnews_vi_9698f25c",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
     "title": "Người giữ visa E tại Hàn Quốc cần xin phép khi đổi việc",
     "link": "https://www.koreaherald.com/article/10970178"
-  },
-  {
-    "id": "hotnews_vi_cf0896ce",
-    "date": "2026-12-14",
-    "ts": 1797257916000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/rcv.YNA.20261214.PYH2026121408440006200_T1.jpg",
-    "title": "Tuyết rơi dày đặc tại Gangwon, Seoraksan vượt 1 mét",
-    "link": "https://www.koreaherald.com/article/10969264"
-  },
-  {
-    "id": "hotnews_vi_109a291f",
-    "date": "2026-12-14",
-    "ts": 1797254774000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/rcv.YNA.20261211.PYH2026121111650001300_T1.jpg",
-    "title": "Sáng kiến AI của Hàn Quốc thu hút hơn 5 triệu người tham gia",
-    "link": "https://www.koreaherald.com/article/10969260"
-  },
-  {
-    "id": "hotnews_vi_a3d8c855",
-    "date": "2026-12-14",
-    "ts": 1797254527000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/14/AEN20261214010800315_02_i_P2.jpg",
-    "title": "Tàu điện ngầm Seoul Tuyến 1 hoạt động lại một phần",
-    "link": "https://en.yna.co.kr/view/AEN20261214010800315"
-  },
-  {
-    "id": "hotnews_vi_ab8f3da6",
-    "date": "2026-12-14",
-    "ts": 1797246721000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/14/AEN20261214009451320_02_i_P2.jpg",
-    "title": "Bộ trưởng Công nghiệp Hàn Quốc sắp gặp Howard Lutnick tại Mỹ",
-    "link": "https://en.yna.co.kr/view/AEN20261214009451320"
-  },
-  {
-    "id": "hotnews_vi_fce22cce",
-    "date": "2026-12-14",
-    "ts": 1797243609000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/14/news-p.v1.20261210.93f2c87c48724a41804869ec10547420_T1.png",
-    "title": "Ngân hàng Trung ương Hàn Quốc mua vàng trong nước sau 13 năm",
-    "link": "https://www.koreaherald.com/article/10969196"
-  },
-  {
-    "id": "hotnews_vi_452df48f",
-    "date": "2026-12-14",
-    "ts": 1797242505000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121403750001300_P2.jpg",
-    "title": "Tòa án Hiến pháp họp về việc luận tội Chánh án Jo Hee-de",
-    "link": "https://en.yna.co.kr/view/AEN20261214008951315"
-  },
-  {
-    "id": "hotnews_vi_ef141a37",
-    "date": "2026-12-14",
-    "ts": 1797242416000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214071156_24_e.jpg",
-    "title": "Miền Đông Hàn Quốc sắp có thêm tuyết rơi dày",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206199"
-  },
-  {
-    "id": "hotnews_vi_78dd68f4",
-    "date": "2026-12-14",
-    "ts": 1797237962000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214050602_96_e.jpg",
-    "title": "PPP tẩy chay phiên điều trần đề cử Bộ trưởng Thống nhất",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206196"
-  },
-  {
-    "id": "hotnews_vi_503bd378",
-    "date": "2026-12-14",
-    "ts": 1797231727000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/18/PYH2026111801130001300_P2.jpg",
-    "title": "Son Heung-min là vận động viên xuất sắc nhất Hàn Quốc năm thứ 10",
-    "link": "https://en.yna.co.kr/view/AEN20261214008300315"
-  },
-  {
-    "id": "hotnews_vi_c94f7716",
-    "date": "2026-12-14",
-    "ts": 1797231633000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214025324_80_e.jpg",
-    "title": "Phát hiện 798 vi phạm an toàn tại HD Hyundai Heavy Industries",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206191"
   }
 ]
