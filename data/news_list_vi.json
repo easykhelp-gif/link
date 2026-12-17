@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_0372f91a",
+    "date": "2026-12-17",
+    "ts": 1797488521000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
+    "title": "Người Hàn Quốc ồ ạt gửi tiền tiết kiệm đồng yên",
+    "link": "https://www.koreaherald.com/article/10972899"
+  },
+  {
+    "id": "hotnews_vi_9698f25c",
+    "date": "2026-12-17",
+    "ts": 1797488124000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217007100315_01_i_P2.jpg",
+    "title": "Bộ Lao động Hàn Quốc yêu cầu tăng cường đầu tư an toàn",
+    "link": "https://en.yna.co.kr/view/AEN20261217007100315"
+  },
+  {
+    "id": "hotnews_vi_1540f760",
+    "date": "2026-12-17",
+    "ts": 1797486684000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.6a3f7b16ce6b46f7993eaf59d9e66060_T1.jpg",
+    "title": "Woori Bank bị tấn công mạng, lộ hơn 14.000 dữ liệu",
+    "link": "https://www.koreaherald.com/article/10972833"
+  },
+  {
+    "id": "hotnews_vi_fdcea8fb",
+    "date": "2026-12-17",
+    "ts": 1797486570000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.100a3a3f499b41c5a4f71c6583b76896_T1.jpg",
+    "title": "Số ông bố Hàn Quốc nghỉ chăm con lần đầu vượt 30%",
+    "link": "https://www.koreaherald.com/article/10972827"
+  },
+  {
+    "id": "hotnews_vi_1600fff0",
+    "date": "2026-12-17",
+    "ts": 1797486428000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261216.3be00d8d2dd846ce9d23cb454fd3e0f5_T1.jpg",
+    "title": "Thế hệ thừa kế các tập đoàn chaebol có con đường sự nghiệp khác nhau",
+    "link": "https://www.koreaherald.com/article/10972819"
+  },
+  {
+    "id": "hotnews_vi_5b1e6a72",
+    "date": "2026-12-17",
+    "ts": 1797486318000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217025039_59_e.jpg",
+    "title": "Các nghị sĩ PPP phủ nhận cản trở bắt giữ cựu Tổng thống Yoon",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206254"
+  },
+  {
+    "id": "hotnews_vi_f6d870b0",
+    "date": "2026-12-17",
+    "ts": 1797483999000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216111913_55_k.jpg",
+    "title": "Tòa án Hiến pháp họp toàn thể về vụ luận tội Jo",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206253"
+  },
+  {
+    "id": "hotnews_vi_e6b8c2c8",
+    "date": "2026-12-17",
+    "ts": 1797483579000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.cfb031f3cc694aa38114c353ea2ebf86_T1.jpg",
+    "title": "Xưởng đóng tàu của HD Hyundai tại Philippines đặt tên tàu đầu tiên",
+    "link": "https://www.koreaherald.com/article/10972719"
+  },
+  {
+    "id": "hotnews_vi_4ad649fc",
+    "date": "2026-12-17",
+    "ts": 1797483486000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217100021_39_e.jpg",
+    "title": "Hàn Quốc và Mỹ sẽ chốt thời gian chuyển giao OPCON",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206252"
+  },
+  {
+    "id": "hotnews_vi_3558771d",
+    "date": "2026-12-17",
+    "ts": 1797483029000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217005700320_01_i_P2.jpg",
+    "title": "Shinsegae Gangnam đạt doanh thu 4 nghìn tỷ won đầu tiên tại Hàn Quốc",
+    "link": "https://en.yna.co.kr/view/AEN20261217005700320"
+  },
+  {
     "id": "hotnews_vi_74fb0a22",
     "date": "2026-12-16",
     "ts": 1797454814000,
@@ -318,85 +398,5 @@
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214025324_80_e.jpg",
     "title": "Phát hiện 798 vi phạm an toàn tại HD Hyundai Heavy Industries",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206191"
-  },
-  {
-    "id": "hotnews_vi_50990099",
-    "date": "2026-12-13",
-    "ts": 1797193800000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.b8b3ce9b89f546c39e8b37a911ae25c1_T1.jpg",
-    "title": "Nỗ lực đưa hồ sơ gia đình ly tán Triều Tiên vào UNESCO",
-    "link": "https://www.koreaherald.com/article/10967935"
-  },
-  {
-    "id": "hotnews_vi_585f9c14",
-    "date": "2026-12-13",
-    "ts": 1797193800000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.3386477773754ef8a3c47a8ea79c99a0_T1.jpg",
-    "title": "Hàn Quốc cần chiến lược mới để phát triển công nghệ quân sự AI",
-    "link": "https://www.koreaherald.com/article/10967933"
-  },
-  {
-    "id": "hotnews_vi_27cad81e",
-    "date": "2026-12-13",
-    "ts": 1797169587000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/13/AEN20261213002700315_01_i_P2.jpg",
-    "title": "Sinh viên Hàn Quốc phản đối việc luận tội Chánh án Tối cao viện",
-    "link": "https://en.yna.co.kr/view/AEN20261213002700315"
-  },
-  {
-    "id": "hotnews_vi_b9cfa529",
-    "date": "2026-12-13",
-    "ts": 1797164572000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261210.PYH2026121005560001300_T1.jpg",
-    "title": "Tổng thống Lee bác bỏ cáo buộc cho vay tư nhân",
-    "link": "https://www.koreaherald.com/article/10967988"
-  },
-  {
-    "id": "hotnews_vi_67e146c5",
-    "date": "2026-12-13",
-    "ts": 1797164020000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261212.PRU20261212218401009_T1.jpg",
-    "title": "Số người chết do vụ nổ ở Serbia tăng lên 13 người",
-    "link": "https://www.koreaherald.com/article/10967986"
-  },
-  {
-    "id": "hotnews_vi_73b91c5e",
-    "date": "2026-12-13",
-    "ts": 1797148644000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121307810001300_P2.jpg",
-    "title": "Tổng thống Lee Jae Myung lên đường dự hội nghị thượng đỉnh G20",
-    "link": "https://en.yna.co.kr/view/AEN20261213000551315"
-  },
-  {
-    "id": "hotnews_vi_8e348b41",
-    "date": "2026-12-13",
-    "ts": 1797142479000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.17aef705de9f48988cf7d5e6e2f48d39_T1.jpg",
-    "title": "Bóng chày trở thành xu hướng mới của phim truyền hình Hàn Quốc",
-    "link": "https://www.koreaherald.com/article/10967866"
-  },
-  {
-    "id": "hotnews_vi_340671ca",
-    "date": "2026-12-13",
-    "ts": 1797139628000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.b002029573ef49e7b4726717afb4a87e_T1.jpg",
-    "title": "Nhạc K-pop chào đón mùa lễ hội với nhiều bài hát Giáng sinh mới",
-    "link": "https://www.koreaherald.com/article/10967851"
-  },
-  {
-    "id": "hotnews_vi_f8669415",
-    "date": "2026-12-13",
-    "ts": 1797138049000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.2aceb792610843379100059e4ccb4061_T1.jpg",
-    "title": "Hyundai và Kia vận hành taxi tự lái Cấp độ 4 tại Seoul",
-    "link": "https://www.koreaherald.com/article/10967838"
-  },
-  {
-    "id": "hotnews_vi_f8388125",
-    "date": "2026-12-13",
-    "ts": 1797136917000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261213014402_65_e.jpg",
-    "title": "2 trong 3 người Hàn Quốc không có tôn giáo",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206176"
   }
 ]
