@@ -1,5 +1,117 @@
 [
   {
+    "id": "hotnews_en_be4c9a50",
+    "date": "2026-12-17",
+    "ts": 1797545244000,
+    "image": "",
+    "title": "(EDITORIAL from Korea JoongAng Daily on Dec. 18)",
+    "link": "https://en.yna.co.kr/view/AEN20261218000900315"
+  },
+  {
+    "id": "hotnews_en_6243ad9f",
+    "date": "2026-12-17",
+    "ts": 1797545234000,
+    "image": "",
+    "title": "(EDITORIAL from Korea Times on Dec. 18)",
+    "link": "https://en.yna.co.kr/view/AEN20261218001100315"
+  },
+  {
+    "id": "hotnews_en_eaa18bd2",
+    "date": "2026-12-17",
+    "ts": 1797545224000,
+    "image": "",
+    "title": "(EDITORIAL from Korea Herald on Dec. 18)",
+    "link": "https://en.yna.co.kr/view/AEN20261218001000315"
+  },
+  {
+    "id": "hotnews_en_b7cbacd1",
+    "date": "2026-12-17",
+    "ts": 1797545214000,
+    "image": "",
+    "title": "Top headlines in major S. Korean newspapers",
+    "link": "https://en.yna.co.kr/view/AEN20261218001400315"
+  },
+  {
+    "id": "hotnews_en_d2b8e23e",
+    "date": "2026-12-17",
+    "ts": 1797545097000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722310004200_P2.jpg",
+    "title": "N. Korea's Kim pays tribute to late father at family mausoleum on death anniv.",
+    "link": "https://en.yna.co.kr/view/AEN20261218001300315"
+  },
+  {
+    "id": "hotnews_en_a086bcba",
+    "date": "2026-12-17",
+    "ts": 1797544760000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111712050006000_P2.jpg",
+    "title": "U.S. should rule out sanctions exemptions for N.K. economic zones amid forced labor practices: report",
+    "link": "https://en.yna.co.kr/view/AEN20261218001200315"
+  },
+  {
+    "id": "hotnews_en_e35e7bbc",
+    "date": "2026-12-17",
+    "ts": 1797541209000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006400320_01_i_P2.jpg",
+    "title": "Foreigners offload Korean stocks for 3rd month in Nov.",
+    "link": "https://en.yna.co.kr/view/AEN20261217006400320"
+  },
+  {
+    "id": "hotnews_en_9d734f25",
+    "date": "2026-12-17",
+    "ts": 1797539403000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.41e635a8bcf648119a44d4ce544a71ef_T1.jpg",
+    "title": "[Lee Byung-jong] Hard look at Korea's soft power",
+    "link": "https://www.koreaherald.com/article/10973100"
+  },
+  {
+    "id": "hotnews_en_ccab2c8e",
+    "date": "2026-12-17",
+    "ts": 1797535895000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218000400315_01_i_P2.jpg",
+    "title": "U.N. chief says N. Korea spared when compared with Iran in nonproliferation, cites 'double standards'",
+    "link": "https://en.yna.co.kr/view/AEN20261218000400315"
+  },
+  {
+    "id": "hotnews_en_26883d90",
+    "date": "2026-12-17",
+    "ts": 1797535038000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218000253315_03_i_P2.jpg",
+    "title": "S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
+    "link": "https://en.yna.co.kr/view/AEN20261218000253315"
+  },
+  {
+    "id": "hotnews_en_d368ca3e",
+    "date": "2026-12-17",
+    "ts": 1797532003000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218000300315_02_i_P2.jpg",
+    "title": "USFK civilian employee charged over unlawful retention of classified defense information",
+    "link": "https://en.yna.co.kr/view/AEN20261218000300315"
+  },
+  {
+    "id": "hotnews_en_cbacd826",
+    "date": "2026-12-17",
+    "ts": 1797529852000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218000251315_02_i_P2.jpg",
+    "title": "Lee says hopes Korean defense industry will strengthen Peru's security",
+    "link": "https://en.yna.co.kr/view/AEN20261218000251315"
+  },
+  {
+    "id": "hotnews_en_5d6defc6",
+    "date": "2026-12-17",
+    "ts": 1797525779000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218000200315_01_i_P2.jpg",
+    "title": "Lee, Fujimori hold 1st summit in Lima to discuss cooperation",
+    "link": "https://en.yna.co.kr/view/AEN20261218000200315"
+  },
+  {
+    "id": "hotnews_en_d6b971b2",
+    "date": "2026-12-17",
+    "ts": 1797514751000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.8491abe498694b92828342036a3763c4_T1.jpg",
+    "title": "At year-end awards, foreign creators reflect on building a life in Korea",
+    "link": "https://www.koreaherald.com/article/10973303"
+  },
+  {
     "id": "hotnews_en_a8e28a9f",
     "date": "2026-12-17",
     "ts": 1797510319000,
@@ -8,12 +120,28 @@
     "link": "https://www.koreaherald.com/article/10973280"
   },
   {
+    "id": "hotnews_en_b18c1766",
+    "date": "2026-12-17",
+    "ts": 1797505453000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P2.jpg",
+    "title": "Jo's impeachment not discussed in Constitutional Court's full-bench deliberations: official",
+    "link": "https://en.yna.co.kr/view/AEN20261217003151315"
+  },
+  {
     "id": "hotnews_en_34832741",
     "date": "2026-12-17",
     "ts": 1797505448000,
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/rcv.YNA.20261217.PRU20261217210501009_T1.jpg",
     "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
     "link": "https://www.koreaherald.com/article/10973269"
+  },
+  {
+    "id": "hotnews_en_bff68e09",
+    "date": "2026-12-17",
+    "ts": 1797504390000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261029.eca6ec5abc1742a6a15525db5dc4b9a6_T1.jpg",
+    "title": "SK Innovation to sell 50% stake in SK Incheon Petrochem to Vitol",
+    "link": "https://www.koreaherald.com/article/10973260"
   },
   {
     "id": "hotnews_en_fe778bd4",
@@ -128,6 +256,14 @@
     "link": "https://en.yna.co.kr/view/AEN20261217009800315"
   },
   {
+    "id": "hotnews_en_0cb73f03",
+    "date": "2026-12-17",
+    "ts": 1797495162000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217009500315_02_i_P2.jpg",
+    "title": "Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
+    "link": "https://en.yna.co.kr/view/AEN20261217009500315"
+  },
+  {
     "id": "hotnews_en_aee34647",
     "date": "2026-12-17",
     "ts": 1797494941000,
@@ -184,6 +320,14 @@
     "link": "https://en.yna.co.kr/view/AEN20261217008200320"
   },
   {
+    "id": "hotnews_en_ec5d8b7c",
+    "date": "2026-12-17",
+    "ts": 1797491712000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716600001300_P2.jpg",
+    "title": "JCS chief nominee vows to build 'strong' military amid complex security threats",
+    "link": "https://en.yna.co.kr/view/AEN20261217008300315"
+  },
+  {
     "id": "hotnews_en_6856f27b",
     "date": "2026-12-17",
     "ts": 1797491608000,
@@ -206,6 +350,14 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
     "title": "New FM Lim expects Lee-Trump summit to advance security talks, including on nuclear subs",
     "link": "https://en.yna.co.kr/view/AEN20261217002652315"
+  },
+  {
+    "id": "hotnews_en_c1c6bc37",
+    "date": "2026-12-17",
+    "ts": 1797489198000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Seoul stocks soar over 2 pct. on renewed AI trade optimism",
+    "link": "https://en.yna.co.kr/view/AEN20261217006800320"
   },
   {
     "id": "hotnews_en_d04f1df9",
@@ -246,157 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617200006200_P2.jpg",
     "title": "S. Korean military rejects reports of inadequate action in leadup to DMZ mine blast",
     "link": "https://en.yna.co.kr/view/AEN20261217007000315"
-  },
-  {
-    "id": "hotnews_en_9f631ef5",
-    "date": "2026-12-17",
-    "ts": 1797488663000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.362538559d284a8c9df0355f0b1be46c_T1.jpg",
-    "title": "Shinsegae Gangnam branch tops W4tr in annual sales",
-    "link": "https://www.koreaherald.com/article/10972900"
-  },
-  {
-    "id": "hotnews_en_0a32194f",
-    "date": "2026-12-17",
-    "ts": 1797488621000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217007200315_02_i_P2.jpg",
-    "title": "N. Korea commemorates 15th anniv. of former leader Kim Jong-il's death",
-    "link": "https://en.yna.co.kr/view/AEN20261217007200315"
-  },
-  {
-    "id": "hotnews_en_0372f91a",
-    "date": "2026-12-17",
-    "ts": 1797488521000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
-    "title": "Koreans pile into yen deposits as currency nears 19-year low",
-    "link": "https://www.koreaherald.com/article/10972899"
-  },
-  {
-    "id": "hotnews_en_3c87e3a6",
-    "date": "2026-12-17",
-    "ts": 1797488442000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P2.jpg",
-    "title": "Korean Series champions Lions re-sign 2 foreign players",
-    "link": "https://en.yna.co.kr/view/AEN20261217007300315"
-  },
-  {
-    "id": "hotnews_en_3df0d73c",
-    "date": "2026-12-17",
-    "ts": 1797488313000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217101338_1_k.jpg",
-    "title": "Integrated Korean Air Takes Off After 6-Year Merger with Asiana",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206256"
-  },
-  {
-    "id": "hotnews_en_9698f25c",
-    "date": "2026-12-17",
-    "ts": 1797488124000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217007100315_01_i_P2.jpg",
-    "title": "Labor ministry urges chipmakers to consider bolstering safety investments",
-    "link": "https://en.yna.co.kr/view/AEN20261217007100315"
-  },
-  {
-    "id": "hotnews_en_f9361384",
-    "date": "2026-12-17",
-    "ts": 1797487636000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217000452315_01_i_P2.jpg",
-    "title": "U.N. adopts N. Korean human rights resolution in 1st vote since 2015; U.S. abstains",
-    "link": "https://en.yna.co.kr/view/AEN20261217000452315"
-  },
-  {
-    "id": "hotnews_en_03a2f0b3",
-    "date": "2026-12-17",
-    "ts": 1797487390000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006900315_01_i_P2.jpg",
-    "title": "PM calls for turning opportunities surrounding Arctic shipping route into new growth engine",
-    "link": "https://en.yna.co.kr/view/AEN20261217006900315"
-  },
-  {
-    "id": "hotnews_en_67119f23",
-    "date": "2026-12-17",
-    "ts": 1797487188000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.6ceb9c8ffda9426eb31dcfc8cb3733a8_T1.jpg",
-    "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
-    "link": "https://www.koreaherald.com/article/10972847"
-  },
-  {
-    "id": "hotnews_en_94c80d34",
-    "date": "2026-12-17",
-    "ts": 1797487061000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006600320_03_i_P2.jpg",
-    "title": "S. Korea targets offshore landing of reusable rocket booster by 2035",
-    "link": "https://en.yna.co.kr/view/AEN20261217006600320"
-  },
-  {
-    "id": "hotnews_en_2039a26a",
-    "date": "2026-12-17",
-    "ts": 1797486992000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217105443_64_k.jpg",
-    "title": "6 CSAT Cheaters Using Smart Devices Barred from Exam for 10 Years",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206255"
-  },
-  {
-    "id": "hotnews_en_492c9a42",
-    "date": "2026-12-17",
-    "ts": 1797486859000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.77fa91c4424047efae046f92f7ef997e_T1.jpg",
-    "title": "Nasdaq runs 23 hours now. Can Kospi go round the clock?",
-    "link": "https://www.koreaherald.com/article/10972839"
-  },
-  {
-    "id": "hotnews_en_1540f760",
-    "date": "2026-12-17",
-    "ts": 1797486684000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.6a3f7b16ce6b46f7993eaf59d9e66060_T1.jpg",
-    "title": "Woori Bank hit by suspected AI-powered cyberattack, over 14,000 data records exposed",
-    "link": "https://www.koreaherald.com/article/10972833"
-  },
-  {
-    "id": "hotnews_en_fdcea8fb",
-    "date": "2026-12-17",
-    "ts": 1797486570000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.100a3a3f499b41c5a4f71c6583b76896_T1.jpg",
-    "title": "Fathers account for over one-third of parental leave users",
-    "link": "https://www.koreaherald.com/article/10972827"
-  },
-  {
-    "id": "hotnews_en_726defa5",
-    "date": "2026-12-17",
-    "ts": 1797486547000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-a.v1.20261217.966cf62796f44ee0b4f7fe44e261f101_T1.png",
-    "title": "Boston Dynamics shows Atlas sorting auto parts for Hyundai",
-    "link": "https://www.koreaherald.com/article/10972825"
-  },
-  {
-    "id": "hotnews_en_1600fff0",
-    "date": "2026-12-17",
-    "ts": 1797486428000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261216.3be00d8d2dd846ce9d23cb454fd3e0f5_T1.jpg",
-    "title": "Korea’s chaebol heirs take different career paths",
-    "link": "https://www.koreaherald.com/article/10972819"
-  },
-  {
-    "id": "hotnews_en_5b1e6a72",
-    "date": "2026-12-17",
-    "ts": 1797486318000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217025039_59_e.jpg",
-    "title": "PPP Lawmakers Deny Obstructing Arrest of Ex-President Yoon at First Hearing",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206254"
-  },
-  {
-    "id": "hotnews_en_765e2ce1",
-    "date": "2026-12-17",
-    "ts": 1797485913000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006500320_01_i_P2.jpg",
-    "title": "S. Korean firms set sights on robotics at CES 2027",
-    "link": "https://en.yna.co.kr/view/AEN20261217006500320"
-  },
-  {
-    "id": "hotnews_en_0a4b172f",
-    "date": "2026-12-17",
-    "ts": 1797485712000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-a.v1.20261217.4276ec3b8f5e45c08121acf20d20d8a7_T1.jpg",
-    "title": "Palliser calls on Shinsegae to sell stake in Samsung Life",
-    "link": "https://www.koreaherald.com/article/10972794"
   }
 ]

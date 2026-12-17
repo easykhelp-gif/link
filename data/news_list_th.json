@@ -1,5 +1,69 @@
 [
   {
+    "id": "hotnews_th_be4c9a50",
+    "date": "2026-12-17",
+    "ts": 1797545244000,
+    "image": "",
+    "title": "ผู้พิพากษาเกาหลีลาออกและประท้วงหลังถอดถอน โจ ฮี-เด",
+    "link": "https://en.yna.co.kr/view/AEN20261218000900315"
+  },
+  {
+    "id": "hotnews_th_6243ad9f",
+    "date": "2026-12-17",
+    "ts": 1797545234000,
+    "image": "",
+    "title": "ประธานาธิบดีอีแจมยองเตรียมพบโดนัลด์ ทรัมป์ ที่รีสอร์ทมาร์-อาร์-ลาโก",
+    "link": "https://en.yna.co.kr/view/AEN20261218001100315"
+  },
+  {
+    "id": "hotnews_th_eaa18bd2",
+    "date": "2026-12-17",
+    "ts": 1797545224000,
+    "image": "",
+    "title": "รัฐบาลเกาหลีใต้ผลักดัน AI แห่งชาติ แต่ต้องสร้างความเชื่อมั่นให้ได้",
+    "link": "https://en.yna.co.kr/view/AEN20261218001000315"
+  },
+  {
+    "id": "hotnews_th_b7cbacd1",
+    "date": "2026-12-17",
+    "ts": 1797545214000,
+    "image": "",
+    "title": "พาดหัวข่าวหนังสือพิมพ์เกาหลีใต้ประจำวันที่ 18 ธันวาคม",
+    "link": "https://en.yna.co.kr/view/AEN20261218001400315"
+  },
+  {
+    "id": "hotnews_th_d2b8e23e",
+    "date": "2026-12-17",
+    "ts": 1797545097000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722310004200_P2.jpg",
+    "title": "คิม จองอึน รำลึกครบรอบ 15 ปี การอสัญกรรมของ คิม จองอิล",
+    "link": "https://en.yna.co.kr/view/AEN20261218001300315"
+  },
+  {
+    "id": "hotnews_th_a086bcba",
+    "date": "2026-12-17",
+    "ts": 1797544760000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111712050006000_P2.jpg",
+    "title": "รายงานสหรัฐแนะตัดยกเว้นคว่ำบาตรเขตเศรษฐกิจเกาหลีเหนือ",
+    "link": "https://en.yna.co.kr/view/AEN20261218001200315"
+  },
+  {
+    "id": "hotnews_th_e35e7bbc",
+    "date": "2026-12-17",
+    "ts": 1797541209000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006400320_01_i_P2.jpg",
+    "title": "นักลงทุนต่างชาติเทขายหุ้นเกาหลีต่อเนื่องเป็นเดือนที่ 3 ในเดือนพฤศจิกายน",
+    "link": "https://en.yna.co.kr/view/AEN20261217006400320"
+  },
+  {
+    "id": "hotnews_th_9d734f25",
+    "date": "2026-12-17",
+    "ts": 1797539403000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.41e635a8bcf648119a44d4ce544a71ef_T1.jpg",
+    "title": "วิเคราะห์ความจริงเรื่องซอฟต์พาวเวอร์ของเกาหลีใต้",
+    "link": "https://www.koreaherald.com/article/10973100"
+  },
+  {
     "id": "hotnews_th_d6b971b2",
     "date": "2026-12-17",
     "ts": 1797514751000,
@@ -64,12 +128,28 @@
     "link": "https://en.yna.co.kr/view/AEN20261217006752320"
   },
   {
+    "id": "hotnews_th_ec5d8b7c",
+    "date": "2026-12-17",
+    "ts": 1797491712000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716600001300_P2.jpg",
+    "title": "ว่าที่ประธาน JCS เกาหลีใต้สัญญาพัฒนา \"กองทัพที่แข็งแกร่ง\"",
+    "link": "https://en.yna.co.kr/view/AEN20261217008300315"
+  },
+  {
     "id": "hotnews_th_8568135c",
     "date": "2026-12-17",
     "ts": 1797489474000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
     "title": "รัฐมนตรีต่างประเทศคาดประชุมสุดยอดอี-ทรัมป์ดันความมั่นคง",
     "link": "https://en.yna.co.kr/view/AEN20261217002652315"
+  },
+  {
+    "id": "hotnews_th_c1c6bc37",
+    "date": "2026-12-17",
+    "ts": 1797489198000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "หุ้นโซลพุ่งขึ้นกว่าร้อยละ 2 จากความหวังหุ้น AI ฟื้นตัว",
+    "link": "https://en.yna.co.kr/view/AEN20261217006800320"
   },
   {
     "id": "hotnews_th_0372f91a",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.63aa20de382746b1bf041ddbb629ec3e_T1.jpg",
     "title": "K bank เปิดตัวระบบบริหารจัดการ AI เสริมความปลอดภัย",
     "link": "https://www.koreaherald.com/article/10971513"
-  },
-  {
-    "id": "hotnews_th_9806279d",
-    "date": "2026-12-15",
-    "ts": 1797335478000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121519130006100_P2.jpg",
-    "title": "กองทัพสหรัฐฯ ในเกาหลีใต้โชว์ระบบป้องกันภัยทางอากาศ IBCS",
-    "link": "https://en.yna.co.kr/view/AEN20261215011000315"
-  },
-  {
-    "id": "hotnews_th_a81efd40",
-    "date": "2026-12-15",
-    "ts": 1797332496000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/15/AEN20261215010751315_02_i_P2.jpg",
-    "title": "ผู้พิพากษาและนักศึกษาเกาหลีใต้แสดงความกังวลต่อการถอดถอน โจ ฮีแด",
-    "link": "https://en.yna.co.kr/view/AEN20261215010751315"
-  },
-  {
-    "id": "hotnews_th_7706cfde",
-    "date": "2026-12-15",
-    "ts": 1797326350000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502520001300_P2.jpg",
-    "title": "รัฐมนตรีมหาดไทยคนใหม่ฮันจุนโฮเริ่มปฏิบัติหน้าที่แล้ว",
-    "link": "https://en.yna.co.kr/view/AEN20261215002551315"
-  },
-  {
-    "id": "hotnews_th_5f79e115",
-    "date": "2026-12-15",
-    "ts": 1797326045000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121516530001300_P2.jpg",
-    "title": "ชเว ดง-วอน ตำนานเบสบอลเกาหลี ได้รับเลือกเข้าหอเกียรติยศ",
-    "link": "https://en.yna.co.kr/view/AEN20261215010500315"
-  },
-  {
-    "id": "hotnews_th_92f9f422",
-    "date": "2026-12-15",
-    "ts": 1797325001000,
-    "image": "https://img.yna.co.kr/photo/cms/2024/07/26/92/PCM20240726000192003_P2.jpg",
-    "title": "LG Innotek ทุ่ม 1.1 ล้านล้านวอนลงทุนด้านเซมิคอนดักเตอร์",
-    "link": "https://en.yna.co.kr/view/AEN20261215010400320"
-  },
-  {
-    "id": "hotnews_th_11a4eb8e",
-    "date": "2026-12-15",
-    "ts": 1797324263000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.3cdabca225514ed48ce3b678ba627f07_T1.jpg",
-    "title": "นิทรรศการศิลปะ AI ของ Refik Anadol จัดขึ้นที่เกาหลี",
-    "link": "https://www.koreaherald.com/article/10970407"
-  },
-  {
-    "id": "hotnews_th_8d0637cb",
-    "date": "2026-12-15",
-    "ts": 1797321033000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P2.jpg",
-    "title": "ศาลสูงสุดเตรียมตัดสินคดีอดีตประธานาธิบดี ยุน ซอกยอล 24 ธ.ค.นี้",
-    "link": "https://en.yna.co.kr/view/AEN20261215008700315"
-  },
-  {
-    "id": "hotnews_th_519230d4",
-    "date": "2026-12-15",
-    "ts": 1797318252000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408530001300_P2.jpg",
-    "title": "ธนาคารกลางเกาหลีใต้เผยอัตราเงินเฟ้อจะสูงกว่าเป้าหมาย",
-    "link": "https://en.yna.co.kr/view/AEN20261215004551320"
-  },
-  {
-    "id": "hotnews_th_78340bab",
-    "date": "2026-12-15",
-    "ts": 1797315480000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121509480001300_P2.jpg",
-    "title": "แพนด้าแฝด รุ่ยเป่า และ ฮุ่ยเป่า ออกเดินทางไปจีนแล้ว",
-    "link": "https://en.yna.co.kr/view/AEN20261215006500315"
-  },
-  {
-    "id": "hotnews_th_bcbf60b5",
-    "date": "2026-12-15",
-    "ts": 1797315406000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
-    "title": "แรงงานต่างชาติถือวีซ่า E ในเกาหลีใต้เรียกร้องยกเลิกใบยินยอมเปลี่ยนงาน",
-    "link": "https://www.koreaherald.com/article/10970178"
   }
 ]

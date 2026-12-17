@@ -1,5 +1,69 @@
 [
   {
+    "id": "hotnews_vi_be4c9a50",
+    "date": "2026-12-17",
+    "ts": 1797545244000,
+    "image": "",
+    "title": "Khủng hoảng tư pháp Hàn Quốc sau vụ luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261218000900315"
+  },
+  {
+    "id": "hotnews_vi_6243ad9f",
+    "date": "2026-12-17",
+    "ts": 1797545234000,
+    "image": "",
+    "title": "Tổng thống Lee Jae Myung gặp Donald Trump tại Mar-a-Lago",
+    "link": "https://en.yna.co.kr/view/AEN20261218001100315"
+  },
+  {
+    "id": "hotnews_vi_eaa18bd2",
+    "date": "2026-12-17",
+    "ts": 1797545224000,
+    "image": "",
+    "title": "AI công cộng của Hàn Quốc cần tạo niềm tin qua độ tin cậy",
+    "link": "https://en.yna.co.kr/view/AEN20261218001000315"
+  },
+  {
+    "id": "hotnews_vi_b7cbacd1",
+    "date": "2026-12-17",
+    "ts": 1797545214000,
+    "image": "",
+    "title": "Điểm tin báo chí lớn tại Hàn Quốc ngày 18 tháng 12",
+    "link": "https://en.yna.co.kr/view/AEN20261218001400315"
+  },
+  {
+    "id": "hotnews_vi_d2b8e23e",
+    "date": "2026-12-17",
+    "ts": 1797545097000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722310004200_P2.jpg",
+    "title": "Kim Jong-un tưởng niệm 15 năm ngày mất của cha",
+    "link": "https://en.yna.co.kr/view/AEN20261218001300315"
+  },
+  {
+    "id": "hotnews_vi_a086bcba",
+    "date": "2026-12-17",
+    "ts": 1797544760000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111712050006000_P2.jpg",
+    "title": "Mỹ không nên miễn trừ trừng phạt cho khu kinh tế Triều Tiên",
+    "link": "https://en.yna.co.kr/view/AEN20261218001200315"
+  },
+  {
+    "id": "hotnews_vi_e35e7bbc",
+    "date": "2026-12-17",
+    "ts": 1797541209000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217006400320_01_i_P2.jpg",
+    "title": "Nhà đầu tư nước ngoài bán ròng cổ phiếu Hàn Quốc tháng 11",
+    "link": "https://en.yna.co.kr/view/AEN20261217006400320"
+  },
+  {
+    "id": "hotnews_vi_9d734f25",
+    "date": "2026-12-17",
+    "ts": 1797539403000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.41e635a8bcf648119a44d4ce544a71ef_T1.jpg",
+    "title": "Sức mạnh mềm của Hàn Quốc: Thành công văn hóa và thử thách",
+    "link": "https://www.koreaherald.com/article/10973100"
+  },
+  {
     "id": "hotnews_vi_d6b971b2",
     "date": "2026-12-17",
     "ts": 1797514751000,
@@ -64,12 +128,28 @@
     "link": "https://en.yna.co.kr/view/AEN20261217006752320"
   },
   {
+    "id": "hotnews_vi_ec5d8b7c",
+    "date": "2026-12-17",
+    "ts": 1797491712000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716600001300_P2.jpg",
+    "title": "Ứng viên JCS Hàn Quốc cam kết xây dựng quân đội mạnh mẽ",
+    "link": "https://en.yna.co.kr/view/AEN20261217008300315"
+  },
+  {
     "id": "hotnews_vi_8568135c",
     "date": "2026-12-17",
     "ts": 1797489474000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
     "title": "Tân Bộ trưởng Ngoại giao Lim Woong-soon kỳ vọng về hội nghị Lee-Trump",
     "link": "https://en.yna.co.kr/view/AEN20261217002652315"
+  },
+  {
+    "id": "hotnews_vi_c1c6bc37",
+    "date": "2026-12-17",
+    "ts": 1797489198000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Chứng khoán Seoul tăng hơn 2% nhờ kỳ vọng vào AI",
+    "link": "https://en.yna.co.kr/view/AEN20261217006800320"
   },
   {
     "id": "hotnews_vi_0372f91a",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.63aa20de382746b1bf041ddbb629ec3e_T1.jpg",
     "title": "K bank áp dụng khung quản trị AI để tăng cường quản lý rủi ro",
     "link": "https://www.koreaherald.com/article/10971513"
-  },
-  {
-    "id": "hotnews_vi_9806279d",
-    "date": "2026-12-15",
-    "ts": 1797335478000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121519130006100_P2.jpg",
-    "title": "Quân đội Mỹ lần đầu trưng bày hệ thống IBCS tại Hàn Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261215011000315"
-  },
-  {
-    "id": "hotnews_vi_a81efd40",
-    "date": "2026-12-15",
-    "ts": 1797332496000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/15/AEN20261215010751315_02_i_P2.jpg",
-    "title": "Thẩm phán nhiều tòa án tại Hàn Quốc tiếc nuối vụ luận tội Chánh án Jo Hee-de",
-    "link": "https://en.yna.co.kr/view/AEN20261215010751315"
-  },
-  {
-    "id": "hotnews_vi_7706cfde",
-    "date": "2026-12-15",
-    "ts": 1797326350000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502520001300_P2.jpg",
-    "title": "Bộ trưởng Nội vụ Han Jun-ho cam kết làm việc hiệu quả",
-    "link": "https://en.yna.co.kr/view/AEN20261215002551315"
-  },
-  {
-    "id": "hotnews_vi_5f79e115",
-    "date": "2026-12-15",
-    "ts": 1797326045000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121516530001300_P2.jpg",
-    "title": "Cố cầu thủ Choi Dong-won vào Sảnh Danh vọng Thể thao",
-    "link": "https://en.yna.co.kr/view/AEN20261215010500315"
-  },
-  {
-    "id": "hotnews_vi_92f9f422",
-    "date": "2026-12-15",
-    "ts": 1797325001000,
-    "image": "https://img.yna.co.kr/photo/cms/2024/07/26/92/PCM20240726000192003_P2.jpg",
-    "title": "LG Innotek đầu tư 1.100 tỷ won vào chất bán dẫn",
-    "link": "https://en.yna.co.kr/view/AEN20261215010400320"
-  },
-  {
-    "id": "hotnews_vi_11a4eb8e",
-    "date": "2026-12-15",
-    "ts": 1797324263000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.3cdabca225514ed48ce3b678ba627f07_T1.jpg",
-    "title": "Nghệ sĩ Refik Anadol mang triển lãm AI lớn nhất đến Seoul",
-    "link": "https://www.koreaherald.com/article/10970407"
-  },
-  {
-    "id": "hotnews_vi_8d0637cb",
-    "date": "2026-12-15",
-    "ts": 1797321033000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P2.jpg",
-    "title": "Tòa án Tối cao tuyên án cựu Tổng thống Yoon Suk Yeol ngày 24/12",
-    "link": "https://en.yna.co.kr/view/AEN20261215008700315"
-  },
-  {
-    "id": "hotnews_vi_519230d4",
-    "date": "2026-12-15",
-    "ts": 1797318252000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121408530001300_P2.jpg",
-    "title": "Lạm phát tại Hàn Quốc dự kiến duy trì ở mức cao",
-    "link": "https://en.yna.co.kr/view/AEN20261215004551320"
-  },
-  {
-    "id": "hotnews_vi_78340bab",
-    "date": "2026-12-15",
-    "ts": 1797315480000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121509480001300_P2.jpg",
-    "title": "Cặp gấu trúc sinh đôi sinh tại Hàn Quốc lên đường về Trung Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261215006500315"
-  },
-  {
-    "id": "hotnews_vi_bcbf60b5",
-    "date": "2026-12-15",
-    "ts": 1797315406000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.ed63a3fe4475472a90305a017b38496f_T1.jpg",
-    "title": "Người giữ visa E tại Hàn Quốc cần xin phép khi đổi việc",
-    "link": "https://www.koreaherald.com/article/10970178"
   }
 ]
