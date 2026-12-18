@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_63271b97",
+    "date": "2026-12-18",
+    "ts": 1797571968000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.593def4c6cc0467592ca73ae0f6cbfef_T1.jpg",
+    "title": "แฟนคลับ BTS พบกับงานอีเวนต์ Army Madang ที่สนามบินชางงี สิงคโปร์",
+    "link": "https://www.koreaherald.com/article/10974102"
+  },
+  {
+    "id": "hotnews_th_798b6b7e",
+    "date": "2026-12-18",
+    "ts": 1797570002000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704070001300_P2.jpg",
+    "title": "พนักงานธนาคารกลางเกาหลีประท้วงแผนย้ายสำนักงานใหญ่ออกจากโซล",
+    "link": "https://en.yna.co.kr/view/AEN20261218003451320"
+  },
+  {
+    "id": "hotnews_th_48046e08",
+    "date": "2026-12-18",
+    "ts": 1797568213000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121809690001300_P2.jpg",
+    "title": "โรเบร์โต โมเรโน กุนซือทีมชาติเกาหลีใต้ตั้งเป้าคว้าแชมป์เอเชียนคัพ",
+    "link": "https://en.yna.co.kr/view/AEN20261218007000315"
+  },
+  {
+    "id": "hotnews_th_2ae42e43",
+    "date": "2026-12-18",
+    "ts": 1797562815000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.d2e78d9fbb6f4381932afb1656d88ac6_T1.png",
+    "title": "AI ช่วยหญิงไทยชนะคดีบริษัทแต่งงาน แม้คู่กรณีมีทนายความ",
+    "link": "https://www.koreaherald.com/article/10973950"
+  },
+  {
+    "id": "hotnews_th_c0b59d4b",
+    "date": "2026-12-18",
+    "ts": 1797562804000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/03/19/38/PCM20260319000138990_P2.jpg",
+    "title": "กระทรวงงบประมาณเกาหลีใต้จับมือ SK hynix หนุนเทคโนโลยีลดคาร์บอน",
+    "link": "https://en.yna.co.kr/view/AEN20261218006500320"
+  },
+  {
+    "id": "hotnews_th_df33dbdc",
+    "date": "2026-12-18",
+    "ts": 1797562518000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218002951320_01_i_P2.jpg",
+    "title": "ฮุนไดเพิ่มลงทุนศูนย์ข้อมูล AI ที่Saemangeum เป็น 10ล้านล้านวอน",
+    "link": "https://en.yna.co.kr/view/AEN20261218002951320"
+  },
+  {
+    "id": "hotnews_th_ab90e4b6",
+    "date": "2026-12-18",
+    "ts": 1797562256000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/09/02/05/PCM20260902000005990_P2.jpg",
+    "title": "เกาหลีใต้ไฟเขียวจ่ายเงินงวดที่ 2 โครงการพลังงานเท็กซัส",
+    "link": "https://en.yna.co.kr/view/AEN20261218006151320"
+  },
+  {
+    "id": "hotnews_th_119cc263",
+    "date": "2026-12-18",
+    "ts": 1797560730000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-a.v1.20261218.0ba19e74c8a14618a74d6b7a03f0025d_T1.jpg",
+    "title": "นักศึกษามหาวิทยาลัยเกาหลีคัดค้านการถอดถอนประธานศาลสูงสุด",
+    "link": "https://www.koreaherald.com/article/10973848"
+  },
+  {
+    "id": "hotnews_th_d6604f80",
+    "date": "2026-12-18",
+    "ts": 1797559796000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121804840031500_P2.jpg",
+    "title": "คะแนนนิยมของประธานาธิบดี อี แจมยอง ลดลงเหลือ 31 เปอร์เซ็นต์",
+    "link": "https://en.yna.co.kr/view/AEN20261218004500315"
+  },
+  {
+    "id": "hotnews_th_5a7b4d4d",
+    "date": "2026-12-18",
+    "ts": 1797559736000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218004600320_02_i_P2.jpg",
+    "title": "ซัมซุง C&T คว้างานสร้างโรงไฟฟ้าสิงคโปร์",
+    "link": "https://en.yna.co.kr/view/AEN20261218004600320"
+  },
+  {
     "id": "hotnews_th_be4c9a50",
     "date": "2026-12-17",
     "ts": 1797545244000,
@@ -318,85 +398,5 @@
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216043406_72_e.jpg",
     "title": "แท็กซี่ไร้คนขับเริ่มทดลองให้บริการที่ย่านซังอัมในโซล",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206237"
-  },
-  {
-    "id": "hotnews_th_e95c432b",
-    "date": "2026-12-16",
-    "ts": 1797408113000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P2.jpg",
-    "title": "เกาหลีเหนือยิงกระสุนไม่ทราบฝ่ายไปทางทะเลเหลือง",
-    "link": "https://en.yna.co.kr/view/AEN20261209009100315"
-  },
-  {
-    "id": "hotnews_th_a2d61761",
-    "date": "2026-12-16",
-    "ts": 1797407155000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/16/AEN20261216008500315_01_i_P2.jpg",
-    "title": "ประธานเสนาธิการทหารเกาหลีใต้สั่งกองทัพเฝ้าระวังเครื่องบินต่างชาติรุกล้ำ KADIZ",
-    "link": "https://en.yna.co.kr/view/AEN20261216008500315"
-  },
-  {
-    "id": "hotnews_th_ac2a3b82",
-    "date": "2026-12-16",
-    "ts": 1797406779000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.cc5dc5f3a46945dea679b9dab0ee487f_T1.jpg",
-    "title": "แฟนคลับ BTS กังวลเรื่องบัตรคอนเสิร์ตสิงคโปร์",
-    "link": "https://www.koreaherald.com/article/10971672"
-  },
-  {
-    "id": "hotnews_th_eb028855",
-    "date": "2026-12-16",
-    "ts": 1797406764000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/16/AEN20261216008600315_01_i_P2.jpg",
-    "title": "ศาลยกฟ้องผู้บริหาร Coupang Fulfillment Services คดีเบี้ยวเงินชดเชย",
-    "link": "https://en.yna.co.kr/view/AEN20261216008600315"
-  },
-  {
-    "id": "hotnews_th_4f8058e6",
-    "date": "2026-12-16",
-    "ts": 1797406101000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121513290001300_P2.jpg",
-    "title": "ผู้ว่าการธนาคารกลางเกาหลีใต้คัดค้านแผนย้ายที่ทำการออกจากกรุงโซล",
-    "link": "https://en.yna.co.kr/view/AEN20261216008800320"
-  },
-  {
-    "id": "hotnews_th_cdbf1db6",
-    "date": "2026-12-16",
-    "ts": 1797405027000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121611830001300_P2.jpg",
-    "title": "พ.พ.ค้านถอดถอน โช ฮีแด ชนเดือดพรรคดีพี",
-    "link": "https://en.yna.co.kr/view/AEN20261216008700315"
-  },
-  {
-    "id": "hotnews_th_b5ad1684",
-    "date": "2026-12-16",
-    "ts": 1797404915000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.4a4f98fd9d97450fa57b5a58f7a74db1_T1.jpg",
-    "title": "พระราชวังและสุสานหลวงเกาหลีใต้ต้อนรับผู้เข้าชมทะลุ 20 ล้านคน",
-    "link": "https://www.koreaherald.com/article/10971594"
-  },
-  {
-    "id": "hotnews_th_fde7f497",
-    "date": "2026-12-16",
-    "ts": 1797402684000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.43f47088af824e10b1e8248c3f086b5e_T1.png",
-    "title": "นักศึกษาต่างชาติในเกาหลีใต้ประท้วงค่าเทอมแพง",
-    "link": "https://www.koreaherald.com/article/10971556"
-  },
-  {
-    "id": "hotnews_th_04598bae",
-    "date": "2026-12-16",
-    "ts": 1797402156000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/16/AEN20261216007100320_01_i_P2.jpg",
-    "title": "MVL เปิดตัวบริการเรียกแท็กซี่ด้วยระบบ AI ในเกาหลีใต้",
-    "link": "https://en.yna.co.kr/view/AEN20261216007100320"
-  },
-  {
-    "id": "hotnews_th_b7d0c890",
-    "date": "2026-12-16",
-    "ts": 1797401511000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.63aa20de382746b1bf041ddbb629ec3e_T1.jpg",
-    "title": "K bank เปิดตัวระบบบริหารจัดการ AI เสริมความปลอดภัย",
-    "link": "https://www.koreaherald.com/article/10971513"
   }
 ]
