@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_76826f04",
+    "date": "2026-12-18",
+    "ts": 1797591661000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121503150031500_P2.jpg",
+    "title": "Tổng thống Lee Jae Myung sắp hội nghị thượng đỉnh với Tổng thống Trump",
+    "link": "https://en.yna.co.kr/view/AEN20261218000500315"
+  },
+  {
+    "id": "hotnews_vi_7ee1a851",
+    "date": "2026-12-18",
+    "ts": 1797589943000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.6628a307c7af4e01b4cd2b1f391a94fd_T1.png",
+    "title": "Quán của gia đình idol K-pop hút khách du lịch",
+    "link": "https://www.koreaherald.com/article/10974404"
+  },
+  {
+    "id": "hotnews_vi_84af2d45",
+    "date": "2026-12-18",
+    "ts": 1797587382000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.a0049e75ed8347d68c228ff3d3bf121b_T1.png",
+    "title": "Nam thanh niên Hàn Quốc bị bắt vì quay lén ở Mỹ",
+    "link": "https://www.koreaherald.com/article/10974380"
+  },
+  {
+    "id": "hotnews_vi_a2848ce7",
+    "date": "2026-12-18",
+    "ts": 1797586939000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218062844_24_e.jpg",
+    "title": "Hơn nửa nhân viên BOK biểu tình phản đối dời trụ sở",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206285"
+  },
+  {
+    "id": "hotnews_vi_8af0260d",
+    "date": "2026-12-18",
+    "ts": 1797585864000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218024608_73_e.jpg",
+    "title": "Tranh cãi luận tội Chánh án Tối cao viện tại đại học Hàn Quốc",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206284"
+  },
+  {
+    "id": "hotnews_vi_700153ab",
+    "date": "2026-12-18",
+    "ts": 1797585670000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218033727_3_k.jpg",
+    "title": "Chính phủ kéo dài hệ thống giấy phép giao dịch đất",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206283"
+  },
+  {
+    "id": "hotnews_vi_203817cd",
+    "date": "2026-12-18",
+    "ts": 1797581029000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.05e4f87a712648078493ed57a8c865ce_T1.jpg",
+    "title": "Cơ quan tài chính Hàn Quốc siết chặt quản lý rò rỉ dữ liệu ngân hàng",
+    "link": "https://www.koreaherald.com/article/10974299"
+  },
+  {
+    "id": "hotnews_vi_d9113469",
+    "date": "2026-12-18",
+    "ts": 1797578626000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218009700315_01_i_P2.jpg",
+    "title": "Vai trò quân đội Hàn Quốc cốt lõi cho quốc phòng chung",
+    "link": "https://en.yna.co.kr/view/AEN20261218009700315"
+  },
+  {
+    "id": "hotnews_vi_d0ba856b",
+    "date": "2026-12-18",
+    "ts": 1797577448000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218009600320_01_i_P2.jpg",
+    "title": "Korea Zinc ký hợp đồng 10 năm mua kẽm tinh quặng từ Peru",
+    "link": "https://en.yna.co.kr/view/AEN20261218009600320"
+  },
+  {
+    "id": "hotnews_vi_eaec5f3f",
+    "date": "2026-12-18",
+    "ts": 1797576800000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/04/28/PYH2026042813570001300_P2.jpg",
+    "title": "Doanh số album K-pop tại Hàn Quốc vượt 100 triệu bản",
+    "link": "https://en.yna.co.kr/view/AEN20261218009400315"
+  },
+  {
     "id": "hotnews_vi_63271b97",
     "date": "2026-12-18",
     "ts": 1797571968000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217005700320_01_i_P2.jpg",
     "title": "Shinsegae Gangnam đạt doanh thu 4 nghìn tỷ won đầu tiên tại Hàn Quốc",
     "link": "https://en.yna.co.kr/view/AEN20261217005700320"
-  },
-  {
-    "id": "hotnews_vi_74fb0a22",
-    "date": "2026-12-16",
-    "ts": 1797454814000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514540001300_P2.jpg",
-    "title": "Korean Air và Asiana Airlines hoàn tất sáp nhập",
-    "link": "https://en.yna.co.kr/view/AEN20261216003200320"
-  },
-  {
-    "id": "hotnews_vi_36de6609",
-    "date": "2026-12-16",
-    "ts": 1797454813000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/16/AEN20261216002600320_01_i_P2.jpg",
-    "title": "Lịch sử sáp nhập Korean Air và Asiana Airlines",
-    "link": "https://en.yna.co.kr/view/AEN20261216002600320"
-  },
-  {
-    "id": "hotnews_vi_65bb1991",
-    "date": "2026-12-16",
-    "ts": 1797454812000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/16/AEN20261216007400320_01_i_P2.jpg",
-    "title": "Tỷ lệ nợ quá hạn ngân hàng tại Hàn Quốc tăng trong tháng 10",
-    "link": "https://en.yna.co.kr/view/AEN20261216007400320"
-  },
-  {
-    "id": "hotnews_vi_c2e1eb5a",
-    "date": "2026-12-16",
-    "ts": 1797419662000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121621080001300_P2.jpg",
-    "title": "HLV Robert Moreno chính thức bắt đầu nhiệm kỳ dài hạn tại Hàn Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261216010900315"
-  },
-  {
-    "id": "hotnews_vi_8e38e60d",
-    "date": "2026-12-16",
-    "ts": 1797419273000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261216.44a5b90154c549a099b7e218b2e913b5_T1.png",
-    "title": "Người tị nạn Congo đòi bồi thường vì giam giữ tại sân bay",
-    "link": "https://www.koreaherald.com/article/10971863"
-  },
-  {
-    "id": "hotnews_vi_eb0cad38",
-    "date": "2026-12-16",
-    "ts": 1797411035000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "Triều Tiên phóng nhiều tên lửa đạn đạo tầm ngắn",
-    "link": "https://en.yna.co.kr/view/AEN20261216010600315"
-  },
-  {
-    "id": "hotnews_vi_fdfac457",
-    "date": "2026-12-16",
-    "ts": 1797410304000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216043843_57_e.jpg",
-    "title": "Thống đốc BOK phản đối kế hoạch chuyển ngân hàng trung ương",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206240"
-  },
-  {
-    "id": "hotnews_vi_e03b4787",
-    "date": "2026-12-16",
-    "ts": 1797410036000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121610850001300_P2.jpg",
-    "title": "Cung điện và lăng mộ hoàng gia Hàn Quốc đón 20 triệu khách",
-    "link": "https://en.yna.co.kr/view/AEN20261216006951315"
-  },
-  {
-    "id": "hotnews_vi_54b02603",
-    "date": "2026-12-16",
-    "ts": 1797409041000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216070555_26_e.jpg",
-    "title": "Ông Lee hội đàm với ông Tập và chuẩn bị gặp ông Trump",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206238"
-  },
-  {
-    "id": "hotnews_vi_f6cdee8a",
-    "date": "2026-12-16",
-    "ts": 1797408474000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216043406_72_e.jpg",
-    "title": "Taxi không người lái bắt đầu chạy thử ở Sangam, Seoul",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206237"
   }
 ]
