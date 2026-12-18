@@ -1,11 +1,75 @@
 [
   {
+    "id": "hotnews_th_4cce0bf6",
+    "date": "2026-12-18",
+    "ts": 1797630793000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "เกาหลีใต้เพิ่มงบกลาโหมสร้างศักยภาพตนเอง",
+    "link": "https://en.yna.co.kr/view/AEN20261219001500315"
+  },
+  {
+    "id": "hotnews_th_0646d7ae",
+    "date": "2026-12-18",
+    "ts": 1797630345000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219001200315_01_i_P2.jpg",
+    "title": "คิมจองอุนประธานประชุมพรรคกำหนดทิศทางนโยบายปี 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261219001200315"
+  },
+  {
+    "id": "hotnews_th_52f21bdf",
+    "date": "2026-12-18",
+    "ts": 1797629158000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "ทรัมป์เผยความสัมพันธ์เกาหลีใต้ดีเยี่ยมและระบุว่าอีเป็นเพื่อน",
+    "link": "https://en.yna.co.kr/view/AEN20261219000800315"
+  },
+  {
+    "id": "hotnews_th_a35c22b4",
+    "date": "2026-12-18",
+    "ts": 1797628586000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000600315_01_i_P2.jpg",
+    "title": "ประธานาธิบดีอี แจมยอง เดินทางถึงรีสอร์ทมาร์อะลาโกเพื่อพบทรัมป์",
+    "link": "https://en.yna.co.kr/view/AEN20261219000600315"
+  },
+  {
+    "id": "hotnews_th_47f4c147",
+    "date": "2026-12-18",
+    "ts": 1797627261000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000500315_01_i_P2.jpg",
+    "title": "ทำเนียบขาวสหรัฐฯ ชูเงินลงทุนเกาหลีใต้ก่อนประชุมสุดยอด",
+    "link": "https://en.yna.co.kr/view/AEN20261219000500315"
+  },
+  {
+    "id": "hotnews_th_e17179de",
+    "date": "2026-12-18",
+    "ts": 1797614839000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000200315_01_i_P2.jpg",
+    "title": "รัฐมนตรีการค้าเกาหลีใต้เยือนสหรัฐฯ เจรจาอุปสรรคที่ไม่ใช่ภาษี",
+    "link": "https://en.yna.co.kr/view/AEN20261219000200315"
+  },
+  {
+    "id": "hotnews_th_4d918968",
+    "date": "2026-12-18",
+    "ts": 1797599943000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011900315_01_i_P2.jpg",
+    "title": "เกาหลีใต้และ IAEA หารือมาตรการความปลอดภัยเรือดำน้ำนิวเคลียร์",
+    "link": "https://en.yna.co.kr/view/AEN20261218011900315"
+  },
+  {
     "id": "hotnews_th_76826f04",
     "date": "2026-12-18",
     "ts": 1797591661000,
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121503150031500_P2.jpg",
     "title": "ประธานาธิบดีอีแจมยองเตรียมประชุมสุดยอดกับโดนัลด์ ทรัมป์ ที่รีสอร์ทมาร์ลาโก",
     "link": "https://en.yna.co.kr/view/AEN20261218000500315"
+  },
+  {
+    "id": "hotnews_th_21126ded",
+    "date": "2026-12-18",
+    "ts": 1797590736000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P2.jpg",
+    "title": "นศ. ม.เกาหลีลงมติคัดค้านการถอดถอนประธานศาลสูงสุด",
+    "link": "https://en.yna.co.kr/view/AEN20261218003552315"
   },
   {
     "id": "hotnews_th_7ee1a851",
@@ -40,12 +104,28 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206284"
   },
   {
+    "id": "hotnews_th_85175f23",
+    "date": "2026-12-18",
+    "ts": 1797585798000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20251214.9d039bbf814647218657907d2c6a3b7d_T1.jpg",
+    "title": "โช ซองจิน นักเปียโนชื่อดัง เผยถูกตรวจค้นที่สนามบินเยอรมนีบ่อยครั้ง",
+    "link": "https://www.koreaherald.com/article/10974358"
+  },
+  {
     "id": "hotnews_th_700153ab",
     "date": "2026-12-18",
     "ts": 1797585670000,
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218033727_3_k.jpg",
     "title": "รัฐบาลขยายเวลาใช้ระบบ permits ซื้อขายที่ดินถึงมิถุนายน 2027",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206283"
+  },
+  {
+    "id": "hotnews_th_c2618248",
+    "date": "2026-12-18",
+    "ts": 1797585063000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202602/260205062047_100_e.jpg",
+    "title": "พยากรณ์อากาศเกาหลี: ทั่วประเทศอากาศหนาวจัดต่ำกว่าศูนย์องศาในวันเสาร์",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206282"
   },
   {
     "id": "hotnews_th_203817cd",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
     "title": "ชาวเกาหลีแห่ฝากเงินเยน หลังค่าเงินร่วงแตะระดับต่ำสุดในรอบ 19 ปี",
     "link": "https://www.koreaherald.com/article/10972899"
-  },
-  {
-    "id": "hotnews_th_3df0d73c",
-    "date": "2026-12-17",
-    "ts": 1797488313000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217040528_8_e.jpg",
-    "title": "สายการบิน Korean Air ควบรวมกิจการ Asiana สำเร็จใน 6 ปี",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206256"
-  },
-  {
-    "id": "hotnews_th_9698f25c",
-    "date": "2026-12-17",
-    "ts": 1797488124000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217007100315_01_i_P2.jpg",
-    "title": "กระทรวงแรงงานเกาหลีใต้จี้บริษัทชิปเพิ่มงบลงทุนความปลอดภัย",
-    "link": "https://en.yna.co.kr/view/AEN20261217007100315"
-  },
-  {
-    "id": "hotnews_th_1540f760",
-    "date": "2026-12-17",
-    "ts": 1797486684000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.6a3f7b16ce6b46f7993eaf59d9e66060_T1.jpg",
-    "title": "อูรีแบงก์ถูกโจมตีไซเบอร์ ข้อมูลรั่วไหลกว่า 14,000 รายการ",
-    "link": "https://www.koreaherald.com/article/10972833"
-  },
-  {
-    "id": "hotnews_th_fdcea8fb",
-    "date": "2026-12-17",
-    "ts": 1797486570000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.100a3a3f499b41c5a4f71c6583b76896_T1.jpg",
-    "title": "พ่อชาวเกาหลีใช้สิทธิลาเลี้ยงลูกทะลุกว่า 30% เป็นครั้งแรก",
-    "link": "https://www.koreaherald.com/article/10972827"
-  },
-  {
-    "id": "hotnews_th_1600fff0",
-    "date": "2026-12-17",
-    "ts": 1797486428000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261216.3be00d8d2dd846ce9d23cb454fd3e0f5_T1.jpg",
-    "title": "ทายาทกลุ่มธุรกิจแชโบลของเกาหลีเลือกเส้นทางอาชีพที่แตกต่างกัน",
-    "link": "https://www.koreaherald.com/article/10972819"
-  },
-  {
-    "id": "hotnews_th_5b1e6a72",
-    "date": "2026-12-17",
-    "ts": 1797486318000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217025039_59_e.jpg",
-    "title": "สส. พรรค PPP ปฏิเสธขัดขวางการจับกุมอดีตประธานาธิบดี ยุน",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206254"
-  },
-  {
-    "id": "hotnews_th_f6d870b0",
-    "date": "2026-12-17",
-    "ts": 1797483999000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216111913_55_k.jpg",
-    "title": "ศาลรัฐธรรมนูญเกาหลีพิจารณาคดีถอดถอน โจ ครั้งแรก",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206253"
-  },
-  {
-    "id": "hotnews_th_e6b8c2c8",
-    "date": "2026-12-17",
-    "ts": 1797483579000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.cfb031f3cc694aa38114c353ea2ebf86_T1.jpg",
-    "title": "อู่ต่อเรือ HD Hyundai ในฟิลิปปินส์ทำพิธีตั้งชื่อเรือลำแรก",
-    "link": "https://www.koreaherald.com/article/10972719"
-  },
-  {
-    "id": "hotnews_th_4ad649fc",
-    "date": "2026-12-17",
-    "ts": 1797483486000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217100021_39_e.jpg",
-    "title": "เกาหลีใต้และสหรัฐฯ จะกำหนดเวลาโอนสิทธิ์ OPCON",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206252"
-  },
-  {
-    "id": "hotnews_th_3558771d",
-    "date": "2026-12-17",
-    "ts": 1797483029000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217005700320_01_i_P2.jpg",
-    "title": "ชินเซเก สาขาคังนัม ทำยอดขายทะลุ 4 ล้านล้านวอนครั้งแรกในเกาหลี",
-    "link": "https://en.yna.co.kr/view/AEN20261217005700320"
   }
 ]

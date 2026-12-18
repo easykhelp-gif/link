@@ -1,5 +1,61 @@
 [
   {
+    "id": "hotnews_en_4cce0bf6",
+    "date": "2026-12-18",
+    "ts": 1797630793000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Lee says S. Korea increasing defense spending to build own defense capabilities",
+    "link": "https://en.yna.co.kr/view/AEN20261219001500315"
+  },
+  {
+    "id": "hotnews_en_0646d7ae",
+    "date": "2026-12-18",
+    "ts": 1797630345000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219001200315_01_i_P2.jpg",
+    "title": "N. Korean leader presides over key party meeting to set 2027 policy direction: state media",
+    "link": "https://en.yna.co.kr/view/AEN20261219001200315"
+  },
+  {
+    "id": "hotnews_en_52f21bdf",
+    "date": "2026-12-18",
+    "ts": 1797629158000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Trump touts great relations with S. Korea, describes Lee as friend",
+    "link": "https://en.yna.co.kr/view/AEN20261219000800315"
+  },
+  {
+    "id": "hotnews_en_a35c22b4",
+    "date": "2026-12-18",
+    "ts": 1797628586000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000600315_01_i_P2.jpg",
+    "title": "Lee arrives at Mar-a-Lago for talks with Trump on pending bilateral security issues",
+    "link": "https://en.yna.co.kr/view/AEN20261219000600315"
+  },
+  {
+    "id": "hotnews_en_47f4c147",
+    "date": "2026-12-18",
+    "ts": 1797627261000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000500315_01_i_P2.jpg",
+    "title": "White House highlights S. Korean investment commitments ahead of Lee-Trump summit",
+    "link": "https://en.yna.co.kr/view/AEN20261219000500315"
+  },
+  {
+    "id": "hotnews_en_e17179de",
+    "date": "2026-12-18",
+    "ts": 1797614839000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000200315_01_i_P2.jpg",
+    "title": "S. Korean trade minister visits U.S. for talks on non-tariff barriers",
+    "link": "https://en.yna.co.kr/view/AEN20261219000200315"
+  },
+  {
+    "id": "hotnews_en_4d918968",
+    "date": "2026-12-18",
+    "ts": 1797599943000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011900315_01_i_P2.jpg",
+    "title": "S. Korea, IAEA review safeguard issues tied to Seoul's push for nuclear subs",
+    "link": "https://en.yna.co.kr/view/AEN20261218011900315"
+  },
+  {
     "id": "hotnews_en_5e5d23eb",
     "date": "2026-12-18",
     "ts": 1797595165000,
@@ -14,6 +70,14 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121503150031500_P2.jpg",
     "title": "Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues",
     "link": "https://en.yna.co.kr/view/AEN20261218000500315"
+  },
+  {
+    "id": "hotnews_en_21126ded",
+    "date": "2026-12-18",
+    "ts": 1797590736000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P2.jpg",
+    "title": "Korea University students adopt resolution condemning chief justice's impeachment",
+    "link": "https://en.yna.co.kr/view/AEN20261218003552315"
   },
   {
     "id": "hotnews_en_1f96ce13",
@@ -112,6 +176,14 @@
     "link": "https://en.yna.co.kr/view/AEN20261218011600315"
   },
   {
+    "id": "hotnews_en_d1d93838",
+    "date": "2026-12-18",
+    "ts": 1797582288000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "S. Korea says Japan's defense policy should be pursued to uphold pacifist constitution, contribute to regional stability",
+    "link": "https://en.yna.co.kr/view/AEN20261218007700315"
+  },
+  {
     "id": "hotnews_en_39f7e6f9",
     "date": "2026-12-18",
     "ts": 1797581339000,
@@ -150,6 +222,14 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218010500315_03_i_P2.jpg",
     "title": "Yonhap News Summary",
     "link": "https://en.yna.co.kr/view/AEN20261218010500315"
+  },
+  {
+    "id": "hotnews_en_9afb9bb1",
+    "date": "2026-12-18",
+    "ts": 1797580566000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218090035_63_k.jpg",
+    "title": "Outgoing UN Chief Points to ‘Double Standards’ re N. Korea Nuclear Program",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206280"
   },
   {
     "id": "hotnews_en_34936625",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218007800320_02_i_P2.jpg",
     "title": "Daewoo E&C clinches 3.2 tln won LNG deal in Papua New Guinea",
     "link": "https://en.yna.co.kr/view/AEN20261218007800320"
-  },
-  {
-    "id": "hotnews_en_63271b97",
-    "date": "2026-12-18",
-    "ts": 1797571968000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.593def4c6cc0467592ca73ae0f6cbfef_T1.jpg",
-    "title": "Beyond BTS' Singapore finale, fans have more to enjoy at Changi Airport",
-    "link": "https://www.koreaherald.com/article/10974102"
-  },
-  {
-    "id": "hotnews_en_e37affb7",
-    "date": "2026-12-18",
-    "ts": 1797571834000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261117040035_49_e.jpg",
-    "title": "Gov’t Unveils Plan to Fight AI-Driven Hacking with AI",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206275"
-  },
-  {
-    "id": "hotnews_en_810a800f",
-    "date": "2026-12-18",
-    "ts": 1797571780000,
-    "image": "https://img.yna.co.kr/photo/etc/gt/2026/05/27/PGT20260527068001009_P2.jpg",
-    "title": "Dinos sign ex-MLB pitcher Jason Alexander, infielder Edouard Julien",
-    "link": "https://en.yna.co.kr/view/AEN20261218004051315"
-  },
-  {
-    "id": "hotnews_en_7b29a859",
-    "date": "2026-12-18",
-    "ts": 1797571545000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.a456c5c2d852400f8e31565c9ac9fc3f_T1.png",
-    "title": "For hanji artisan, UNESCO recognition brings pride and questions about the future",
-    "link": "https://www.koreaherald.com/article/10974088"
-  },
-  {
-    "id": "hotnews_en_e0ff8881",
-    "date": "2026-12-18",
-    "ts": 1797571331000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121723480006100_P2.jpg",
-    "title": "2 workers found dead in storage rack collapse at Pyeongtaek warehouse",
-    "link": "https://en.yna.co.kr/view/AEN20261218007400315"
-  },
-  {
-    "id": "hotnews_en_f4b0dd74",
-    "date": "2026-12-18",
-    "ts": 1797570060000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-a.v1.20261218.40f99ccd74e0486e8ad5fd344627570d_T1.png",
-    "title": "Finance Ministry calls BOK strike 'excessive' amid relocation dispute",
-    "link": "https://www.koreaherald.com/article/10974039"
-  },
-  {
-    "id": "hotnews_en_97890c76",
-    "date": "2026-12-18",
-    "ts": 1797570003000,
-    "image": "",
-    "title": "Today in Korean history",
-    "link": "https://en.yna.co.kr/view/AEN20261218003300315"
-  },
-  {
-    "id": "hotnews_en_798b6b7e",
-    "date": "2026-12-18",
-    "ts": 1797570002000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704070001300_P2.jpg",
-    "title": "BOK workers protest government plan to relocate central bank out of Seoul",
-    "link": "https://en.yna.co.kr/view/AEN20261218003451320"
-  },
-  {
-    "id": "hotnews_en_eadd3b20",
-    "date": "2026-12-18",
-    "ts": 1797569865000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218007200315_01_i_P2.jpg",
-    "title": "PM commends 'outstanding' civil servants",
-    "link": "https://en.yna.co.kr/view/AEN20261218007200315"
-  },
-  {
-    "id": "hotnews_en_e2223649",
-    "date": "2026-12-18",
-    "ts": 1797569686000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261214091956_74_k.jpg",
-    "title": "10 Universities Join Survey on Jo Impeachment for Possible Joint Action",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206272"
   }
 ]

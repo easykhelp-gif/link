@@ -1,11 +1,75 @@
 [
   {
+    "id": "hotnews_vi_4cce0bf6",
+    "date": "2026-12-18",
+    "ts": 1797630793000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Hàn Quốc tăng chi tiêu quốc phòng để tự bảo vệ",
+    "link": "https://en.yna.co.kr/view/AEN20261219001500315"
+  },
+  {
+    "id": "hotnews_vi_0646d7ae",
+    "date": "2026-12-18",
+    "ts": 1797630345000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219001200315_01_i_P2.jpg",
+    "title": "Lãnh đạo Kim Jong-un chủ trì hội nghị quan trọng của đảng",
+    "link": "https://en.yna.co.kr/view/AEN20261219001200315"
+  },
+  {
+    "id": "hotnews_vi_52f21bdf",
+    "date": "2026-12-18",
+    "ts": 1797629158000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Trump ca ngợi quan hệ tốt với Hàn Quốc và gọi Lee là bạn",
+    "link": "https://en.yna.co.kr/view/AEN20261219000800315"
+  },
+  {
+    "id": "hotnews_vi_a35c22b4",
+    "date": "2026-12-18",
+    "ts": 1797628586000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000600315_01_i_P2.jpg",
+    "title": "Tổng thống Lee Jae Myung gặp Tổng thống Donald Trump tại Mỹ",
+    "link": "https://en.yna.co.kr/view/AEN20261219000600315"
+  },
+  {
+    "id": "hotnews_vi_47f4c147",
+    "date": "2026-12-18",
+    "ts": 1797627261000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000500315_01_i_P2.jpg",
+    "title": "Nhà Trắng nhấn mạnh cam kết đầu tư của Hàn Quốc trước hội nghị",
+    "link": "https://en.yna.co.kr/view/AEN20261219000500315"
+  },
+  {
+    "id": "hotnews_vi_e17179de",
+    "date": "2026-12-18",
+    "ts": 1797614839000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000200315_01_i_P2.jpg",
+    "title": "Bộ trưởng Thương mại Hàn Quốc thăm Mỹ thảo luận phi thuế quan",
+    "link": "https://en.yna.co.kr/view/AEN20261219000200315"
+  },
+  {
+    "id": "hotnews_vi_4d918968",
+    "date": "2026-12-18",
+    "ts": 1797599943000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011900315_01_i_P2.jpg",
+    "title": "Hàn Quốc và IAEA bàn về tàu ngầm hạt nhân",
+    "link": "https://en.yna.co.kr/view/AEN20261218011900315"
+  },
+  {
     "id": "hotnews_vi_76826f04",
     "date": "2026-12-18",
     "ts": 1797591661000,
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121503150031500_P2.jpg",
     "title": "Tổng thống Lee Jae Myung sắp hội nghị thượng đỉnh với Tổng thống Trump",
     "link": "https://en.yna.co.kr/view/AEN20261218000500315"
+  },
+  {
+    "id": "hotnews_vi_21126ded",
+    "date": "2026-12-18",
+    "ts": 1797590736000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P2.jpg",
+    "title": "Sinh viên Hàn Quốc phản đối việc luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261218003552315"
   },
   {
     "id": "hotnews_vi_7ee1a851",
@@ -40,12 +104,28 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206284"
   },
   {
+    "id": "hotnews_vi_85175f23",
+    "date": "2026-12-18",
+    "ts": 1797585798000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20251214.9d039bbf814647218657907d2c6a3b7d_T1.jpg",
+    "title": "Pianist Cho Seong-jin thường xuyên bị kiểm tra tại sân bay Đức",
+    "link": "https://www.koreaherald.com/article/10974358"
+  },
+  {
     "id": "hotnews_vi_700153ab",
     "date": "2026-12-18",
     "ts": 1797585670000,
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218033727_3_k.jpg",
     "title": "Chính phủ kéo dài hệ thống giấy phép giao dịch đất",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206283"
+  },
+  {
+    "id": "hotnews_vi_c2618248",
+    "date": "2026-12-18",
+    "ts": 1797585063000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202602/260205062047_100_e.jpg",
+    "title": "Dự báo thời tiết rét đậm trên toàn quốc vào thứ Bảy",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206282"
   },
   {
     "id": "hotnews_vi_203817cd",
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
     "title": "Người Hàn Quốc ồ ạt gửi tiền tiết kiệm đồng yên",
     "link": "https://www.koreaherald.com/article/10972899"
-  },
-  {
-    "id": "hotnews_vi_3df0d73c",
-    "date": "2026-12-17",
-    "ts": 1797488313000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217040528_8_e.jpg",
-    "title": "Korean Air hoàn tất sáp nhập Asiana sau 6 năm",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206256"
-  },
-  {
-    "id": "hotnews_vi_9698f25c",
-    "date": "2026-12-17",
-    "ts": 1797488124000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217007100315_01_i_P2.jpg",
-    "title": "Bộ Lao động Hàn Quốc yêu cầu tăng cường đầu tư an toàn",
-    "link": "https://en.yna.co.kr/view/AEN20261217007100315"
-  },
-  {
-    "id": "hotnews_vi_1540f760",
-    "date": "2026-12-17",
-    "ts": 1797486684000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.6a3f7b16ce6b46f7993eaf59d9e66060_T1.jpg",
-    "title": "Woori Bank bị tấn công mạng, lộ hơn 14.000 dữ liệu",
-    "link": "https://www.koreaherald.com/article/10972833"
-  },
-  {
-    "id": "hotnews_vi_fdcea8fb",
-    "date": "2026-12-17",
-    "ts": 1797486570000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.100a3a3f499b41c5a4f71c6583b76896_T1.jpg",
-    "title": "Số ông bố Hàn Quốc nghỉ chăm con lần đầu vượt 30%",
-    "link": "https://www.koreaherald.com/article/10972827"
-  },
-  {
-    "id": "hotnews_vi_1600fff0",
-    "date": "2026-12-17",
-    "ts": 1797486428000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261216.3be00d8d2dd846ce9d23cb454fd3e0f5_T1.jpg",
-    "title": "Thế hệ thừa kế các tập đoàn chaebol có con đường sự nghiệp khác nhau",
-    "link": "https://www.koreaherald.com/article/10972819"
-  },
-  {
-    "id": "hotnews_vi_5b1e6a72",
-    "date": "2026-12-17",
-    "ts": 1797486318000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217025039_59_e.jpg",
-    "title": "Các nghị sĩ PPP phủ nhận cản trở bắt giữ cựu Tổng thống Yoon",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206254"
-  },
-  {
-    "id": "hotnews_vi_f6d870b0",
-    "date": "2026-12-17",
-    "ts": 1797483999000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261216111913_55_k.jpg",
-    "title": "Tòa án Hiến pháp họp toàn thể về vụ luận tội Jo",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206253"
-  },
-  {
-    "id": "hotnews_vi_e6b8c2c8",
-    "date": "2026-12-17",
-    "ts": 1797483579000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.cfb031f3cc694aa38114c353ea2ebf86_T1.jpg",
-    "title": "Xưởng đóng tàu của HD Hyundai tại Philippines đặt tên tàu đầu tiên",
-    "link": "https://www.koreaherald.com/article/10972719"
-  },
-  {
-    "id": "hotnews_vi_4ad649fc",
-    "date": "2026-12-17",
-    "ts": 1797483486000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217100021_39_e.jpg",
-    "title": "Hàn Quốc và Mỹ sẽ chốt thời gian chuyển giao OPCON",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206252"
-  },
-  {
-    "id": "hotnews_vi_3558771d",
-    "date": "2026-12-17",
-    "ts": 1797483029000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217005700320_01_i_P2.jpg",
-    "title": "Shinsegae Gangnam đạt doanh thu 4 nghìn tỷ won đầu tiên tại Hàn Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261217005700320"
   }
 ]
