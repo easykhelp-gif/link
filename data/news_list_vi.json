@@ -1,11 +1,91 @@
 [
   {
+    "id": "hotnews_vi_bde8141e",
+    "date": "2026-12-19",
+    "ts": 1797656400000,
+    "image": "",
+    "title": "Sự kiện lịch sử Hàn Quốc diễn ra ngày nay",
+    "link": "https://en.yna.co.kr/view/AEN20261219001900315"
+  },
+  {
+    "id": "hotnews_vi_b02b66e0",
+    "date": "2026-12-19",
+    "ts": 1797653458000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261219011132_78_e.jpg",
+    "title": "Lee và Trump thúc đẩy nối lại đàm phán Mỹ - Triều Tiên",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206292"
+  },
+  {
+    "id": "hotnews_vi_af2312fb",
+    "date": "2026-12-19",
+    "ts": 1797650621000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Lee và Trump tái khẳng định hợp tác đóng tàu và quân sự",
+    "link": "https://en.yna.co.kr/view/AEN20261219003300315"
+  },
+  {
+    "id": "hotnews_vi_48353078",
+    "date": "2026-12-19",
+    "ts": 1797650482000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "Tổng thống Lee đề nghị Mỹ hợp tác về tàu ngầm hạt nhân",
+    "link": "https://en.yna.co.kr/view/AEN20261219003200315"
+  },
+  {
+    "id": "hotnews_vi_ddb43f78",
+    "date": "2026-12-19",
+    "ts": 1797647085000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P2.jpg",
+    "title": "Tổng thống Lee phê chuẩn bổ nhiệm Giám đốc NIS và Bộ trưởng Thống nhất",
+    "link": "https://en.yna.co.kr/view/AEN20261219002200315"
+  },
+  {
+    "id": "hotnews_vi_1cbdedf2",
+    "date": "2026-12-19",
+    "ts": 1797645706000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002100315_01_i_P2.jpg",
+    "title": "Cháy khách sạn ở Daejeon: 1 người ngừng tim, 5 người bị thương nặng",
+    "link": "https://en.yna.co.kr/view/AEN20261219002100315"
+  },
+  {
+    "id": "hotnews_vi_ded8a279",
+    "date": "2026-12-19",
+    "ts": 1797645519000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002000320_01_i_P2.jpg",
+    "title": "Giá xăng tại Hàn Quốc tiếp tục giảm liên tiếp",
+    "link": "https://en.yna.co.kr/view/AEN20261219002000320"
+  },
+  {
+    "id": "hotnews_vi_110640f2",
+    "date": "2026-12-19",
+    "ts": 1797639298000,
+    "image": "",
+    "title": "Tiêu đề báo chí Hàn Quốc ngày 19 tháng 12",
+    "link": "https://en.yna.co.kr/view/AEN20261219001800315"
+  },
+  {
+    "id": "hotnews_vi_9b7cfed6",
+    "date": "2026-12-19",
+    "ts": 1797638404000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011400320_01_i_P2.jpg",
+    "title": "Phó thống đốc BOK lo ngại việc dời trụ sở làm mất uy tín ngân hàng",
+    "link": "https://en.yna.co.kr/view/AEN20261218011400320"
+  },
+  {
     "id": "hotnews_vi_4cce0bf6",
     "date": "2026-12-18",
     "ts": 1797630793000,
     "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
     "title": "Hàn Quốc tăng chi tiêu quốc phòng để tự bảo vệ",
     "link": "https://en.yna.co.kr/view/AEN20261219001500315"
+  },
+  {
+    "id": "hotnews_vi_383d4d7a",
+    "date": "2026-12-18",
+    "ts": 1797630595000,
+    "image": "https://img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062201009_P2.jpg",
+    "title": "Trump có thể gặp Kim Jong-un vào năm sau",
+    "link": "https://en.yna.co.kr/view/AEN20261219001300315"
   },
   {
     "id": "hotnews_vi_0646d7ae",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217010100320_01_i_P2.jpg",
     "title": "SK Innovation bán 50% cổ phần SK Incheon Petrochem",
     "link": "https://en.yna.co.kr/view/AEN20261217010100320"
-  },
-  {
-    "id": "hotnews_vi_5daa95a4",
-    "date": "2026-12-17",
-    "ts": 1797501214000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217065816_1_e.jpg",
-    "title": "Đội điều tra xin lệnh bắt giữ 3 quan chức NEC vì dữ liệu bầu cử giả",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206263"
-  },
-  {
-    "id": "hotnews_vi_32e9aea0",
-    "date": "2026-12-17",
-    "ts": 1797499986000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121717120001300_P2.jpg",
-    "title": "Ứng cử viên JCS Kim Gyu-ha bác bỏ khả năng giải thể CFC",
-    "link": "https://en.yna.co.kr/view/AEN20261217008351315"
-  },
-  {
-    "id": "hotnews_vi_3cfc8426",
-    "date": "2026-12-17",
-    "ts": 1797499091000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202603/260309090438_94_k.jpg",
-    "title": "Miền Trung Hàn Quốc sắp có mưa hoặc tuyết",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206262"
-  },
-  {
-    "id": "hotnews_vi_530160bc",
-    "date": "2026-12-17",
-    "ts": 1797497417000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024109_32_k.jpg",
-    "title": "Chính phủ khởi động Quỹ ứng phó tương lai 201.500 tỷ won",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206260"
-  },
-  {
-    "id": "hotnews_vi_e86703d3",
-    "date": "2026-12-17",
-    "ts": 1797493070000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217034427_30_e.jpg",
-    "title": "Lo ngại xung đột lợi ích của Thẩm phán Tòa án Hiến pháp",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206258"
-  },
-  {
-    "id": "hotnews_vi_d4f547ed",
-    "date": "2026-12-17",
-    "ts": 1797492706000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg",
-    "title": "Chứng khoán Seoul tăng hơn 2% nhờ lạc quan về ngành AI",
-    "link": "https://en.yna.co.kr/view/AEN20261217006752320"
-  },
-  {
-    "id": "hotnews_vi_ec5d8b7c",
-    "date": "2026-12-17",
-    "ts": 1797491712000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716600001300_P2.jpg",
-    "title": "Ứng viên JCS Hàn Quốc cam kết xây dựng quân đội mạnh mẽ",
-    "link": "https://en.yna.co.kr/view/AEN20261217008300315"
-  },
-  {
-    "id": "hotnews_vi_8568135c",
-    "date": "2026-12-17",
-    "ts": 1797489474000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
-    "title": "Tân Bộ trưởng Ngoại giao Lim Woong-soon kỳ vọng về hội nghị Lee-Trump",
-    "link": "https://en.yna.co.kr/view/AEN20261217002652315"
-  },
-  {
-    "id": "hotnews_vi_c1c6bc37",
-    "date": "2026-12-17",
-    "ts": 1797489198000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "Chứng khoán Seoul tăng hơn 2% nhờ kỳ vọng vào AI",
-    "link": "https://en.yna.co.kr/view/AEN20261217006800320"
-  },
-  {
-    "id": "hotnews_vi_0372f91a",
-    "date": "2026-12-17",
-    "ts": 1797488521000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
-    "title": "Người Hàn Quốc ồ ạt gửi tiền tiết kiệm đồng yên",
-    "link": "https://www.koreaherald.com/article/10972899"
   }
 ]

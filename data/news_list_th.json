@@ -1,11 +1,91 @@
 [
   {
+    "id": "hotnews_th_bde8141e",
+    "date": "2026-12-19",
+    "ts": 1797656400000,
+    "image": "",
+    "title": "เหตุการณ์สำคัญในประวัติศาสตร์เกาหลีใต้ที่เกิดขึ้นในวันนี้",
+    "link": "https://en.yna.co.kr/view/AEN20261219001900315"
+  },
+  {
+    "id": "hotnews_th_b02b66e0",
+    "date": "2026-12-19",
+    "ts": 1797653458000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261219011132_78_e.jpg",
+    "title": "ลีและทรัมป์ผลักดันเจรจาสหรัฐฯ-เกาหลีเหนือ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206292"
+  },
+  {
+    "id": "hotnews_th_af2312fb",
+    "date": "2026-12-19",
+    "ts": 1797650621000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "อี แจ-มยอง และ โดนัลด์ ทรัมป์ ยืนยันความร่วมมือต่อเรือ",
+    "link": "https://en.yna.co.kr/view/AEN20261219003300315"
+  },
+  {
+    "id": "hotnews_th_48353078",
+    "date": "2026-12-19",
+    "ts": 1797650482000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
+    "title": "ลีขอความร่วมมือทรัมป์เรื่องเรือดำน้ำนิวเคลียร์และพลังงาน",
+    "link": "https://en.yna.co.kr/view/AEN20261219003200315"
+  },
+  {
+    "id": "hotnews_th_ddb43f78",
+    "date": "2026-12-19",
+    "ts": 1797647085000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P2.jpg",
+    "title": "ประธานาธิบดีอีแจมยองอนุมัติแต่งตั้ง ผอ. NIS และรัฐมนตรีรวมชาติ",
+    "link": "https://en.yna.co.kr/view/AEN20261219002200315"
+  },
+  {
+    "id": "hotnews_th_1cbdedf2",
+    "date": "2026-12-19",
+    "ts": 1797645706000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002100315_01_i_P2.jpg",
+    "title": "ไฟไหม้โรงแรมในแทจอน เจ็บสาหัสหลายราย",
+    "link": "https://en.yna.co.kr/view/AEN20261219002100315"
+  },
+  {
+    "id": "hotnews_th_ded8a279",
+    "date": "2026-12-19",
+    "ts": 1797645519000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002000320_01_i_P2.jpg",
+    "title": "ราคาน้ำมันเบนซินในเกาหลีใต้ลดลงต่อเนื่อง",
+    "link": "https://en.yna.co.kr/view/AEN20261219002000320"
+  },
+  {
+    "id": "hotnews_th_110640f2",
+    "date": "2026-12-19",
+    "ts": 1797639298000,
+    "image": "",
+    "title": "สรุปประเด็นข่าวหน้าหนึ่งหนังสือพิมพ์เกาหลีใต้",
+    "link": "https://en.yna.co.kr/view/AEN20261219001800315"
+  },
+  {
+    "id": "hotnews_th_9b7cfed6",
+    "date": "2026-12-19",
+    "ts": 1797638404000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011400320_01_i_P2.jpg",
+    "title": "รองผู้ว่าการ BOK เตือนย้ายที่ตั้งอาจทำลายความน่าเชื่อถือธนาคาร",
+    "link": "https://en.yna.co.kr/view/AEN20261218011400320"
+  },
+  {
     "id": "hotnews_th_4cce0bf6",
     "date": "2026-12-18",
     "ts": 1797630793000,
     "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
     "title": "เกาหลีใต้เพิ่มงบกลาโหมสร้างศักยภาพตนเอง",
     "link": "https://en.yna.co.kr/view/AEN20261219001500315"
+  },
+  {
+    "id": "hotnews_th_383d4d7a",
+    "date": "2026-12-18",
+    "ts": 1797630595000,
+    "image": "https://img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062201009_P2.jpg",
+    "title": "ทรัมป์เผยอาจพบ คิม จองอึน ปีหน้า และความสัมพันธ์ที่ดีส่งผลดีต่อเกาหลีใต้",
+    "link": "https://en.yna.co.kr/view/AEN20261219001300315"
   },
   {
     "id": "hotnews_th_0646d7ae",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217010100320_01_i_P2.jpg",
     "title": "SK Innovation ขายหุ้น SK Incheon Petrochem ให้ Vitol",
     "link": "https://en.yna.co.kr/view/AEN20261217010100320"
-  },
-  {
-    "id": "hotnews_th_5daa95a4",
-    "date": "2026-12-17",
-    "ts": 1797501214000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217065816_1_e.jpg",
-    "title": "ทีมพิเศษขอหมายจับเจ้าหน้าที่ NEC 3 รายปมข้อมูลลงคะแนนเท็จ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206263"
-  },
-  {
-    "id": "hotnews_th_32e9aea0",
-    "date": "2026-12-17",
-    "ts": 1797499986000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121717120001300_P2.jpg",
-    "title": "ผู้เสนอชื่อประธาน JCS เกาหลีใต้ปัดข่าวการยุบกองกำลังผสมสหรัฐฯ-เกาหลีใต้",
-    "link": "https://en.yna.co.kr/view/AEN20261217008351315"
-  },
-  {
-    "id": "hotnews_th_3cfc8426",
-    "date": "2026-12-17",
-    "ts": 1797499091000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202603/260309090438_94_k.jpg",
-    "title": "กรมอุตุฯ เกาหลีเตือนพื้นที่ตอนกลางมีฝนหรือหิมะ อุณหภูมิลดต่ำวันศุกร์",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206262"
-  },
-  {
-    "id": "hotnews_th_530160bc",
-    "date": "2026-12-17",
-    "ts": 1797497417000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217024109_32_k.jpg",
-    "title": "รัฐบาลเกาหลีใต้เริ่มกองทุนตอบ 201.5 ล้านล้านวอน",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206260"
-  },
-  {
-    "id": "hotnews_th_e86703d3",
-    "date": "2026-12-17",
-    "ts": 1797493070000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261217034427_30_e.jpg",
-    "title": "ตุลาการศาลรัฐธรรมนูญเผชิญข้อกังวลเรื่องผลประโยชน์ทับซ้อน",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206258"
-  },
-  {
-    "id": "hotnews_th_d4f547ed",
-    "date": "2026-12-17",
-    "ts": 1797492706000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719320001300_P2.jpg",
-    "title": "หหุ้นโซลพุ่งขึ้นกว่าร้อยละ 2 จากความหวังเรื่อง AI",
-    "link": "https://en.yna.co.kr/view/AEN20261217006752320"
-  },
-  {
-    "id": "hotnews_th_ec5d8b7c",
-    "date": "2026-12-17",
-    "ts": 1797491712000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716600001300_P2.jpg",
-    "title": "ว่าที่ประธาน JCS เกาหลีใต้สัญญาพัฒนา \"กองทัพที่แข็งแกร่ง\"",
-    "link": "https://en.yna.co.kr/view/AEN20261217008300315"
-  },
-  {
-    "id": "hotnews_th_8568135c",
-    "date": "2026-12-17",
-    "ts": 1797489474000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/17/AEN20261217002652315_05_i_P2.jpg",
-    "title": "รัฐมนตรีต่างประเทศคาดประชุมสุดยอดอี-ทรัมป์ดันความมั่นคง",
-    "link": "https://en.yna.co.kr/view/AEN20261217002652315"
-  },
-  {
-    "id": "hotnews_th_c1c6bc37",
-    "date": "2026-12-17",
-    "ts": 1797489198000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "หุ้นโซลพุ่งขึ้นกว่าร้อยละ 2 จากความหวังหุ้น AI ฟื้นตัว",
-    "link": "https://en.yna.co.kr/view/AEN20261217006800320"
-  },
-  {
-    "id": "hotnews_th_0372f91a",
-    "date": "2026-12-17",
-    "ts": 1797488521000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.0d5c609b06414b3fa93faf3641217f37_T1.jpg",
-    "title": "ชาวเกาหลีแห่ฝากเงินเยน หลังค่าเงินร่วงแตะระดับต่ำสุดในรอบ 19 ปี",
-    "link": "https://www.koreaherald.com/article/10972899"
   }
 ]
