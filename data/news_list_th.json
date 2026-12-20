@@ -1,5 +1,37 @@
 [
   {
+    "id": "hotnews_th_6c31c39c",
+    "date": "2026-12-20",
+    "ts": 1797798600000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.5f1eac793d884d91a1b427889003e703_T1.jpg",
+    "title": "บริษัท Anthropic ประกาศหยุดพัฒนา AI ชั่วคราวเพื่อความปลอดภัย",
+    "link": "https://www.koreaherald.com/article/10975184"
+  },
+  {
+    "id": "hotnews_th_04137de1",
+    "date": "2026-12-20",
+    "ts": 1797798600000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.78f947ad6a83453393c09609ba22178e_T1.jpg",
+    "title": "รัฐบาลลีแจมยองผลักดัน AI แต่ต้องรักษาวินัยการคลัง",
+    "link": "https://www.koreaherald.com/article/10975183"
+  },
+  {
+    "id": "hotnews_th_649c95aa",
+    "date": "2026-12-20",
+    "ts": 1797771093000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.3718339cac164723b50459e854424cde_T1.jpg",
+    "title": "วง 82Major จบทัวร์คอนเสิร์ตในสหรัฐฯ เตรียมลุยเอเชียเดือนมกราคมนี้",
+    "link": "https://www.koreaherald.com/article/10975280"
+  },
+  {
+    "id": "hotnews_th_a3866b84",
+    "date": "2026-12-20",
+    "ts": 1797771085000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.09836d457bc8409883b47e96c8d25c6b_T1.jpg",
+    "title": "ค่ายเพลงเกาหลีรุกตลาดวงดนตรีร็อก",
+    "link": "https://www.koreaherald.com/article/10975279"
+  },
+  {
     "id": "hotnews_th_fd6455d5",
     "date": "2026-12-20",
     "ts": 1797770124000,
@@ -72,12 +104,52 @@
     "link": "https://en.yna.co.kr/view/AEN20261220002800315"
   },
   {
+    "id": "hotnews_th_7056312a",
+    "date": "2026-12-20",
+    "ts": 1797753697000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.d3178922133b4418b5383a15e02b24a1_T1.jpg",
+    "title": "นักลงทุนเกาหลีหันซื้อหุ้น Nvidia แทน ETF ชิปสหรัฐแบบทวีคูณ",
+    "link": "https://www.koreaherald.com/article/10975175"
+  },
+  {
+    "id": "hotnews_th_73d82f72",
+    "date": "2026-12-20",
+    "ts": 1797752014000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.fe847dbe409b47fcb999b42de4d4a693_T1.png",
+    "title": "ฮุนได อีแอนด์ซี คว้างานสร้างโรงงาน LNG ในปาปัวนิวกินี",
+    "link": "https://www.koreaherald.com/article/10975162"
+  },
+  {
     "id": "hotnews_th_209db4bf",
     "date": "2026-12-20",
     "ts": 1797750026000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/20/AEN20261220001652315_01_i_P2.jpg",
     "title": "สarnล.เตรียมจัดประชุมใหญ่ถกมติคัดค้านถอดถอน โจ ฮี-แด",
     "link": "https://en.yna.co.kr/view/AEN20261220001652315"
+  },
+  {
+    "id": "hotnews_th_b2a9054d",
+    "date": "2026-12-20",
+    "ts": 1797749176000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.51009f85a81d4d41beaa1f1af54f5cd9_T1.jpg",
+    "title": "ความเห็นของ มินจิน อี เกี่ยวกับกระแสเกาหลีสร้างความไม่พอใจในเกาหลี",
+    "link": "https://www.koreaherald.com/article/10975138"
+  },
+  {
+    "id": "hotnews_th_bb7cc361",
+    "date": "2026-12-20",
+    "ts": 1797748543000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.3ce0c50c3862410b993acc7fbbcb67ac_T1.jpg",
+    "title": "แผนย้ายธนาคารกลางเกาหลีไปเซจองสร้างความกังวลระดับสากล",
+    "link": "https://www.koreaherald.com/article/10975134"
+  },
+  {
+    "id": "hotnews_th_88b6322d",
+    "date": "2026-12-20",
+    "ts": 1797747377000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.77c251102e4340df904920bbad9e5746_T1.jpg",
+    "title": "นักลงทุนต่างชาติเพิ่มเกณฑ์ธรรมาภิบาลบริษัทเกาหลี",
+    "link": "https://www.koreaherald.com/article/10975128"
   },
   {
     "id": "hotnews_th_e061b751",
@@ -110,6 +182,14 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/20/AEN20261220002000320_01_i_P2.jpg",
     "title": "รัฐบาลเกาหลีใต้ทุ่มงบสนับสนุน SMEs ส่งออกสูงสุดเป็นประวัติการณ์",
     "link": "https://en.yna.co.kr/view/AEN20261220002000320"
+  },
+  {
+    "id": "hotnews_th_e956f568",
+    "date": "2026-12-20",
+    "ts": 1797740665000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261220012602_23_e.jpg",
+    "title": "ม.หลายแห่งเตรียมจัดชุมนุมประณามการถอดถอนโจ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206296"
   },
   {
     "id": "hotnews_th_86fcd7ee",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002100315_01_i_P2.jpg",
     "title": "ไฟไหม้โรงแรมในแทจอน เจ็บสาหัสหลายราย",
     "link": "https://en.yna.co.kr/view/AEN20261219002100315"
-  },
-  {
-    "id": "hotnews_th_ded8a279",
-    "date": "2026-12-19",
-    "ts": 1797645519000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219002000320_01_i_P2.jpg",
-    "title": "ราคาน้ำมันเบนซินในเกาหลีใต้ลดลงต่อเนื่อง",
-    "link": "https://en.yna.co.kr/view/AEN20261219002000320"
-  },
-  {
-    "id": "hotnews_th_110640f2",
-    "date": "2026-12-19",
-    "ts": 1797639298000,
-    "image": "",
-    "title": "สรุปประเด็นข่าวหน้าหนึ่งหนังสือพิมพ์เกาหลีใต้",
-    "link": "https://en.yna.co.kr/view/AEN20261219001800315"
-  },
-  {
-    "id": "hotnews_th_9b7cfed6",
-    "date": "2026-12-19",
-    "ts": 1797638404000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218011400320_01_i_P2.jpg",
-    "title": "รองผู้ว่าการ BOK เตือนย้ายที่ตั้งอาจทำลายความน่าเชื่อถือธนาคาร",
-    "link": "https://en.yna.co.kr/view/AEN20261218011400320"
-  },
-  {
-    "id": "hotnews_th_950b2b64",
-    "date": "2026-12-18",
-    "ts": 1797637392000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261219111046_71_e.jpg",
-    "title": "ทรัมป์ขู่ถอนทหารสหรัฐออกจากเกาหลีใต้หากตกลงกันไม่ได้",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206290"
-  },
-  {
-    "id": "hotnews_th_e27166db",
-    "date": "2026-12-18",
-    "ts": 1797636840000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219000653315_02_i_P2.jpg",
-    "title": "อีแจมยองเตรียมถជกทรัมป์เรื่องบทบาทเศรษฐกิจและความมั่นคง",
-    "link": "https://en.yna.co.kr/view/AEN20261219000653315"
-  },
-  {
-    "id": "hotnews_th_54ab970e",
-    "date": "2026-12-18",
-    "ts": 1797634897000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219001600315_02_i_P2.jpg",
-    "title": "เกาหลีเหนือประณามมติสิทธิมนุษยชน UN",
-    "link": "https://en.yna.co.kr/view/AEN20261219001600315"
-  },
-  {
-    "id": "hotnews_th_ef98c12f",
-    "date": "2026-12-18",
-    "ts": 1797634800000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/ams.V01.photo.HDN.P.20261207.P12026120711545439324055775_T1.jpg",
-    "title": "บาแกตต์ บีบี นางแบบเซเนกัลในเกาหลี",
-    "link": "https://www.koreaherald.com/article/10973981"
-  },
-  {
-    "id": "hotnews_th_29381263",
-    "date": "2026-12-18",
-    "ts": 1797631642000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261219062859_46_e.jpg",
-    "title": "ยืนยันไม่มีแผนตีตีกอล์ฟในการประชุมสุดยอดอีแจมยองและทรัมป์",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206288"
-  },
-  {
-    "id": "hotnews_th_4cce0bf6",
-    "date": "2026-12-18",
-    "ts": 1797630793000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "เกาหลีใต้เพิ่มงบกลาโหมสร้างศักยภาพตนเอง",
-    "link": "https://en.yna.co.kr/view/AEN20261219001500315"
-  },
-  {
-    "id": "hotnews_th_383d4d7a",
-    "date": "2026-12-18",
-    "ts": 1797630595000,
-    "image": "https://img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062201009_P2.jpg",
-    "title": "ทรัมป์เผยอาจพบ คิม จองอึน ปีหน้า และความสัมพันธ์ที่ดีส่งผลดีต่อเกาหลีใต้",
-    "link": "https://en.yna.co.kr/view/AEN20261219001300315"
   }
 ]
