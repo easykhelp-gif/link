@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_e061b751",
+    "date": "2026-12-20",
+    "ts": 1797744565000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.9e022f2fc3374d32a0b890a6886e4a22_T1.jpg",
+    "title": "Người leo núi Hàn Quốc hóa trang thành Santa Claus tại Seoul",
+    "link": "https://www.koreaherald.com/article/10975097"
+  },
+  {
+    "id": "hotnews_vi_99334a08",
+    "date": "2026-12-20",
+    "ts": 1797744009000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261220020047_94_e.jpg",
+    "title": "Quy định mới về khám từ xa cho bệnh nhân lần đầu",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206297"
+  },
+  {
+    "id": "hotnews_vi_a1268588",
+    "date": "2026-12-20",
+    "ts": 1797743864000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002830001300_P2.jpg",
+    "title": "Quốc hội Hàn Quốc công bố đội ngũ pháp lý luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261220001900315"
+  },
+  {
+    "id": "hotnews_vi_2d0aafb9",
+    "date": "2026-12-20",
+    "ts": 1797743655000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/20/AEN20261220002000320_01_i_P2.jpg",
+    "title": "Chính phủ cấp 94,9 tỷ won hỗ trợ xuất khẩu cho doanh nghiệp SME",
+    "link": "https://en.yna.co.kr/view/AEN20261220002000320"
+  },
+  {
+    "id": "hotnews_vi_86fcd7ee",
+    "date": "2026-12-20",
+    "ts": 1797739259000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261220010239_42_e.jpg",
+    "title": "Ngân hàng Trung ương Hàn Quốc không nằm ngoài kế hoạch chuyển dời",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206295"
+  },
+  {
+    "id": "hotnews_vi_24c826d9",
+    "date": "2026-12-20",
+    "ts": 1797738764000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261220125237_65_e.jpg",
+    "title": "BOK dự báo lạm phát về mục tiêu khoảng năm 2028",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206294"
+  },
+  {
+    "id": "hotnews_vi_6eb6b8d2",
+    "date": "2026-12-20",
+    "ts": 1797736808000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261220122139_33_e.jpg",
+    "title": "Lee trở về nước sau hội nghị G20, thăm Peru và gặp Trump",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206293"
+  },
+  {
+    "id": "hotnews_vi_8c03e61c",
+    "date": "2026-12-20",
+    "ts": 1797728547000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/20/AEN20261220000800320_02_i_P2.jpg",
+    "title": "Phí bảo hiểm y tế tư nhân tại Hàn Quốc sắp tăng đến 9%",
+    "link": "https://en.yna.co.kr/view/AEN20261220000800320"
+  },
+  {
+    "id": "hotnews_vi_0da63b0a",
+    "date": "2026-12-20",
+    "ts": 1797728473000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.079f7987873249dbbd5f738c861fc36a_T1.png",
+    "title": "Kim Min-jae nhận nhiều lời khen khi giúp Bayern Munich giữ sạch lưới",
+    "link": "https://www.koreaherald.com/article/10974964"
+  },
+  {
+    "id": "hotnews_vi_8443da22",
+    "date": "2026-12-20",
+    "ts": 1797725487000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219004500315_01_i_P2.jpg",
+    "title": "Hàn-Mỹ nối lại đàm phán về tàu ngầm hạt nhân",
+    "link": "https://en.yna.co.kr/view/AEN20261219004500315"
+  },
+  {
     "id": "hotnews_vi_88f46382",
     "date": "2026-12-19",
     "ts": 1797685309000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.6628a307c7af4e01b4cd2b1f391a94fd_T1.png",
     "title": "Quán của gia đình idol K-pop hút khách du lịch",
     "link": "https://www.koreaherald.com/article/10974404"
-  },
-  {
-    "id": "hotnews_vi_84af2d45",
-    "date": "2026-12-18",
-    "ts": 1797587382000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.a0049e75ed8347d68c228ff3d3bf121b_T1.png",
-    "title": "Nam thanh niên Hàn Quốc bị bắt vì quay lén ở Mỹ",
-    "link": "https://www.koreaherald.com/article/10974380"
-  },
-  {
-    "id": "hotnews_vi_a2848ce7",
-    "date": "2026-12-18",
-    "ts": 1797586939000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218062844_24_e.jpg",
-    "title": "Hơn nửa nhân viên BOK biểu tình phản đối dời trụ sở",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206285"
-  },
-  {
-    "id": "hotnews_vi_8af0260d",
-    "date": "2026-12-18",
-    "ts": 1797585864000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218024608_73_e.jpg",
-    "title": "Tranh cãi luận tội Chánh án Tối cao viện tại đại học Hàn Quốc",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206284"
-  },
-  {
-    "id": "hotnews_vi_85175f23",
-    "date": "2026-12-18",
-    "ts": 1797585798000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20251214.9d039bbf814647218657907d2c6a3b7d_T1.jpg",
-    "title": "Pianist Cho Seong-jin thường xuyên bị kiểm tra tại sân bay Đức",
-    "link": "https://www.koreaherald.com/article/10974358"
-  },
-  {
-    "id": "hotnews_vi_700153ab",
-    "date": "2026-12-18",
-    "ts": 1797585670000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218033727_3_k.jpg",
-    "title": "Chính phủ kéo dài hệ thống giấy phép giao dịch đất",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206283"
-  },
-  {
-    "id": "hotnews_vi_c2618248",
-    "date": "2026-12-18",
-    "ts": 1797585063000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202602/260205062047_100_e.jpg",
-    "title": "Dự báo thời tiết rét đậm trên toàn quốc vào thứ Bảy",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206282"
-  },
-  {
-    "id": "hotnews_vi_203817cd",
-    "date": "2026-12-18",
-    "ts": 1797581029000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.05e4f87a712648078493ed57a8c865ce_T1.jpg",
-    "title": "Cơ quan tài chính Hàn Quốc siết chặt quản lý rò rỉ dữ liệu ngân hàng",
-    "link": "https://www.koreaherald.com/article/10974299"
-  },
-  {
-    "id": "hotnews_vi_d9113469",
-    "date": "2026-12-18",
-    "ts": 1797578626000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218009700315_01_i_P2.jpg",
-    "title": "Vai trò quân đội Hàn Quốc cốt lõi cho quốc phòng chung",
-    "link": "https://en.yna.co.kr/view/AEN20261218009700315"
-  },
-  {
-    "id": "hotnews_vi_d0ba856b",
-    "date": "2026-12-18",
-    "ts": 1797577448000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218009600320_01_i_P2.jpg",
-    "title": "Korea Zinc ký hợp đồng 10 năm mua kẽm tinh quặng từ Peru",
-    "link": "https://en.yna.co.kr/view/AEN20261218009600320"
-  },
-  {
-    "id": "hotnews_vi_eaec5f3f",
-    "date": "2026-12-18",
-    "ts": 1797576800000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/04/28/PYH2026042813570001300_P2.jpg",
-    "title": "Doanh số album K-pop tại Hàn Quốc vượt 100 triệu bản",
-    "link": "https://en.yna.co.kr/view/AEN20261218009400315"
   }
 ]
