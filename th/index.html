@@ -168,6 +168,10 @@
   .kc-trio-primary.kc-trio-name .sub { color: #fff6e0; }
   .kc-trio-primary.kc-trio-name .btn { color: #7a5a1a; text-shadow: none; }
   .kc-trio-primary.kc-trio-name:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,0.34), 0 3px 8px rgba(120,90,30,0.3), 0 22px 40px -10px rgba(120,90,30,0.45); }
+  .kc-trio-primary.kc-trio-dream { background: radial-gradient(90% 90% at 92% 4%, rgba(170,180,240,0.42) 0%, rgba(130,140,210,0.12) 46%, transparent 72%), linear-gradient(150deg, #0d0d13 0%, #17171f 100%); }
+  .kc-trio-primary.kc-trio-dream .t { color: #f3efe7; }
+  .kc-trio-primary.kc-trio-dream .sub { color: #c4c0b8; }
+  .kc-trio-primary.kc-trio-dream .btn { color: #15151b; }
   @media (max-width: 600px) {
     .kc-duo { gap: 8px; }
     .kc-duo .kc-calc-card { padding: 14px 12px; border-radius: 14px; gap: 8px; }
@@ -180,7 +184,7 @@
      1칸은 코리케어 서비스(파란 채움), 2·3칸은 제휴 자리(흰 카드)로 나눈다.
      셋 다 같은 색이면 우리 서비스가 광고에 섞여 묻힌다.
      칸 비율을 3:2 로 고정해 두면 나중에 배너 이미지가 들어와도 배치가 안 흔들린다. */
-  .kc-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 20px; }
+  .kc-trio { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 0 0 20px; }
 
   /* 입체감은 그림자 한 겹으로 안 난다. 세 가지를 겹친다.
        ① 안쪽 상단 흰 선   위에서 빛이 들어온 것처럼 모서리가 살아난다
@@ -189,7 +193,7 @@
      누를 때는 ②③을 줄이고 1px 내려서 실제로 눌리게 한다. */
   .kc-trio-card {
     position: relative; display: flex; flex-direction: column; gap: 5px;
-    aspect-ratio: 5 / 3; border-radius: 18px; padding: 15px 18px 14px;
+    min-height: 114px; border-radius: 18px; padding: 15px 18px 14px;
     text-decoration: none; box-sizing: border-box; overflow: hidden;
     transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s ease;
   }
@@ -249,19 +253,18 @@
                 0 20px 36px -12px rgba(15,23,42,0.3);
   }
 
-  /* 폰에서도 3칸을 유지한다. 세로로 무너지면 계산기 버튼만 세 번 반복하는 꼴이 된다.
-     대신 한 칸이 110px 안팎으로 좁아지므로 부제를 감추고 타일처럼 압축한다.
+  /* 폰에서는 2칸씩 두 줄로 놓는다. 칸이 좁아지므로 부제를 감추고 타일처럼 압축한다.
      버튼은 글자를 빼고 원형 화살표만 남긴다. */
   @media (max-width: 560px) {
-    .kc-trio { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .kc-trio { grid-template-columns: repeat(2, 1fr); gap: 8px; }
     /* 칸이 110px 밖에 안 된다. 아이콘은 넣지 않는다 — 낱개로 고른 아이콘은
        체계가 아니라 잡동사니가 되고, 이 크기에서는 글자보다 커진다.
        다만 화살표까지 빼면 눌리는 것인지 모른다. 채운 알약 대신
        얇은 원 테두리만 남겨 버튼임을 알리고 무게는 주지 않는다. */
     .kc-trio-card {
-      aspect-ratio: 1 / 1; border-radius: 14px; padding: 17px 10px 10px; gap: 0;
+      min-height: 0; aspect-ratio: 2 / 1; border-radius: 14px; padding: 15px 14px 10px; gap: 0;
     }
-    .kc-trio-card .t { font-size: 11.5px; line-height: 1.4; letter-spacing: -0.2px; }
+    .kc-trio-card .t { font-size: 13.5px; line-height: 1.4; letter-spacing: -0.2px; }
     .kc-trio-card .sub { display: none; }
     .kc-trio-card .btn {
       position: absolute; right: 9px; bottom: 9px; margin: 0;
@@ -271,6 +274,7 @@
     }
     .kc-trio-card .btn .lb { display: none; }
     .kc-trio-primary .btn { color: #fff; border: 1px solid rgba(255,255,255,0.55); }
+    .kc-trio-primary.kc-trio-dream .btn { color: #fff; }
     .kc-trio-slot .btn { color: #1a4fc4; border: 1px solid rgba(26,79,196,0.4); }
     .kc-trio-card:hover .btn { gap: 5px; }
   }
@@ -418,6 +422,11 @@
       <span class="t">ชื่อเกาหลีของคุณ</span>
       <span class="sub">ชื่อดีที่เหมาะกับคุณ จากซาจู</span>
       <span class="btn"><span class="lb">รับชื่อของฉัน</span>➔</span>
+    </a>
+    <a class="kc-trio-card kc-trio-primary kc-trio-dream" href="korean-dream/?ref=portal">
+      <span class="t">ทำนายฝัน</span>
+      <span class="sub">อ่านความฝันเมื่อคืนแบบเกาหลี</span>
+      <span class="btn"><span class="lb">ทำนายฝันของฉัน</span>➔</span>
     </a>
     <a class="kc-trio-card kc-trio-slot" href="#localDirectory">
       <span class="t">โรงพยาบาล / ร้านยา</span>

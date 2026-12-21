@@ -1062,7 +1062,7 @@ html:not([lang="ko"]) .v4names .v4k{font-size:clamp(21px,5.8vw,30px);gap:8px;whi
   <button class="btn ghost" id="again" type="button"></button>
 </section>
 </main>
-<footer class="copy" translate="no"><nav class="kcnav" aria-label="Kori Care"><a id="navMain" href="https://www.koricare.kr/"></a><a id="navPortal" href="https://www.koricare.kr/link/"></a><a id="navCalc" href="https://www.koricare.kr/link/severance-calculator"></a></nav>© 2026 Kori Care. All rights reserved.</footer>
+<footer class="copy" translate="no"><nav class="kcnav" aria-label="Kori Care"><a id="navMain" href="https://www.koricare.kr/"></a><a id="navPortal" href="https://www.koricare.kr/link/"></a><a id="navDream" href="https://www.koricare.kr/link/korean-dream/?ref=name"></a><a id="navCalc" href="https://www.koricare.kr/link/severance-calculator"></a></nav>© 2026 Kori Care. All rights reserved.</footer>
 <div id="loading" aria-live="polite"><div><div class="cards" id="ldCards"></div><div class="msg" id="ldMsg"></div></div></div>
 
 <script>/* engine.js */
@@ -2529,7 +2529,7 @@ window.SajuLang = function ({ G, hz }) {
     lCountry: 'Country of birth', lCity2: 'City of birth',
     cityHint: 'If your city is not listed, choose the nearest one.',
     home: 'Back to the start to enter again',
-    kcHome: 'Go to Kori Care home', navMain: 'Kori Care home', navPortal: 'Useful Links', navCalc: 'Severance Pay Calculator',
+    kcHome: 'Go to Kori Care home', navMain: 'Kori Care home', navPortal: 'Useful Links', navDream: 'Dream Meaning', navCalc: 'Severance Pay Calculator',
     lSex: 'Gender', sex: { f: 'Female', m: 'Male' },
     lCal: 'Solar or lunar calendar', cal: { solar: 'Solar', lunar: 'Lunar' },
     lBd: 'Date of birth', lLeap: 'Leap month',
@@ -2709,7 +2709,7 @@ window.SajuLang = function ({ G, hz }) {
     lCountry: 'ประเทศที่เกิด', lCity2: 'เมืองที่เกิด',
     cityHint: 'ถ้าไม่มีเมืองของคุณ ให้เลือกเมืองที่ใกล้ที่สุด',
     home: 'กลับไปหน้าแรกเพื่อกรอกใหม่',
-    kcHome: 'ไปหน้าแรก Kori Care', navMain: 'หน้าแรก Kori Care', navPortal: 'ศูนย์รวมลิงก์สำคัญ', navCalc: 'คำนวณเงินชดเชย',
+    kcHome: 'ไปหน้าแรก Kori Care', navMain: 'หน้าแรก Kori Care', navPortal: 'ศูนย์รวมลิงก์สำคัญ', navDream: 'ทำนายฝัน', navCalc: 'คำนวณเงินชดเชย',
     lSex: 'เพศ', sex: { f: 'หญิง', m: 'ชาย' },
     lCal: 'ปฏิทินสากล หรือ ปฏิทินจันทรคติจีน', cal: { solar: 'สากล', lunar: 'จันทรคติจีน' },
     lBd: 'วันเกิด', lLeap: 'เดือนอธิกมาส',
@@ -2890,7 +2890,7 @@ window.SajuLang = function ({ G, hz }) {
     lCountry: 'Quốc gia nơi sinh', lCity2: 'Thành phố nơi sinh',
     cityHint: 'Nếu không có thành phố của bạn, hãy chọn thành phố gần nhất.',
     home: 'Về trang đầu để nhập lại',
-    kcHome: 'Về trang chủ Kori Care', navMain: 'Trang chủ Kori Care', navPortal: 'Cổng liên kết thiết yếu', navCalc: 'Tính trợ cấp thôi việc',
+    kcHome: 'Về trang chủ Kori Care', navMain: 'Trang chủ Kori Care', navPortal: 'Cổng liên kết thiết yếu', navDream: 'Giải mộng', navCalc: 'Tính trợ cấp thôi việc',
     lSex: 'Giới tính', sex: { f: 'Nữ', m: 'Nam' },
     lCal: 'Dương lịch hoặc âm lịch', cal: { solar: 'Dương lịch', lunar: 'Âm lịch' },
     lBd: 'Ngày sinh', lLeap: 'Tháng nhuận',
@@ -3546,7 +3546,7 @@ const KO = {
   lCountry: '태어난 나라', lCity2: '태어난 도시',
   cityHint: '목록에 없는 도시라면 가장 가까운 도시를 고르세요.',
   home: '처음 화면으로 가서 다시 입력하기',
-  kcHome: '코리케어 홈으로', navMain: '코리케어 소개', navPortal: '생활 정보 링크', navCalc: '퇴직금 계산기',
+  kcHome: '코리케어 홈으로', navMain: '코리케어 소개', navPortal: '생활 정보 링크', navDream: '꿈해몽', navCalc: '퇴직금 계산기',
   lSex: '성별', sex: { f: '여자', m: '남자' },
   lCal: '양력 또는 음력', cal: { solar: '양력', lunar: '음력' },
   lBd: '태어난 날', lLeap: '윤달',
@@ -3849,13 +3849,14 @@ function applyStatic() {
   document.title = T.brand;
   $('brand').textContent = T.bar || T.brand; // 위 고정 막대는 폭이 좁아 짧은 제목이 있으면 그것을 쓴다
   $('home').setAttribute('aria-label', T.home); $('home').title = T.home; $('kicker').innerHTML = T.kicker;
-  // 코리케어 다른 곳으로 가는 길: 위 알약은 홈, 맨 아래 줄은 홈·링크 모음·계산기
+  // 코리케어 다른 곳으로 가는 길: 위 알약은 홈, 맨 아래 줄은 홈·링크 모음·꿈해몽·계산기
   const KC = 'https://www.koricare.kr/', KL = KC + 'link/';
   const go = { ko: [KL + 'ko/', KL, KL + 'severance-calculator'], en: [KC, KL, KL + 'severance-calculator'],
     th: [KC + 'th', KL + 'th/', KL + 'th/severance-calculator'], vi: [KC + 'vi', KL + 'vi/', KL + 'vi/severance-calculator'] }[lang];
   $('kickerLink').href = go[0]; $('kickerLink').setAttribute('aria-label', T.kcHome); $('kickerLink').title = T.kcHome;
   $('navMain').href = go[0]; $('navMain').textContent = T.navMain;
   $('navPortal').href = go[1]; $('navPortal').textContent = T.navPortal;
+  $('navDream').href = KL + { ko: 'korean-dream/?lang=ko&ref=name', en: 'korean-dream/?ref=name', th: 'th/korean-dream/?ref=name', vi: 'vi/korean-dream/?ref=name' }[lang]; $('navDream').textContent = T.navDream;
   $('navCalc').href = go[2]; $('navCalc').textContent = T.navCalc; $('h1').innerHTML = T.h1; $('sub').innerHTML = T.sub;
   $('ntHint').textContent = T.ntHint;
   $('bdHint').textContent = T.bdHint; $('bdHint').hidden = !T.bdHint;
