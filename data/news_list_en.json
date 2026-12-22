@@ -1,5 +1,365 @@
 [
   {
+    "id": "hotnews_en_201db301",
+    "date": "2026-12-22",
+    "ts": 1797944012000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/rcv.YNA.20261222.PYH2026122204050001300_T1.jpg",
+    "title": "BOK research does not back relocation to Sejong, report authors say",
+    "link": "https://www.koreaherald.com/article/10977725"
+  },
+  {
+    "id": "hotnews_en_a0ba0bbb",
+    "date": "2026-12-22",
+    "ts": 1797940218000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/rcv.YNA.20261205.PRU20261205043001009_T1.jpg",
+    "title": "Bitcoin nears its worst quarter since 2022 crypto collapse",
+    "link": "https://www.koreaherald.com/article/10977710"
+  },
+  {
+    "id": "hotnews_en_8315b2eb",
+    "date": "2026-12-22",
+    "ts": 1797939275000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.60353068a7eb4aae9f7bfa94e441602f_T1.jpg",
+    "title": "Hyundai Card vice chairman apologizes for data breach, vows security overhaul",
+    "link": "https://www.koreaherald.com/article/10977707"
+  },
+  {
+    "id": "hotnews_en_fa64eaa9",
+    "date": "2026-12-22",
+    "ts": 1797939176000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222009500315_01_i_P2.jpg",
+    "title": "U.S.-bound baseball prospect eyes quick MLB debut",
+    "link": "https://en.yna.co.kr/view/AEN20261222009500315"
+  },
+  {
+    "id": "hotnews_en_dec6cdfc",
+    "date": "2026-12-22",
+    "ts": 1797938753000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.33e5447b1af54c8887c41be30c82e1af_T1.jpg",
+    "title": "Netflix made 'Mission: Cross' a hit. Now comes round two",
+    "link": "https://www.koreaherald.com/article/10977704"
+  },
+  {
+    "id": "hotnews_en_459cae89",
+    "date": "2026-12-22",
+    "ts": 1797938190000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261206.f302c945f6374ee4a6039a73048b4c94_T1.jpg",
+    "title": "Foreign property buyers flagged for 543 suspected violations in Korea",
+    "link": "https://www.koreaherald.com/article/10977700"
+  },
+  {
+    "id": "hotnews_en_de81d7cd",
+    "date": "2026-12-22",
+    "ts": 1797937669000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.73086b046be249519fa306564ce924b4_T1.jpg",
+    "title": "French global investment firm Ardian suffers cyberattack, Korean individuals may be affected",
+    "link": "https://www.koreaherald.com/article/10977698"
+  },
+  {
+    "id": "hotnews_en_f0143388",
+    "date": "2026-12-22",
+    "ts": 1797935764000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222070549_78_e.jpg",
+    "title": "Assembly's Legal Team in Jo's Impeachment Trial Seeks to Summon Justices as Witnesses",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206341"
+  },
+  {
+    "id": "hotnews_en_c4d5728c",
+    "date": "2026-12-22",
+    "ts": 1797934955000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.5a462c7d8aed450f943da45add3a7a32_T1.jpg",
+    "title": "When a belated hit becomes a new beginning",
+    "link": "https://www.koreaherald.com/article/10977684"
+  },
+  {
+    "id": "hotnews_en_6adf144a",
+    "date": "2026-12-22",
+    "ts": 1797934617000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222070248_46_e.jpg",
+    "title": "Cloudy Skies Forecast Nationwide, Ultrafine Dust Levels to Rise in Capital Area",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206340"
+  },
+  {
+    "id": "hotnews_en_8e21d6f8",
+    "date": "2026-12-22",
+    "ts": 1797933335000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222065844_83_e.jpg",
+    "title": "Police to Enforce Traffic Control around Site of Anti-Impeachment Rally in Sinchon",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206338"
+  },
+  {
+    "id": "hotnews_en_7696c87b",
+    "date": "2026-12-22",
+    "ts": 1797932934000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222009300315_01_i_P2.jpg",
+    "title": "Pohang Steelers name Dutchman Melvin Boel as new head coach",
+    "link": "https://en.yna.co.kr/view/AEN20261222009300315"
+  },
+  {
+    "id": "hotnews_en_eb55c53f",
+    "date": "2026-12-22",
+    "ts": 1797931986000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222053826_33_e.jpg",
+    "title": "46 Suspects Wanted for Transnational Crimes Repatriated from Cambodia",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206337"
+  },
+  {
+    "id": "hotnews_en_d7927698",
+    "date": "2026-12-22",
+    "ts": 1797930837000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222053559_78_e.jpg",
+    "title": "Students at 3 Universities Issue Joint Declaration over Chief Justice's Impeachment",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206336"
+  },
+  {
+    "id": "hotnews_en_9008b1c8",
+    "date": "2026-12-22",
+    "ts": 1797929449000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.9669951a7a044c5096bd184bed360016_T1.jpg",
+    "title": "Anonymous donor gives 800m won over 10 years",
+    "link": "https://www.koreaherald.com/article/10977654"
+  },
+  {
+    "id": "hotnews_en_02bd3470",
+    "date": "2026-12-22",
+    "ts": 1797929344000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.639fb4606844426eb14c8c2db9b78844_T1.jpg",
+    "title": "He sings, twerks and films: K-pop cameraman becomes fan favorite",
+    "link": "https://www.koreaherald.com/article/10977653"
+  },
+  {
+    "id": "hotnews_en_5c59deb2",
+    "date": "2026-12-22",
+    "ts": 1797929025000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.cb956d62fd5442eab2469d53d550feeb_T1.jpg",
+    "title": "Iconic former home of ex-president houses skincare business: report",
+    "link": "https://www.koreaherald.com/article/10977650"
+  },
+  {
+    "id": "hotnews_en_97add24b",
+    "date": "2026-12-22",
+    "ts": 1797929015000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218800001300_P2.jpg",
+    "title": "Lee Kang-in voted top S. Korean footballer for 2nd straight year",
+    "link": "https://en.yna.co.kr/view/AEN20261222009100315"
+  },
+  {
+    "id": "hotnews_en_cf861d71",
+    "date": "2026-12-22",
+    "ts": 1797928650000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.48d7f174125647cf91e2becd2b26a0cc_T1.jpg",
+    "title": "The many faces of humanity, under one roof",
+    "link": "https://www.koreaherald.com/article/10977644"
+  },
+  {
+    "id": "hotnews_en_7418052d",
+    "date": "2026-12-22",
+    "ts": 1797928189000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.54cdb8ca98854772a5b477819966fe60_T1.jpg",
+    "title": "Buick Electra E7 pairs EV-like punch with VIP comforts",
+    "link": "https://www.koreaherald.com/article/10977632"
+  },
+  {
+    "id": "hotnews_en_9ffba03b",
+    "date": "2026-12-22",
+    "ts": 1797927522000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222052309_68_e.jpg",
+    "title": "Gov’t to Pursue Job Growth, Microfinance, Housing Projects",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206335"
+  },
+  {
+    "id": "hotnews_en_9b0f06ee",
+    "date": "2026-12-22",
+    "ts": 1797927356000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_T1.jpg",
+    "title": "Why K-pop agencies are betting on bands",
+    "link": "https://www.koreaherald.com/article/10977621"
+  },
+  {
+    "id": "hotnews_en_1e23037f",
+    "date": "2026-12-22",
+    "ts": 1797926932000,
+    "image": "https://img.yna.co.kr/photo/cms/2021/06/25/87/PCM20210625000087990_P2.jpg",
+    "title": "Science ministry approves SK Broadband's split-off of data center, submarine cable biz",
+    "link": "https://en.yna.co.kr/view/AEN20261222008000320"
+  },
+  {
+    "id": "hotnews_en_2fb68898",
+    "date": "2026-12-22",
+    "ts": 1797926680000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222008300315_01_i_P2.jpg",
+    "title": "Yonhap News Summary",
+    "link": "https://en.yna.co.kr/view/AEN20261222008300315"
+  },
+  {
+    "id": "hotnews_en_c74643f6",
+    "date": "2026-12-22",
+    "ts": 1797926293000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216840001300_P2.jpg",
+    "title": "New JCS chief pledges political neutrality, efforts to build strong military",
+    "link": "https://en.yna.co.kr/view/AEN20261222007600315"
+  },
+  {
+    "id": "hotnews_en_e31f1b8a",
+    "date": "2026-12-22",
+    "ts": 1797926206000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/rcv.YNA.20261215.PYH2026121521600001300_T1.jpg",
+    "title": "A white Christmas in Korea? Maybe for some, a bitterly cold one for all",
+    "link": "https://www.koreaherald.com/article/10977590"
+  },
+  {
+    "id": "hotnews_en_e30500ee",
+    "date": "2026-12-22",
+    "ts": 1797926018000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222002751315_02_i_P2.jpg",
+    "title": "New Aegis destroyer delivered to Navy",
+    "link": "https://en.yna.co.kr/view/AEN20261222002751315"
+  },
+  {
+    "id": "hotnews_en_bccb697b",
+    "date": "2026-12-22",
+    "ts": 1797925950000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/08/19/02/PCM20260819000002990_P2.jpg",
+    "title": "Trump likely to continue to seek summit with N. Korea's Kim in 2027: think tank",
+    "link": "https://en.yna.co.kr/view/AEN20261222007700315"
+  },
+  {
+    "id": "hotnews_en_3a20d098",
+    "date": "2026-12-22",
+    "ts": 1797925538000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222002852315_01_i_P2.jpg",
+    "title": "Cheong Wa Dae denies report U.S. demanded FTC chief's replacement ahead of Lee-Trump summit",
+    "link": "https://en.yna.co.kr/view/AEN20261222002852315"
+  },
+  {
+    "id": "hotnews_en_13589717",
+    "date": "2026-12-22",
+    "ts": 1797925094000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121409180001300_P2.jpg",
+    "title": "Gov't to offer 1 mln won in grants to newlyweds amid population decline",
+    "link": "https://en.yna.co.kr/view/AEN20261222006300315"
+  },
+  {
+    "id": "hotnews_en_862bd6cf",
+    "date": "2026-12-22",
+    "ts": 1797925016000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/10/21/PYH2026102101640001300_P2.jpg",
+    "title": "Hyundai, Kia's Europe sales fall 5.4 pct in Nov. amid lack of models",
+    "link": "https://en.yna.co.kr/view/AEN20261222007400320"
+  },
+  {
+    "id": "hotnews_en_91d797bd",
+    "date": "2026-12-22",
+    "ts": 1797924953000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219400001300_P2.jpg",
+    "title": "Seoul shares end over 2 pct lower on tech losses",
+    "link": "https://en.yna.co.kr/view/AEN20261222006052320"
+  },
+  {
+    "id": "hotnews_en_e7546484",
+    "date": "2026-12-22",
+    "ts": 1797924668000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/03/02/31/PCM20260302000031895_P2.jpg",
+    "title": "Watchdog approves consortium's acquisition of JoongAng Ilbo",
+    "link": "https://en.yna.co.kr/view/AEN20261222007300320"
+  },
+  {
+    "id": "hotnews_en_cf66f75d",
+    "date": "2026-12-22",
+    "ts": 1797924600000,
+    "image": "https://img.yna.co.kr/photo/cms/2026/01/19/08/PCM20260119000008990_P2.jpg",
+    "title": "4 out of 10 male scientists, engineers took parental leave in 2025: survey",
+    "link": "https://en.yna.co.kr/view/AEN20261222007200320"
+  },
+  {
+    "id": "hotnews_en_42070fcc",
+    "date": "2026-12-22",
+    "ts": 1797923072000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222040705_12_e.jpg",
+    "title": "Seoul’s Chief Trade Negotiator Urges USTR to Preserve 15% Tariff Cap",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206333"
+  },
+  {
+    "id": "hotnews_en_0c3a50d1",
+    "date": "2026-12-22",
+    "ts": 1797922822000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222007000315_01_i_P2.jpg",
+    "title": "Lee vows to help spread benefits of economic growth to small businesses",
+    "link": "https://en.yna.co.kr/view/AEN20261222007000315"
+  },
+  {
+    "id": "hotnews_en_ed3834d5",
+    "date": "2026-12-22",
+    "ts": 1797922805000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222002900315_01_i_P2.jpg",
+    "title": "Mobile pet cremation services to be allowed as part of deregulation",
+    "link": "https://en.yna.co.kr/view/AEN20261222002900315"
+  },
+  {
+    "id": "hotnews_en_9a651a59",
+    "date": "2026-12-22",
+    "ts": 1797922804000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222003600315_01_i_P2.jpg",
+    "title": "Gov't finds 543 suspected illegal acts in real-estate transactions by foreigners",
+    "link": "https://en.yna.co.kr/view/AEN20261222003600315"
+  },
+  {
+    "id": "hotnews_en_86a8dc0c",
+    "date": "2026-12-22",
+    "ts": 1797922279000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/rcv.YNA.20261222.PYH2026122204050001300_T1.jpg",
+    "title": "BOK, other nonpublic institutions face relocation uncertainty",
+    "link": "https://www.koreaherald.com/article/10977504"
+  },
+  {
+    "id": "hotnews_en_71639af0",
+    "date": "2026-12-22",
+    "ts": 1797922074000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222093500_20_k.jpg",
+    "title": "Rival Parties Butt Heads as Students Plan Anti-Impeachment Protest",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206332"
+  },
+  {
+    "id": "hotnews_en_4b3f9971",
+    "date": "2026-12-22",
+    "ts": 1797921856000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222035615_45_k.jpg",
+    "title": "KOSPI Down 2.21% Tuesday",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206331"
+  },
+  {
+    "id": "hotnews_en_514edbe2",
+    "date": "2026-12-22",
+    "ts": 1797921760000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222005400315_01_i_P2.jpg",
+    "title": "Gov't cancels independence activist titles for 24 people over pro-Japan ties, false records",
+    "link": "https://en.yna.co.kr/view/AEN20261222005400315"
+  },
+  {
+    "id": "hotnews_en_edff86ea",
+    "date": "2026-12-22",
+    "ts": 1797921349000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.62413e603579430e9a549b8d0ad0314e_T1.jpg",
+    "title": "Celltrion advances four-target obesity drug toward US clinical trials",
+    "link": "https://www.koreaherald.com/article/10977476"
+  },
+  {
+    "id": "hotnews_en_0ea37177",
+    "date": "2026-12-22",
+    "ts": 1797921099000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222033817_37_e.jpg",
+    "title": "Defense Ministry: OPCON Transfer Target Year to be Announced at Next Year's Security Meeting",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206330"
+  },
+  {
+    "id": "hotnews_en_7718a80e",
+    "date": "2026-12-22",
+    "ts": 1797921089000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/rcv.YNA.20261216.PAF20261216139501009_T1.jpg",
+    "title": "Can Trump pull US troops out of South Korea at will?",
+    "link": "https://www.koreaherald.com/article/10977465"
+  },
+  {
     "id": "hotnews_en_d342a041",
     "date": "2026-12-22",
     "ts": 1797900899000,
@@ -38,365 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072220450001300_P2.jpg",
     "title": "Samsung CEO says AI should remain quiet, supportive presence",
     "link": "https://en.yna.co.kr/view/AEN20261222002400320"
-  },
-  {
-    "id": "hotnews_en_76463a6e",
-    "date": "2026-12-22",
-    "ts": 1797899497000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.1bf64072c9f140b8a6c42dda7aff5061_T1.png",
-    "title": "PGA Tour reduces 2027 fall series from eight events to six",
-    "link": "https://www.koreaherald.com/article/10976771"
-  },
-  {
-    "id": "hotnews_en_8a242c60",
-    "date": "2026-12-22",
-    "ts": 1797899397000,
-    "image": "",
-    "title": "Gasoline, Diesel Prices Fall Tuesday",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206320"
-  },
-  {
-    "id": "hotnews_en_0258fb24",
-    "date": "2026-12-22",
-    "ts": 1797899334000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117950001300_P2.jpg",
-    "title": "Seoul shares open lower despite Wall Street gains",
-    "link": "https://en.yna.co.kr/view/AEN20261222001851320"
-  },
-  {
-    "id": "hotnews_en_48af67d6",
-    "date": "2026-12-22",
-    "ts": 1797899243000,
-    "image": "",
-    "title": "KOSPI Opens Lower Tuesday",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206319"
-  },
-  {
-    "id": "hotnews_en_4f6e06c1",
-    "date": "2026-12-22",
-    "ts": 1797898902000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.53d1c3a8f4b84d27a7955517cdd87aea_T1.png",
-    "title": "K.J. Choi signs sponsorship deal with Superior ahead of 2027 season",
-    "link": "https://www.koreaherald.com/article/10976740"
-  },
-  {
-    "id": "hotnews_en_4fb397da",
-    "date": "2026-12-22",
-    "ts": 1797897816000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.255b6c64f6cc4672b9eaa4048e29244e_T1.jpg",
-    "title": "Lee Moon Won Bio patents torreya oil-based hair growth formula",
-    "link": "https://www.koreaherald.com/article/10976686"
-  },
-  {
-    "id": "hotnews_en_06fcd5c5",
-    "date": "2026-12-22",
-    "ts": 1797897654000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_P2.jpg",
-    "title": "More university student councils oppose chief justice impeachment",
-    "link": "https://en.yna.co.kr/view/AEN20261222001900315"
-  },
-  {
-    "id": "hotnews_en_99090d9d",
-    "date": "2026-12-21",
-    "ts": 1797896702000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222001700320_01_i_P2.jpg",
-    "title": "Gov't agencies team up to crack down on illegal private loans",
-    "link": "https://en.yna.co.kr/view/AEN20261222001700320"
-  },
-  {
-    "id": "hotnews_en_68bf15b5",
-    "date": "2026-12-21",
-    "ts": 1797896661000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222084531_87_e.jpg",
-    "title": "Yonsei, Chung-Ang, Pusan Universities Adopt Resolutions Condemning Jo's Impeachment",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206318"
-  },
-  {
-    "id": "hotnews_en_79894c3a",
-    "date": "2026-12-21",
-    "ts": 1797896603000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.72c2035d728e431d868979bb00c700d3_T1.png",
-    "title": "Mexico and Venezuela open roster spots for big leaguers while MLB is locked out",
-    "link": "https://www.koreaherald.com/article/10976667"
-  },
-  {
-    "id": "hotnews_en_2c9cbfc9",
-    "date": "2026-12-21",
-    "ts": 1797895351000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201250004200_P2.jpg",
-    "title": "N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
-    "link": "https://en.yna.co.kr/view/AEN20261222000651315"
-  },
-  {
-    "id": "hotnews_en_ebe527ff",
-    "date": "2026-12-21",
-    "ts": 1797894300000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/18/AEN20261218009500315_01_i_P2.jpg",
-    "title": "S. Korea repatriates 146 transnational crime suspects from 7 countries",
-    "link": "https://en.yna.co.kr/view/AEN20261218009500315"
-  },
-  {
-    "id": "hotnews_en_9c8be850",
-    "date": "2026-12-21",
-    "ts": 1797894003000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/06/25/PYH2026062516270001300_P2.jpg",
-    "title": "Nat'l football team's World Cup woes voted top S. Korean sports story of 2026",
-    "link": "https://en.yna.co.kr/view/AEN20261221004400315"
-  },
-  {
-    "id": "hotnews_en_563c9482",
-    "date": "2026-12-21",
-    "ts": 1797890538000,
-    "image": "",
-    "title": "(EDITORIAL from Korea JoongAng Daily on Dec. 22)",
-    "link": "https://en.yna.co.kr/view/AEN20261222001000315"
-  },
-  {
-    "id": "hotnews_en_74f5b60f",
-    "date": "2026-12-21",
-    "ts": 1797890529000,
-    "image": "",
-    "title": "(EDITORIAL from Korea Times on Dec. 22)",
-    "link": "https://en.yna.co.kr/view/AEN20261222000900315"
-  },
-  {
-    "id": "hotnews_en_ef227b06",
-    "date": "2026-12-21",
-    "ts": 1797890521000,
-    "image": "",
-    "title": "(EDITORIAL from Korea Herald on Dec. 22)",
-    "link": "https://en.yna.co.kr/view/AEN20261222000800315"
-  },
-  {
-    "id": "hotnews_en_b6e00e1e",
-    "date": "2026-12-21",
-    "ts": 1797890510000,
-    "image": "",
-    "title": "Top headlines in major S. Korean newspapers",
-    "link": "https://en.yna.co.kr/view/AEN20261222000700315"
-  },
-  {
-    "id": "hotnews_en_5ab8ade4",
-    "date": "2026-12-21",
-    "ts": 1797888970000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000500315_01_i_P2.jpg",
-    "title": "N Korea's Kim says new units equipped with new-type weapon systems enter combat-ready",
-    "link": "https://en.yna.co.kr/view/AEN20261222000500315"
-  },
-  {
-    "id": "hotnews_en_dfe4d2dc",
-    "date": "2026-12-21",
-    "ts": 1797886807000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120604520001300_P2.jpg",
-    "title": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
-    "link": "https://en.yna.co.kr/view/AEN20261221006300320"
-  },
-  {
-    "id": "hotnews_en_87ca1d37",
-    "date": "2026-12-21",
-    "ts": 1797885000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.a36f6b12001a463b892db2778ab1ff55_T1.jpg",
-    "title": "[Stefanie Stantcheva] Why people wait to have children",
-    "link": "https://www.koreaherald.com/article/10976399"
-  },
-  {
-    "id": "hotnews_en_591e0f9b",
-    "date": "2026-12-21",
-    "ts": 1797885000000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.95845b91ccb741729f4e561e882c9468_T1.jpg",
-    "title": "[Lim Woong] Korea’s crisis of public trust",
-    "link": "https://www.koreaherald.com/article/10976398"
-  },
-  {
-    "id": "hotnews_en_592a026c",
-    "date": "2026-12-21",
-    "ts": 1797863416000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.e215d3b0babf4795b554eee48849944c_T1.jpeg",
-    "title": "KDIC recovers $160 million from tanked Cambodia project after 14 years",
-    "link": "https://www.koreaherald.com/article/10976512"
-  },
-  {
-    "id": "hotnews_en_75aeed86",
-    "date": "2026-12-21",
-    "ts": 1797861183000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121717120001300_P2.jpg",
-    "title": "President Lee officially appoints new JCS chief",
-    "link": "https://en.yna.co.kr/view/AEN20261221007800320"
-  },
-  {
-    "id": "hotnews_en_581b29d6",
-    "date": "2026-12-21",
-    "ts": 1797855904000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.551bf47402194fc58e22134188c43aa9_T1.png",
-    "title": "'We will miss you': Captain replies in Japanese to Korean in Asiana’s final radio call",
-    "link": "https://www.koreaherald.com/article/10976465"
-  },
-  {
-    "id": "hotnews_en_641e0364",
-    "date": "2026-12-21",
-    "ts": 1797854400000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.eccf12844a12444d8b97cd586a7a09a6_T1.jpg",
-    "title": "Posco International shifts Mexico, Poland drive motor core stakes to boost efficiency",
-    "link": "https://www.koreaherald.com/article/10976454"
-  },
-  {
-    "id": "hotnews_en_f1fd2c45",
-    "date": "2026-12-21",
-    "ts": 1797853394000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.9a85ea20069b4759b207fd4ce2d23d3b_T1.jpg",
-    "title": "VANK highlights 1897 Seoul debate against slavery",
-    "link": "https://www.koreaherald.com/article/10976453"
-  },
-  {
-    "id": "hotnews_en_421aa850",
-    "date": "2026-12-21",
-    "ts": 1797851219000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.2a85e1482011459db86ff91372142266_T1.png",
-    "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-    "link": "https://www.koreaherald.com/article/10976440"
-  },
-  {
-    "id": "hotnews_en_aa5a7bac",
-    "date": "2026-12-21",
-    "ts": 1797850477000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.670789914fac479d8ef1a8e73f636882_T1.jpg",
-    "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-    "link": "https://www.koreaherald.com/article/10976433"
-  },
-  {
-    "id": "hotnews_en_528e40c9",
-    "date": "2026-12-21",
-    "ts": 1797848870000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.16864b7c98534c4bb73685523656f50b_T1.jpg",
-    "title": "BTS rules Korea’s youth, trot king Lim Young-woong dominates 40 plus",
-    "link": "https://www.koreaherald.com/article/10976425"
-  },
-  {
-    "id": "hotnews_en_296ac013",
-    "date": "2026-12-21",
-    "ts": 1797848598000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221063305_55_e.jpg",
-    "title": "Constitutional Court Deliberates ahead of First Preparatory Hearing in Jo’s Impeachment Trial",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206317"
-  },
-  {
-    "id": "hotnews_en_7088e325",
-    "date": "2026-12-21",
-    "ts": 1797848381000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221063143_52_e.jpg",
-    "title": "Rain, Snow Forecast in Capital Area and Parts of Gangwon, Chungcheong Regions",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206316"
-  },
-  {
-    "id": "hotnews_en_394995f3",
-    "date": "2026-12-21",
-    "ts": 1797847576000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221063454_46_e.jpg",
-    "title": "Military to Introduce 3-Year Tech-focused NCO Program Starting Next Year",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206315"
-  },
-  {
-    "id": "hotnews_en_6f627c41",
-    "date": "2026-12-21",
-    "ts": 1797846702000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/21/AEN20261221007500320_01_i_P2.jpg",
-    "title": "DP ethics panel rejects key lawmaker's appeal of membership suspension",
-    "link": "https://en.yna.co.kr/view/AEN20261221007500320"
-  },
-  {
-    "id": "hotnews_en_b73aa6ac",
-    "date": "2026-12-21",
-    "ts": 1797845331000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221045243_56_e.jpg",
-    "title": "Students from 30 Universities to Rally in Protest of Chief Justice's Impeachment",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206314"
-  },
-  {
-    "id": "hotnews_en_e10bd274",
-    "date": "2026-12-21",
-    "ts": 1797844665000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.eb3d586d116b4ad4800f63f5116b4b71_T1.jpg",
-    "title": "Kolon names heir Lee Kyu-ho chairman",
-    "link": "https://www.koreaherald.com/article/10976395"
-  },
-  {
-    "id": "hotnews_en_4facb128",
-    "date": "2026-12-21",
-    "ts": 1797843944000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221061929_85_e.jpg",
-    "title": "Acting Chief Justice to Preside over Full-Bench Trials, Proceed with Regular Judicial Appointments",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206313"
-  },
-  {
-    "id": "hotnews_en_a7252e12",
-    "date": "2026-12-21",
-    "ts": 1797842607000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.449c9f133f3c4873ab108fd939624b57_T1.jpg",
-    "title": "Woori to factor AI use into executive performance reviews",
-    "link": "https://www.koreaherald.com/article/10976375"
-  },
-  {
-    "id": "hotnews_en_52cdab51",
-    "date": "2026-12-21",
-    "ts": 1797842319000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/21/AEN20261221006451315_01_i_P2.jpg",
-    "title": "Foreign minister vows efforts to shield JFS implementation from trade issues with U.S.",
-    "link": "https://en.yna.co.kr/view/AEN20261221006451315"
-  },
-  {
-    "id": "hotnews_en_f81fcccb",
-    "date": "2026-12-21",
-    "ts": 1797841846000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261221043648_18_e.jpg",
-    "title": "Minister Proposes Starting with 'Little Things' in Restoring Inter-Korean Ties",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206312"
-  },
-  {
-    "id": "hotnews_en_1ced4245",
-    "date": "2026-12-21",
-    "ts": 1797841154000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101440001300_P2.jpg",
-    "title": "S. Korea to adopt 3-yr service program for tech-focused NCOs next year",
-    "link": "https://en.yna.co.kr/view/AEN20261221002851315"
-  },
-  {
-    "id": "hotnews_en_38cdaed8",
-    "date": "2026-12-21",
-    "ts": 1797841099000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014320006500_P2.jpg",
-    "title": "7 free agents remain unsigned in KBO as Christmas nears",
-    "link": "https://en.yna.co.kr/view/AEN20261221001952315"
-  },
-  {
-    "id": "hotnews_en_f0ced337",
-    "date": "2026-12-21",
-    "ts": 1797840000000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/21/AEN20261221006900320_01_i_P2.jpg",
-    "title": "Yonhap News Summary",
-    "link": "https://en.yna.co.kr/view/AEN20261221006900320"
-  },
-  {
-    "id": "hotnews_en_ac32d917",
-    "date": "2026-12-21",
-    "ts": 1797839080000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/04/12/69/PCM20230412000069990_P2.jpg",
-    "title": "Gov't steps up efforts to ensure school bullying records affect college admissions",
-    "link": "https://en.yna.co.kr/view/AEN20261221006100315"
-  },
-  {
-    "id": "hotnews_en_0316c25a",
-    "date": "2026-12-21",
-    "ts": 1797838444000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122102320001300_P2.jpg",
-    "title": "Seoul shares end nearly 3 pct higher on eased AI woes",
-    "link": "https://en.yna.co.kr/view/AEN20261221005152320"
-  },
-  {
-    "id": "hotnews_en_5357737e",
-    "date": "2026-12-21",
-    "ts": 1797836742000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.579ebb0827494685b311ba11464594ba_T1.jpg",
-    "title": "Rate of missing people found within 3hrs rises following improved investigation procedures",
-    "link": "https://www.koreaherald.com/article/10976254"
   }
 ]
