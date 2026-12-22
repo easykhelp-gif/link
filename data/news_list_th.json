@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_a8ab5eb9",
+    "date": "2026-12-22",
+    "ts": 1797981624000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006960031500_P2.jpg",
+    "title": "เกาหลีเหนือประณามญี่ปุ่นเรื่องนโยบายความมั่นคงใหม่",
+    "link": "https://en.yna.co.kr/view/AEN20261223000900315"
+  },
+  {
+    "id": "hotnews_th_eafcecdc",
+    "date": "2026-12-22",
+    "ts": 1797980400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.d2d910ad64ef4f5aa2b8c0fc47e54a99_T1.gif",
+    "title": "ผลสำรวจเผยเด็กเกาหลีรู้ความจริงซานตาคลอสตอน ป.3",
+    "link": "https://www.koreaherald.com/article/10977652"
+  },
+  {
+    "id": "hotnews_th_3c5e485d",
+    "date": "2026-12-22",
+    "ts": 1797976531000,
+    "image": "",
+    "title": "นักศึกษาเกาหลีรวมตัวคัดค้านการถอดถอนประธานศาลฎีกา โจ ฮี-เด",
+    "link": "https://en.yna.co.kr/view/AEN20261223000700315"
+  },
+  {
+    "id": "hotnews_th_4edcdf01",
+    "date": "2026-12-22",
+    "ts": 1797976511000,
+    "image": "",
+    "title": "เสียงวิจารณ์กองทุนบำเหน็จบำนาญแห่งชาติ NPS กรณีปรับพอร์ตหุ้น",
+    "link": "https://en.yna.co.kr/view/AEN20261223000600315"
+  },
+  {
+    "id": "hotnews_th_a18c5705",
+    "date": "2026-12-22",
+    "ts": 1797976494000,
+    "image": "",
+    "title": "เกาหลีใต้เริ่มใช้บริการการแพทย์ทางไกลอย่างเป็นทางการ",
+    "link": "https://en.yna.co.kr/view/AEN20261223000500315"
+  },
+  {
+    "id": "hotnews_th_313b3ea4",
+    "date": "2026-12-22",
+    "ts": 1797976480000,
+    "image": "",
+    "title": "พาดหัวข่าวหนังสือพิมพ์เกาหลีใต้ประจำวันที่ 23 ธันวาคม",
+    "link": "https://en.yna.co.kr/view/AEN20261223000400315"
+  },
+  {
+    "id": "hotnews_th_1b9f7bcd",
+    "date": "2026-12-22",
+    "ts": 1797975049000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000300315_01_i_P2.jpg",
+    "title": "แผ่นดินไหวขนาด 3.6 เขย่าทางตะวันตกของเกาหลีใต้",
+    "link": "https://en.yna.co.kr/view/AEN20261223000300315"
+  },
+  {
+    "id": "hotnews_th_79144e78",
+    "date": "2026-12-22",
+    "ts": 1797971400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.9f1fca8b14bb4ab8a90d8d22e4217f7b_T1.jpg",
+    "title": "นโยบายเนรเทศสหรัฐฯ ส่งผลให้เด็กนับแสนต้องพรากจากครอบครัว",
+    "link": "https://www.koreaherald.com/article/10977619"
+  },
+  {
+    "id": "hotnews_th_90a25a6f",
+    "date": "2026-12-22",
+    "ts": 1797971400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.8acf9466e9f14aa195d91d5e2f29a1cf_T1.jpg",
+    "title": "ค.S. คิม ซอง-กอน เขียนบทความสะท้อนตัวตนช่วงคริสต์มาส",
+    "link": "https://www.koreaherald.com/article/10977618"
+  },
+  {
+    "id": "hotnews_th_1893ab88",
+    "date": "2026-12-22",
+    "ts": 1797943994000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_P2.jpg",
+    "title": "สส.ม.ดังค้านมติถอดถอนประธานศาลสูงสุด",
+    "link": "https://en.yna.co.kr/view/AEN20261222001955315"
+  },
+  {
     "id": "hotnews_th_8e21d6f8",
     "date": "2026-12-22",
     "ts": 1797933335000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.5bd07639fd744e3799eb7ec7b2510228_T1.jpg",
     "title": "จองกุก (Jungkook) วง BTS สร้างสถิติใหม่บนชาร์ต Billboard Global",
     "link": "https://www.koreaherald.com/article/10975798"
-  },
-  {
-    "id": "hotnews_th_6c31c39c",
-    "date": "2026-12-20",
-    "ts": 1797798600000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.5f1eac793d884d91a1b427889003e703_T1.jpg",
-    "title": "บริษัท Anthropic ประกาศหยุดพัฒนา AI ชั่วคราวเพื่อความปลอดภัย",
-    "link": "https://www.koreaherald.com/article/10975184"
-  },
-  {
-    "id": "hotnews_th_04137de1",
-    "date": "2026-12-20",
-    "ts": 1797798600000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.78f947ad6a83453393c09609ba22178e_T1.jpg",
-    "title": "รัฐบาลลีแจมยองผลักดัน AI แต่ต้องรักษาวินัยการคลัง",
-    "link": "https://www.koreaherald.com/article/10975183"
-  },
-  {
-    "id": "hotnews_th_649c95aa",
-    "date": "2026-12-20",
-    "ts": 1797771093000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.3718339cac164723b50459e854424cde_T1.jpg",
-    "title": "วง 82Major จบทัวร์คอนเสิร์ตในสหรัฐฯ เตรียมลุยเอเชียเดือนมกราคมนี้",
-    "link": "https://www.koreaherald.com/article/10975280"
-  },
-  {
-    "id": "hotnews_th_a3866b84",
-    "date": "2026-12-20",
-    "ts": 1797771085000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.09836d457bc8409883b47e96c8d25c6b_T1.jpg",
-    "title": "ค่ายเพลงเกาหลีรุกตลาดวงดนตรีร็อก",
-    "link": "https://www.koreaherald.com/article/10975279"
-  },
-  {
-    "id": "hotnews_th_fd6455d5",
-    "date": "2026-12-20",
-    "ts": 1797770124000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.19fec1939f744b9a95fd30f083bde5f8_T1.jpg",
-    "title": "แฟนคลับปะทะกันในงานมีตติ้งเดี่ยวของนักแสดง Kim Yoon-sik",
-    "link": "https://www.koreaherald.com/article/10975275"
-  },
-  {
-    "id": "hotnews_th_91f1a0f3",
-    "date": "2026-12-20",
-    "ts": 1797769518000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.aa1a1c2f8af34e0ebd6f46c7d23d1168_T1.jpg",
-    "title": "วอนิ วง Rescene พลาดงานแจกลายเซ็นเนื่องจากป่วย",
-    "link": "https://www.koreaherald.com/article/10975274"
-  },
-  {
-    "id": "hotnews_th_212cf3fb",
-    "date": "2026-12-20",
-    "ts": 1797769510000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.d1acace320e144f4ac0c7bb33412bf51_T1.jpg",
-    "title": "อีซูมานพาศิลปิน A2O ขึ้นแสดงในงานเทศกาลเพลงของ KBS",
-    "link": "https://www.koreaherald.com/article/10975273"
-  },
-  {
-    "id": "hotnews_th_2f48218f",
-    "date": "2026-12-20",
-    "ts": 1797769073000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122008180001300_P2.jpg",
-    "title": "รัฐบาลและพรรค Democratic Party เตรียมมาตรการช่วยจ้างงาน",
-    "link": "https://en.yna.co.kr/view/AEN20261220003252315"
-  },
-  {
-    "id": "hotnews_th_75cb955a",
-    "date": "2026-12-20",
-    "ts": 1797766200000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122008180001300_P2.jpg",
-    "title": "หัวหน้าพรรค DP เสนอมาตรการพิเศษเพิ่มรายได้ประชาชาติ",
-    "link": "https://en.yna.co.kr/view/AEN20261220003251315"
-  },
-  {
-    "id": "hotnews_th_9a80373a",
-    "date": "2026-12-20",
-    "ts": 1797764676000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/08/03/56/PCM20260803000056003_P2.jpg",
-    "title": "ข้อมูลพนักงาน KHNP รั่วไหล แต่ระบบโรงไฟฟ้าปลอดภัย",
-    "link": "https://en.yna.co.kr/view/AEN20261220003051315"
   }
 ]

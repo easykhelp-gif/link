@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_a8ab5eb9",
+    "date": "2026-12-22",
+    "ts": 1797981624000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006960031500_P2.jpg",
+    "title": "Triều Tiên chỉ trích chiến lược an ninh mới của Nhật Bản",
+    "link": "https://en.yna.co.kr/view/AEN20261223000900315"
+  },
+  {
+    "id": "hotnews_vi_eafcecdc",
+    "date": "2026-12-22",
+    "ts": 1797980400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.d2d910ad64ef4f5aa2b8c0fc47e54a99_T1.gif",
+    "title": "Trẻ em Hàn Quốc thường biết sự thật về Santa Claus vào lớp 3",
+    "link": "https://www.koreaherald.com/article/10977652"
+  },
+  {
+    "id": "hotnews_vi_3c5e485d",
+    "date": "2026-12-22",
+    "ts": 1797976531000,
+    "image": "",
+    "title": "Sinh viên Hàn Quốc phản đối việc luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261223000700315"
+  },
+  {
+    "id": "hotnews_vi_4edcdf01",
+    "date": "2026-12-22",
+    "ts": 1797976511000,
+    "image": "",
+    "title": "NPS đối mặt tranh cãi về hoãn tái cân bằng danh mục cổ phiếu",
+    "link": "https://en.yna.co.kr/view/AEN20261223000600315"
+  },
+  {
+    "id": "hotnews_vi_a18c5705",
+    "date": "2026-12-22",
+    "ts": 1797976494000,
+    "image": "",
+    "title": "Hàn Quốc chính thức triển khai dịch vụ khám chữa bệnh từ xa",
+    "link": "https://en.yna.co.kr/view/AEN20261223000500315"
+  },
+  {
+    "id": "hotnews_vi_313b3ea4",
+    "date": "2026-12-22",
+    "ts": 1797976480000,
+    "image": "",
+    "title": "Các tiêu điểm báo chí Hàn Quốc ngày 23 tháng 12",
+    "link": "https://en.yna.co.kr/view/AEN20261223000400315"
+  },
+  {
+    "id": "hotnews_vi_1b9f7bcd",
+    "date": "2026-12-22",
+    "ts": 1797975049000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000300315_01_i_P2.jpg",
+    "title": "Động đất 3,6 độ richart ở Seocheon, Hàn Quốc",
+    "link": "https://en.yna.co.kr/view/AEN20261223000300315"
+  },
+  {
+    "id": "hotnews_vi_79144e78",
+    "date": "2026-12-22",
+    "ts": 1797971400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.9f1fca8b14bb4ab8a90d8d22e4217f7b_T1.jpg",
+    "title": "Chính sách trục xuất tại Mỹ khiến nhiều gia đình ly tán",
+    "link": "https://www.koreaherald.com/article/10977619"
+  },
+  {
+    "id": "hotnews_vi_90a25a6f",
+    "date": "2026-12-22",
+    "ts": 1797971400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.8acf9466e9f14aa195d91d5e2f29a1cf_T1.jpg",
+    "title": "Ý nghĩa của Giáng sinh và sự kết nối con người",
+    "link": "https://www.koreaherald.com/article/10977618"
+  },
+  {
+    "id": "hotnews_vi_1893ab88",
+    "date": "2026-12-22",
+    "ts": 1797943994000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_P2.jpg",
+    "title": "Sinh viên nhiều đại học phản đối luận tội Chánh án Jo Hee-de",
+    "link": "https://en.yna.co.kr/view/AEN20261222001955315"
+  },
+  {
     "id": "hotnews_vi_8e21d6f8",
     "date": "2026-12-22",
     "ts": 1797933335000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.5bd07639fd744e3799eb7ec7b2510228_T1.jpg",
     "title": "Jungkook của BTS lập kỷ lục mới trên bảng xếp hạng Billboard",
     "link": "https://www.koreaherald.com/article/10975798"
-  },
-  {
-    "id": "hotnews_vi_6c31c39c",
-    "date": "2026-12-20",
-    "ts": 1797798600000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.5f1eac793d884d91a1b427889003e703_T1.jpg",
-    "title": "Nguy cơ từ AI và lệnh tạm dừng phát triển của Anthropic",
-    "link": "https://www.koreaherald.com/article/10975184"
-  },
-  {
-    "id": "hotnews_vi_04137de1",
-    "date": "2026-12-20",
-    "ts": 1797798600000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.78f947ad6a83453393c09609ba22178e_T1.jpg",
-    "title": "Ngân sách AI tăng nhanh nhưng phải tuân thủ nguyên tắc tài chính",
-    "link": "https://www.koreaherald.com/article/10975183"
-  },
-  {
-    "id": "hotnews_vi_649c95aa",
-    "date": "2026-12-20",
-    "ts": 1797771093000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.3718339cac164723b50459e854424cde_T1.jpg",
-    "title": "82Major hoàn thành tour diễn Mỹ và chuẩn bị sang châu Á",
-    "link": "https://www.koreaherald.com/article/10975280"
-  },
-  {
-    "id": "hotnews_vi_a3866b84",
-    "date": "2026-12-20",
-    "ts": 1797771085000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.09836d457bc8409883b47e96c8d25c6b_T1.jpg",
-    "title": "Hybe Japan và Kakao đầu tư vào các ban nhạc rock Hàn Quốc",
-    "link": "https://www.koreaherald.com/article/10975279"
-  },
-  {
-    "id": "hotnews_vi_fd6455d5",
-    "date": "2026-12-20",
-    "ts": 1797770124000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.19fec1939f744b9a95fd30f083bde5f8_T1.jpg",
-    "title": "Xung đột giữa người hâm mộ tại buổi họp fan của Kim Yoon-sik",
-    "link": "https://www.koreaherald.com/article/10975275"
-  },
-  {
-    "id": "hotnews_vi_91f1a0f3",
-    "date": "2026-12-20",
-    "ts": 1797769518000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.aa1a1c2f8af34e0ebd6f46c7d23d1168_T1.jpg",
-    "title": "Woni của nhóm Rescene vắng mặt tại sự kiện ký tặng vì ốm",
-    "link": "https://www.koreaherald.com/article/10975274"
-  },
-  {
-    "id": "hotnews_vi_212cf3fb",
-    "date": "2026-12-20",
-    "ts": 1797769510000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.d1acace320e144f4ac0c7bb33412bf51_T1.jpg",
-    "title": "Lee Soo-man đưa nhóm nhạc A2O trình diễn tại KBS festival",
-    "link": "https://www.koreaherald.com/article/10975273"
-  },
-  {
-    "id": "hotnews_vi_2f48218f",
-    "date": "2026-12-20",
-    "ts": 1797769073000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122008180001300_P2.jpg",
-    "title": "Đảng Dân chủ và chính phủ chuẩn bị hỗ trợ việc làm",
-    "link": "https://en.yna.co.kr/view/AEN20261220003252315"
-  },
-  {
-    "id": "hotnews_vi_75cb955a",
-    "date": "2026-12-20",
-    "ts": 1797766200000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122008180001300_P2.jpg",
-    "title": "Lãnh đạo DP kêu gọi biện pháp tăng thu nhập quốc dân",
-    "link": "https://en.yna.co.kr/view/AEN20261220003251315"
-  },
-  {
-    "id": "hotnews_vi_9a80373a",
-    "date": "2026-12-20",
-    "ts": 1797764676000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/08/03/56/PCM20260803000056003_P2.jpg",
-    "title": "Rò rỉ thông tin cá nhân nhân viên KHNP do tấn công mạng",
-    "link": "https://en.yna.co.kr/view/AEN20261220003051315"
   }
 ]
