@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_de5ecacc",
+    "date": "2026-12-24",
+    "ts": 1798093341000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090106390001300_P2.jpg",
+    "title": "ศาลโซลยกฟ้องอดีตประธาน JCS คดีอัยการขอโทษ 15 ปีปมกฎอัยการศึก",
+    "link": "https://en.yna.co.kr/view/AEN20261224005500315"
+  },
+  {
+    "id": "hotnews_th_725daf96",
+    "date": "2026-12-24",
+    "ts": 1798092935000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261224031852_7_e.jpg",
+    "title": "การเคลื่อนไหวของกลุ่มนักศึกษาและปฏิกิริยาทางการเมือง",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206372"
+  },
+  {
+    "id": "hotnews_th_2b6dac9e",
+    "date": "2026-12-24",
+    "ts": 1798091336000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224005100315_01_i_P2.jpg",
+    "title": "ตำรวจบุกค้นโรงพยาบาลปมการเสียชีวิตของอดีตประธานฮโยซอง",
+    "link": "https://en.yna.co.kr/view/AEN20261224005100315"
+  },
+  {
+    "id": "hotnews_th_4801ac0b",
+    "date": "2026-12-24",
+    "ts": 1798090515000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/rcv.YNA.20261224.PYH2026122407450001300_T1.jpg",
+    "title": "พรรคประชาธิปไตยเกาหลีเผชิญทางแยกเรื่องถอดถอน โจ ฮีแด",
+    "link": "https://www.koreaherald.com/article/10979817"
+  },
+  {
+    "id": "hotnews_th_a2064257",
+    "date": "2026-12-24",
+    "ts": 1798088572000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/news-p.v1.20261224.73f60d4e853342e08d3c2bc6201898d8_T1.jpg",
+    "title": "คังแท영 ประธานธนาคาร NH NongHyup ได้รับเลือกดำรงตำแหน่งวาระที่ 2",
+    "link": "https://www.koreaherald.com/article/10979771"
+  },
+  {
+    "id": "hotnews_th_59140692",
+    "date": "2026-12-24",
+    "ts": 1798088502000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224002851315_01_i_P2.jpg",
+    "title": "ศาลสูงสุดเกาหลีพิพากษายืนยกฟ้อง ยุน ซอกยอล คดีโพลเลือกตั้ง",
+    "link": "https://en.yna.co.kr/view/AEN20261224002851315"
+  },
+  {
+    "id": "hotnews_th_f2a8275d",
+    "date": "2026-12-24",
+    "ts": 1798083349000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/rcv.YNA.20261223.PYH2026122324820001300_T1.jpg",
+    "title": "นักศึกษานับพันชุมนุมในโซล พิทักษ์หลักการประชาธิปไตย",
+    "link": "https://www.koreaherald.com/article/10979686"
+  },
+  {
+    "id": "hotnews_th_4e94529e",
+    "date": "2026-12-24",
+    "ts": 1798081230000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224002900315_01_i_P2.jpg",
+    "title": "พยากรณ์อากาศเกาหลีใต้ คาดมีหิมะตกและอากาศหนาวจัดช่วงวันคริสต์มาส",
+    "link": "https://en.yna.co.kr/view/AEN20261224002900315"
+  },
+  {
+    "id": "hotnews_th_553b7bbb",
+    "date": "2026-12-24",
+    "ts": 1798079484000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/news-p.v1.20261224.081bc6b416d84fb39f822fbc66c514ec_T1.jpg",
+    "title": "เกาหลีกำหนดเพดานขึ้นค่าเทอมมหาวิทยาลัยปี 2027 ที่ 2.84%",
+    "link": "https://www.koreaherald.com/article/10979611"
+  },
+  {
+    "id": "hotnews_th_e7fb8e5d",
+    "date": "2026-12-24",
+    "ts": 1798077675000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224002400320_01_i_P2.jpg",
+    "title": "รัฐบาลเกาหลีเตรียมขายพันธบัตร 3 ล้านล้านวอนให้รายย่อยปี 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261224002400320"
+  },
+  {
     "id": "hotnews_th_d3920e8e",
     "date": "2026-12-23",
     "ts": 1798067847000,
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122200890001300_P2.jpg",
     "title": "สส.ม.ดังค้านมติถอดถอนประธานศาลสูงสุด",
     "link": "https://en.yna.co.kr/view/AEN20261222001955315"
-  },
-  {
-    "id": "hotnews_th_8e21d6f8",
-    "date": "2026-12-22",
-    "ts": 1797933335000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222065844_83_e.jpg",
-    "title": "ตำรวจเกาหลีเตรียมควบคุมการจราจรชุมนุมต่อต้านถอดถอนที่ชิน촌",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206338"
-  },
-  {
-    "id": "hotnews_th_eb55c53f",
-    "date": "2026-12-22",
-    "ts": 1797931986000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222053826_33_e.jpg",
-    "title": "ส่งตัวผู้ต้องสงสัยคดีข้ามชาติ 46 รายกลับจากกัมพูชา",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206337"
-  },
-  {
-    "id": "hotnews_th_d7927698",
-    "date": "2026-12-22",
-    "ts": 1797930837000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222053559_78_e.jpg",
-    "title": "นักศึกษามหาวิทยาลัย 3 แห่งออกแถลงการณ์ร่วมถอดถอนประธานศาลฎีกา",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206336"
-  },
-  {
-    "id": "hotnews_th_02bd3470",
-    "date": "2026-12-22",
-    "ts": 1797929344000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.639fb4606844426eb14c8c2db9b78844_T1.jpg",
-    "title": "ตากล้อง Music Bank กลายเป็นขวัญใจแฟน K-pop",
-    "link": "https://www.koreaherald.com/article/10977653"
-  },
-  {
-    "id": "hotnews_th_9ffba03b",
-    "date": "2026-12-22",
-    "ts": 1797927522000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222052309_68_e.jpg",
-    "title": "รัฐบาลเกาหลีเตรียมผลักดันนโยบายการจ้างงานและที่อยู่อาศัย",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206335"
-  },
-  {
-    "id": "hotnews_th_9b0f06ee",
-    "date": "2026-12-22",
-    "ts": 1797927356000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_T1.jpg",
-    "title": "ค่ายเพลง K-pop หันมาปั้นวงดนตรีเพิ่มขึ้น",
-    "link": "https://www.koreaherald.com/article/10977621"
-  },
-  {
-    "id": "hotnews_th_13589717",
-    "date": "2026-12-22",
-    "ts": 1797925094000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121409180001300_P2.jpg",
-    "title": "รัฐบาลเกาหลีใต้เตรียมมอบเงินสนับสนุนคู่แต่งงานใหม่ 1 ล้านวอน",
-    "link": "https://en.yna.co.kr/view/AEN20261222006300315"
-  },
-  {
-    "id": "hotnews_th_91d797bd",
-    "date": "2026-12-22",
-    "ts": 1797924953000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219400001300_P2.jpg",
-    "title": "หุ้นโซลร่วงกว่า 2 เปอร์เซ็นต์จากหุ้นเทคโนโลยีที่ปรับตัวลดลง",
-    "link": "https://en.yna.co.kr/view/AEN20261222006052320"
-  },
-  {
-    "id": "hotnews_th_cf66f75d",
-    "date": "2026-12-22",
-    "ts": 1797924600000,
-    "image": "https://img.yna.co.kr/photo/cms/2026/01/19/08/PCM20260119000008990_P2.jpg",
-    "title": "นักวิทยาศาตร์ชายเกาหลีใต้ลาคลอดทะลุร้อยละ 40 ในปี 2025",
-    "link": "https://en.yna.co.kr/view/AEN20261222007200320"
-  },
-  {
-    "id": "hotnews_th_9a651a59",
-    "date": "2026-12-22",
-    "ts": 1797922804000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222003600315_01_i_P2.jpg",
-    "title": "รัฐบาลเกาหลีพบการทำธุรกรรมอสังหาฯ ผิดกฎหมายของชาวต่างชาติ 543 กรณี",
-    "link": "https://en.yna.co.kr/view/AEN20261222003600315"
   }
 ]
