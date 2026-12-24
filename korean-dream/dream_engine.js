@@ -15,6 +15,7 @@
     CONTEXT_LAYERS,
     MASKS,
     SYMBOLS,
+    CORE_KO,
   } = DATA;
 
   const SYM_BY_KO = Object.create(null);
@@ -527,6 +528,8 @@
     let t = applyMask(clauseText, MASKS.TRAFFIC);
     if (kind === 'sym' && symKo === '죽음·장례') return applyMask(t, MASKS.DEAD);
     if (kind === 'sym' && symKo === '벌레') return applyMask(t, MASKS.TECH_BUG).replace(/(?:^|[\s,])(?:răng\s+sâu|giếng\s+sâu|hang\s+sâu|nước\s+sâu|hố\s+sâu|sâu\s+sắc|sâu\s+thẳm|sâu\s+lắng)(?=$|[\s,])/gi, m => ' '.repeat(m.length));
+    if (kind === 'sym' && symKo === '동굴·지하') return t.replace(/지하철|지하도|지하상가/g, m => ' '.repeat(m.length));
+    if (kind === 'sym' && symKo === '이빨') return t.replace(/kiếm\s+lợi|trục\s+lợi|lợi\s+(?:nhuận|ích|dụng|thế|tức)|(?:thuận|quyền|có|tiện|thắng)\s+lợi/gi, m => ' '.repeat(m.length));
     if (kind === 'sym' && symKo === '똥') return applyMask(t, MASKS.POOP);
     if (kind === 'sym' && symKo === '불') return applyMask(t, MASKS.FIRE).replace(/รถไฟ|kiến\s+lửa|kien\s+lua/gi, m => ' '.repeat(m.length));
     if (kind === 'sym' && symKo === '호랑이') return t.replace(/(?:rắn\s+)?hổ\s+mang|(?:ran\s+)?ho\s+mang/gi, m => ' '.repeat(m.length));
@@ -1441,6 +1444,18 @@
     }).map(p => p.id);
     const places = CONTEXT_LAYERS.places.filter(pl => pl.words.some(w => hit(rawNorm, w))).map(pl => pl.id);
     const narratives = CONTEXT_LAYERS.narratives.filter(n => n.words.some(w => hit(rawNorm, w))).map(n => n.id);
+    const LAUGH_CUE = /웃(?!옷|돈|어른|음꽃)|\blaugh|\bgiggl|หัวเราะ|(?:^|[\s,])cười(?=$|[\s,.])/i;
+    const OTHER_CUE = /누가|누군가|사람|친구|남이|남들|그가|그녀|애들|다들|모두|옆에|someone|somebody|people|\bthey\b|friend|คน|เพื่อน|เขา|người|bạn|ai đó/i;
+    if (!narratives.includes('웃음거리') && clauseParsedList.some(c => c.parsed.look.includes('더러움') && LAUGH_CUE.test(c.text) && OTHER_CUE.test((c.idx ? clauseParsedList[c.idx - 1].text + ' ' : '') + c.text) && !/내가\s*(?:크게\s*)?웃/.test(c.text))) {
+      narratives.push('웃음거리');
+    }
+    if (narratives.includes('웃음거리') && finalSyms.length > 1) finalSyms = finalSyms.filter(s => s !== '웃음·노래');
+    const narrativeAt = Object.create(null);
+    for (const nId of narratives) {
+      const def = CONTEXT_LAYERS.narratives.find(n => n.id === nId);
+      const at = clauseParsedList.findIndex(c => def.words.some(w => hit(' ' + c.text + ' ', w)) || (nId === '웃음거리' && LAUGH_CUE.test(c.text)));
+      narrativeAt[nId] = (at < 0 ? 99 : at) + 0.5;
+    }
 
     if (places.includes('부엌') && symBindings['부엌·주방'] && !symBindings['부엌·주방'].act.includes('일했다') && global.act.includes('일했다')) {
       mergeList(symBindings['부엌·주방'].act, ['일했다']);
@@ -1474,6 +1489,7 @@
       persons,
       places,
       narratives,
+      narrativeAt,
       interactions: global.interactions,
       modifiers: global.modifiers,
       moods: global.mood.slice(),
@@ -1762,6 +1778,82 @@
   function josaUlReul(word) {
     const clean = String(word || '').replace(/[\)\s]+$/g, '');
     return clean + (hasBatchim(clean[clean.length - 1]) ? '을' : '를');
+  }
+
+  function josaEunNeun(word) {
+    const clean = String(word || '').replace(/[\)\s]+$/g, '');
+    return clean + (hasBatchim(clean[clean.length - 1]) ? '은' : '는');
+  }
+
+  function bodyPartOf(text) {
+    const t = String(text || '').toLowerCase();
+    if (/발(?!견|생|표|명|전|송|급|행|랄|톱)|\bfeet\b|\bfoot\b|\btoes?\b|เท้า|chân/.test(t)) return '발';
+    if (/얼굴|\bface\b|ใบหน้า|khuôn mặt|mặt bẩn/.test(t)) return '얼굴';
+    if (/손(?!님|자|녀|해|실)|\bhands?\b|\bfingers?\b|มือ|tay/.test(t)) return '손';
+    return null;
+  }
+  const SPOKEN_NAMES = {
+    '시계·휴대폰': [[/핸드폰|휴대폰|스마트폰|폰/, '휴대폰']],
+    '자동차': [[/지하철|버스|기차|택시|오토바이|트럭/, null]],
+    '상사·동료': [[/선생님|교수님|사장님|직장\s*동료|선배|후배/, null]],
+    '가족·부모': [[/엄마|어머니|아빠|아버지|남편|아내|동생|언니|오빠|누나|아들|딸/, null]],
+    '환자·아픈사람': [[/아픈|아팠|아파/, '아픈 모습']],
+    '스승·귀인': [[/어르신|할머니|할아버지|선생님|스님/, null]],
+    '개·강아지': [[/강아지/, null]],
+    '아기·출산': [[/임신/, null]],
+    '눈물·울음': [[/울음|우는|울었|울다/, '울음']],
+    '죽음·장례': [[/장례/, '장례']],
+  };
+  const PART_CORE = { '발': '앞으로 나아가는 힘', '손': '일하는 수단', '얼굴': '체면과 평판' };
+
+  function shortSymName(symKo, text) {
+    if (symKo === '손·발·얼굴') return bodyPartOf(text) || '손';
+    const raw = String(text || '');
+    const alias = SPOKEN_NAMES[symKo];
+    if (alias) for (const [re, name] of alias) { const m = raw.match(re); if (m) return name || m[0]; }
+    const parts = symKo.split('·');
+    const seen = parts.filter(p => p.length >= 2 && raw.includes(p)).sort((a, b) => b.length - a.length);
+    return seen[0] || parts[0];
+  }
+
+  const LOOSE_END_KEYS = new Set(['nar:웃음거리', 'sym:손·발·얼굴']);
+  function buildCombo(parsed, breakdown, primarySymKo, hasPrimaryPiece) {
+    if (!CORE_KO || !primarySymKo || hasPrimaryPiece || parsed.deceasedMeta || parsed.hybrids.length || parsed.isMiscarriage) return null;
+    if (!breakdown[0] || breakdown[0].symKo !== primarySymKo) return null;
+    const rest = breakdown.filter(b => b.key !== 'sym:' + primarySymKo && !b.isBgRole);
+    const isNar = b => b.key.indexOf('nar:') === 0;
+    const at = b => {
+      if (isNar(b)) return (parsed.narrativeAt || {})[b.key.slice(4)] || 99;
+      const idx = ((parsed.symBindings[b.symKo] || {}).clauseIdxs) || [];
+      return idx.length ? Math.min.apply(null, idx) : 99;
+    };
+    const scenes = rest.filter(b => (b.symKo && b.pieceLabel) || isNar(b)).slice(0, 4);
+    const plain = rest.filter(b => b.symKo && !b.pieceLabel);
+    if (!scenes.length && !plain.length) return null;
+    const warns = scenes.filter(b => b.tone === '주의' || b.tone === '강한 경고');
+    const good = (SYM_BY_KO[primarySymKo].polarity || 0) > 0;
+    const ordered = scenes.map((b, i) => ({ b, i })).sort((x, y) => (at(x.b) - at(y.b)) || (x.i - y.i)).map(x => x.b);
+    const partner = scenes.find(b => b.symKo) || plain[0] || scenes[0];
+    const looseEnd = warns.length > 0 && warns.every(b => LOOSE_END_KEYS.has(b.key));
+    return {
+      kind: (good && warns.length) ? 'turn' : 'overlap',
+      looseEnd,
+      partnerKey: partner.key,
+      sceneKeys: ordered.map(b => b.key),
+      plainKeys: plain.slice(0, 2).map(b => b.key),
+      warnKey: warns.length ? warns[0].key : null,
+      bodyPart: bodyPartOf(parsed.text),
+      withMoney: parsed.sym.includes('돈·지폐'),
+    };
+  }
+
+  function coreOfCard(b, bodyPart) {
+    if (b.key.indexOf('nar:') === 0) {
+      const def = CONTEXT_LAYERS.narratives.find(x => x.id === b.key.slice(4));
+      return (def && def.core) || '';
+    }
+    if (b.symKo === '손·발·얼굴' && bodyPart) return PART_CORE[bodyPart];
+    return CORE_KO[b.symKo] || '';
   }
 
   function splitTwoSentences(koText) {
@@ -2117,6 +2209,12 @@
       if (nId === '일함·살림' && parsed.places.includes('부엌') && (parsed.symBindings['부엌·주방']?.act || []).includes('일했다')) continue;
       if (nId === '길막힘' && parsed.places.includes('길') && (parsed.symBindings['길·바닥']?.mood || []).includes('싫음')) continue;
       const card = buildNarrativeSnippet(nId);
+      if (card && nId === '모험' && activeSyms.includes('돈·지폐')) {
+        const mv = CONTEXT_LAYERS.narratives.find(x => x.id === nId).meaningMoney;
+        card.oneLine = firstSentence(mv);
+        card.detail = mv;
+        card.withMoney = true;
+      }
       if (card) {
         card.key = 'nar:' + nId;
         card._prio = nId === '억지통과' ? 88 : 55;
@@ -2155,6 +2253,8 @@
     let summaryBody = '';
     let todayAction = '';
     let moodLoweredFromGood = false;
+    let combo = null;
+    let actionPiece = null;
     const energy = computeEnergy(parsed, opts.nowDate, primarySymKo, secondarySymKo, arcType);
     const curPrimaryPiece = primarySymKo ? matchedPiecesBySym[primarySymKo] : null;
     const isBareSingleSym = Boolean(
@@ -2321,8 +2421,9 @@
       } else if (isBareSingleSym && primarySymKo && SYM_BY_KO[primarySymKo]) {
         const sObj = SYM_BY_KO[primarySymKo];
         tone = '양면';
-        leadVerdict = primarySymKo + ' 꿈은 상황과 기분에 따라 길흉이 크게 달라집니다.';
-        summaryBody = primarySymKo + ' 상징은 ' + josaUlReul(sObj.essence) + ' 뜻합니다. 아래 갈래와 깨어날 때 기분을 맞춰 보시면 더 정확하게 읽힙니다.';
+        const spoken = shortSymName(primarySymKo, parsed.text || rawText);
+        leadVerdict = spoken + ' 꿈은 상황과 기분에 따라 길흉이 크게 달라집니다.';
+        summaryBody = josaEunNeun(spoken) + ' ' + josaUlReul(sObj.essence) + ' 뜻합니다. 아래 갈래와 깨어날 때 기분을 맞춰 보시면 더 정확하게 읽힙니다.';
         summary = leadVerdict + ' ' + summaryBody;
         todayAction = '꿈속 움직임과 깨어날 때 기분부터 아래에서 맞춰 보세요.';
       } else {
@@ -2352,6 +2453,9 @@
         const isNegMood = activeMood === '무서움' || activeMood === '힘듦' || activeMood === '슬픔' || activeMood === '싫음';
         moodLoweredFromGood = Boolean(isNegMood && !pieceUsedMood && isGoodT(toneBeforeMood) && !isGoodT(tone));
 
+        if (!moodLoweredFromGood) combo = buildCombo(parsed, breakdown, primarySymKo, Boolean(curPrimaryPiece));
+        if (combo && combo.kind === 'turn' && combo.looseEnd && tone === '주의' && !isNegMood) tone = '양면';
+
         const sObjPrimary = primarySymKo ? SYM_BY_KO[primarySymKo] : null;
         const makeShortBaseLead = (p1Str) => {
           if (!p1Str || p1Str.length <= 45) return { lead: p1Str, movedToBody: '' };
@@ -2359,7 +2463,7 @@
             const shortS = primarySymKo.split('·')[0];
             const cand = shortS + ' 꿈은 ' + josaUlReul(sObjPrimary.essence) + ' 뜻하는 흐름입니다.';
             return {
-              lead: cand.length <= 45 ? cand : (shortS + ' 꿈은 상황과 기분에 따라 길흉이 갈립니다.'),
+              lead: cand.length <= 45 ? cand : (shortS + ' 꿈은 ' + josaUlReul(CORE_KO[primarySymKo] || sObjPrimary.essence) + ' 비추는 꿈입니다.'),
               movedToBody: p1Str,
             };
           }
@@ -2407,7 +2511,27 @@
           '슬픔': '겉 흐름은 긍정적이나 눌러 둔 감정 피로가 올라온 상태이므로 마음을 먼저 다독일 때입니다.',
           '싫음': '기회가 닿더라도 내키지 않는 조건이나 거슬리는 요소를 먼저 정리할 필요가 있습니다.',
         };
-        if (breakdown.length >= 2) {
+        if (combo) {
+          const byKey = key => breakdown.find(b => b.key === key);
+          const coreA = coreOfCard(breakdown[0], combo.bodyPart);
+          const coreB = coreOfCard(byKey(combo.partnerKey), combo.bodyPart);
+          if (combo.kind === 'turn') {
+            leadVerdict = josaIGa(coreA) + ' 보이지만, ' + (combo.looseEnd ? '빈틈부터 챙기라는 꿈입니다.' : (coreOfCard(byKey(combo.warnKey), combo.bodyPart) || '걸리는 일') + '부터 살피라는 꿈입니다.');
+          } else {
+            leadVerdict = coreB ? (coreA + '에 ' + josaIGa(coreB) + ' 겹쳐 비친 꿈입니다.') : makeShortBaseLead(breakdown[0].oneLine).lead;
+          }
+          const means = symKo => josaEunNeun(shortSymName(symKo, parsed.text)) + ' ' + josaUlReul(SYM_BY_KO[symKo].essence.replace(/\s*\([^)]*\)\s*$/, '')) + ' 뜻합니다.';
+          const lines = [means(primarySymKo)]
+            .concat(combo.sceneKeys.map(k => combo.bodyPart ? byKey(k).oneLine.replace(/^손발이나 얼굴이/, josaIGa(combo.bodyPart)).replace(/^손발이나 얼굴을/, josaUlReul(combo.bodyPart)) : byKey(k).oneLine))
+            .concat(combo.plainKeys.map(k => means(byKey(k).symKo)));
+          const kept = [];
+          for (const ln of lines) {
+            if (kept.length && (kept.join(' ').length + 1 + ln.length) > 185) continue;
+            kept.push(ln);
+          }
+          summaryBody = kept.join(' ');
+          summary = leadVerdict + ' ' + summaryBody;
+        } else if (breakdown.length >= 2) {
           const p1 = breakdown[0].oneLine;
           const p2 = breakdown[1].oneLine;
           if (moodLoweredFromGood) {
@@ -2478,6 +2602,10 @@
 
         const primaryCard = breakdown.find(b => b.symKo === primarySymKo) || breakdown[0];
         let pickedAction = (primaryCard && primaryCard.action) ? primaryCard.action : '';
+        if (combo && combo.kind === 'turn' && combo.warnKey) {
+          const warnCard = breakdown.find(b => b.key === combo.warnKey);
+          if (warnCard && warnCard.action) pickedAction = warnCard.action;
+        }
         if (!pickedAction && primarySymKo && SYM_BY_KO[primarySymKo] && SYM_BY_KO[primarySymKo].pieces) {
           const isGoodVerdict = tone === '길몽' || tone === '대길몽' || tone === '해소' || tone === '돌파';
           const isWarnVerdict = tone === '주의' || tone === '강한 경고';
@@ -2488,6 +2616,7 @@
           }) || SYM_BY_KO[primarySymKo].pieces[0];
           if (toneMatchPiece && toneMatchPiece.ko) {
             pickedAction = splitTwoSentences(toneMatchPiece.ko).action || '';
+            actionPiece = { symKo: primarySymKo, label: toneMatchPiece.label, when: toneMatchPiece.when, tone: toneMatchPiece.tone };
           }
         }
         if (!pickedAction) {
@@ -2594,7 +2723,7 @@
       if (parsed.places.includes('부엌')) parts.push('부엌');
       for (const s of orderedHeadlineSyms) {
         if (parts.length >= 3) break;
-        const shortS = s.split('·')[0];
+        const shortS = shortSymName(s, parsed.text);
         if (!parts.includes(shortS)) parts.push(shortS);
       }
       if (!parts.length && parsed.places.length) parts.push(parsed.places[0]);
@@ -2718,6 +2847,8 @@
       isBareSingleSym,
       activeMood,
       moodLoweredFromGood,
+      combo,
+      actionPiece,
       isLossScene,
       moodLabel: activeMood ? MOOD_LABELS_KO[activeMood] : null,
       moodEffect: activeMood ? MOOD_EFFECT_KO[activeMood] : '',

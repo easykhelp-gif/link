@@ -807,6 +807,16 @@
   };
 
   const NARRATIVES_I18N = {
+    '모험': {
+      en: { kind: 'Flow · New Venture', title: 'Setting Out on an Adventure', core: 'a leap into something new', one: 'Setting out on an adventure means your heart has moved toward something with no sure result yet.', oneMoney: 'An adventure for profit means your heart has moved first toward money that is not certain yet.', detail: 'The excitement is real, and so is the preparation still left to do.', opp: 'If the adventure ended happily, you feel ready to handle something new.', act: 'Write down the cost and terms of the new thing you are drawn to today.' },
+      th: { kind: 'กระแสเรื่อง · เรื่องใหม่', title: 'ออกผจญภัย', core: 'การกระโจนเข้าหาเรื่องใหม่', one: 'การออกผจญภัยสื่อว่าใจของคุณไปก่อนแล้วกับเรื่องที่ยังไม่รู้ผล', oneMoney: 'การผจญภัยเพื่อผลประโยชน์สื่อว่าใจของคุณไปก่อนแล้วกับเรื่องเงินที่ยังไม่แน่นอน', detail: 'ความตื่นเต้นมีจริง และสิ่งที่ต้องเตรียมก็ยังเหลืออยู่', opp: 'ถ้าการผจญภัยจบลงอย่างสนุก แปลว่าคุณเริ่มมั่นใจที่จะรับเรื่องใหม่', act: 'วันนี้ลองเขียนค่าใช้จ่ายและเงื่อนไขของเรื่องใหม่ที่สนใจเป็นตัวเลข' },
+      vi: { kind: 'Mạch chuyện · Việc mới', title: 'Lên đường phiêu lưu', core: 'bước nhảy vào điều mới', one: 'Cảnh phiêu lưu cho thấy lòng bạn đã nghiêng về một việc chưa rõ kết quả.', oneMoney: 'Phiêu lưu để kiếm lợi cho thấy lòng bạn đã nghiêng trước về chuyện tiền bạc chưa chắc chắn.', detail: 'Sự háo hức là thật, và phần chuẩn bị còn thiếu cũng là thật.', opp: 'Nếu chuyến phiêu lưu kết thúc vui vẻ, bạn đang đủ tự tin để nhận việc mới.', act: 'Hôm nay hãy ghi ra chi phí và điều kiện của việc mới đang khiến bạn chú ý.' },
+    },
+    '웃음거리': {
+      en: { kind: 'Flow · Being Seen', title: 'Someone Laughs at You', core: 'worry about how others see you', one: 'Being laughed at shows you are uneasy about a weak spot others might notice.', detail: 'It is not a sign that you will be shamed. It is the soft spot you already know about, shown as a scene.', opp: 'If you laughed together and felt at ease, it points to a close bond instead.', act: 'Fix the one thing that bothers you before anyone else sees it today.' },
+      th: { kind: 'กระแสเรื่อง · สายตาคนอื่น', title: 'มีคนเห็นแล้วหัวเราะ', core: 'ความกังวลเรื่องสายตาคนอื่น', one: 'การถูกคนอื่นหัวเราะสื่อว่าคุณกังวลว่าจุดอ่อนของตัวเองจะมีคนสังเกตเห็น', detail: 'ไม่ได้แปลว่าจะต้องอับอายจริง แต่เป็นจุดที่คุณรู้อยู่แล้วและออกมาเป็นภาพในฝัน', opp: 'ถ้าหัวเราะด้วยกันอย่างสบายใจ จะหมายถึงความสนิทสนมแทน', act: 'วันนี้แก้จุดที่กวนใจสัก 1 อย่างก่อนที่คนอื่นจะเห็น' },
+      vi: { kind: 'Mạch chuyện · Ánh mắt người khác', title: 'Bị người khác cười', core: 'nỗi lo về ánh mắt người khác', one: 'Bị người khác cười cho thấy bạn đang ngại rằng chỗ yếu của mình sẽ bị để ý.', detail: 'Đây không phải điềm báo sẽ bị xấu hổ. Đó là chỗ yếu bạn đã biết sẵn, hiện ra thành một cảnh trong mơ.', opp: 'Nếu cùng cười thoải mái với nhau, cảnh này lại nói về sự thân thiết.', act: 'Hôm nay hãy sửa một điều khiến bạn bận tâm trước khi người khác nhìn thấy.' },
+    },
     '억지통과': {
       en: { kind: 'Flow · Breakthrough', title: 'Pushing Through Discomfort', one: 'Stepping forward past unpleasant hurdles reflects strong real-life follow-through.', detail: 'Even with nagging burdens ahead, finishing the walk shows you will handle tough tasks and social friction head-on.', opp: 'While perseverance is strong, clear away small draining hassles rather than enduring everything silently.', act: 'Finish one annoying delayed task right away today to lighten your mind.' },
       th: { kind: 'กระแสเรื่อง · ฝ่าฟัน', title: 'ฝืนใจก้าวผ่านอุปสรรค', one: 'แม้จะมีสิ่งรบกวนตรงหน้าแต่คุณยังเดินผ่านไปได้ สะท้อนพลังความมุ่งมั่นในชีวิตจริง', detail: 'แสดงถึงความสามารถในการรับมือเรื่องจุกจิกหรือความสัมพันธ์ที่อึดอัดจนผ่านพ้นไปได้', opp: 'นอกจากอดทนแล้ว ควรเคลียร์ภาระเล็กๆ ที่บั่นทอนใจออกด้วย', act: 'จัดการเรื่องที่ค้างคาและกวนใจให้จบ 1 เรื่องทันทีในวันนี้' },
@@ -837,6 +847,11 @@
   };
 
   const EXACT_PIECES_I18N = {
+    '손·발·얼굴::덜 씻겨 더러움': {
+      en: { label: 'Not Quite Clean', one: 'Unwashed or dusty hands, feet, or face point to something left half-finished on your mind.', act: 'Finish the one loose end other people would notice first today.' },
+      th: { label: 'ล้างไม่สะอาด·มีฝุ่น', one: 'มือ เท้า หรือใบหน้าที่ล้างไม่สะอาดหรือมีฝุ่น สื่อถึงเรื่องที่ยังทำไม่เสร็จและค้างคาใจ', act: 'วันนี้จัดการจุดที่คนอื่นจะเห็นก่อนให้เรียบร้อยสัก 1 เรื่อง' },
+      vi: { label: 'Chưa rửa sạch·Dính bụi', one: 'Tay, chân hay mặt chưa rửa sạch, còn dính bụi cho thấy có việc làm dở đang vướng trong lòng.', act: 'Hôm nay hãy làm xong một chỗ còn dở mà người khác dễ thấy nhất.' },
+    },
     '뱀::물렸다': {
       en: { label: 'Bitten by Snake', one: 'Being bitten by a snake is read as a positive omen where financial reward or a timely opportunity attaches to you.', act: 'Check today if there are any unpaid settlements or overdue rewards waiting to clear.' },
       th: { label: 'ถูกงูกัด', one: 'การถูกงูกัดเป็นลางดีด้านโชคลาภหรือโอกาสสำคัญที่จะเข้ามาผูกพันกับคุณ', act: 'วันนี้ลองตรวจสอบยอดค้างรับหรือผลประโยชน์ที่รอการสรุป' },
@@ -916,6 +931,76 @@
       en: { label: 'Swarming Bugs', one: 'Swarming insects reflect accumulated minor chores, social friction, and tiring worries.', act: 'Pick two tiny annoying tasks and clear them off your list early.' },
       th: { label: 'แมลงยั้วเยี้ยจำนวนมาก', one: 'ฝันเห็นแมลงจำนวนมากสะท้อนงานยิบย่อยและความกังวลเล็กๆ ที่สะสมจนเหนื่อยใจ', act: 'เลือกจัดการงานจุกจิก 2 อย่างให้เสร็จก่อนเพื่อให้ใจเบาลง' },
       vi: { label: 'Côn trùng lúc nhúc nhiều', one: 'Nhiều côn trùng bò lúc nhúc phản ánh việc vặt chồng chất và nỗi phiền lòng nhỏ.', act: 'Chọn dọn dẹp 2 việc lặt vặt khó chịu ngay đầu ngày để nhẹ đầu.' },
+    },
+    '부처님·보살::금색·황금빛 부처님': {
+      en: { label: 'Golden Buddha', one: 'A golden Buddha is a rare and highly auspicious dream: wealth, honor, and a long-held wish arriving together.', act: 'Take one confident step today toward the big goal you keep postponing.' },
+      th: { label: 'พระพุทธรูปสีทอง', one: 'ฝันเห็นพระพุทธรูปสีทองเป็นฝันมงคลที่หาได้ยาก หมายถึงทรัพย์ เกียรติ และความปรารถนาที่สมหวังพร้อมกัน', act: 'วันนี้ลงมือทำเป้าหมายใหญ่ที่ผัดไว้หนึ่งก้าวอย่างมั่นใจ' },
+      vi: { label: 'Đức Phật ánh vàng', one: 'Mơ thấy Phật vàng là điềm đại cát hiếm gặp: tài lộc, danh vọng và điều mong ước cùng đến.', act: 'Hôm nay hãy tự tin bước một bước tới mục tiêu lớn bạn vẫn trì hoãn.' },
+    },
+    '부처님·보살::집에 부처님이 오심': {
+      en: { label: 'Buddha Visits Your Home', one: 'When Buddha or a monk visits your home, it points to family harmony and a great blessing settling in.', act: 'Greet your family warmly today and leave the house neat.' },
+      th: { label: 'พระเสด็จมาที่บ้าน', one: 'ฝันว่าพระพุทธรูปหรือพระสงฆ์มาที่บ้าน หมายถึงครอบครัวปรองดองและมีบุญใหญ่เข้ามาในบ้าน', act: 'วันนี้ทักทายคนในบ้านอย่างอบอุ่นและจัดบ้านให้เรียบร้อย' },
+      vi: { label: 'Phật đến nhà', one: 'Mơ thấy Phật hoặc nhà sư đến nhà báo hiệu gia đình hòa thuận và phúc lớn vào nhà.', act: 'Hôm nay hãy hỏi han người nhà và giữ nhà cửa gọn gàng.' },
+    },
+    '부처님·보살::손·품 위 안착 및 가호': {
+      en: { label: 'Held by Buddha', one: 'Resting safely in Buddha\'s hands or arms is a highly auspicious sign of protection that calms a serious crisis.', act: 'Put down one worry you carry alone and accept the help offered today.' },
+      th: { label: 'อยู่ในพระหัตถ์อย่างปลอดภัย', one: 'ฝันว่าได้อยู่ในพระหัตถ์หรืออ้อมแขนของพระอย่างปลอดภัย เป็นฝันมงคลยิ่ง หมายถึงการคุ้มครองที่ทำให้วิกฤตสงบลง', act: 'วันนี้วางเรื่องที่แบกไว้คนเดียวลงหนึ่งเรื่อง แล้วรับความช่วยเหลือที่เข้ามา' },
+      vi: { label: 'Được Phật che chở', one: 'Nằm yên trong tay hoặc vòng tay Phật là điềm đại cát, được che chở qua cơn nguy khó.', act: 'Hôm nay hãy đặt xuống một nỗi lo và nhận sự giúp đỡ đang đến.' },
+    },
+    '호랑이::집·방에 들어옴': {
+      en: { label: 'Tiger Entered Home', one: 'A tiger entering your home brings great honor to the family, or announces a precious baby on the way.', act: 'Sort out the family event or important meeting on your calendar first today.' },
+      th: { label: 'เสือเข้ามาในบ้าน', one: 'เสือเข้ามาในบ้านหมายถึงเกียรติยศใหญ่ของครอบครัว หรือเป็นฝันบอกข่าวลูกที่มีค่า', act: 'วันนี้จัดเรื่องงานครอบครัวหรือนัดสำคัญให้เรียบร้อยก่อน' },
+      vi: { label: 'Hổ vào nhà', one: 'Hổ vào nhà báo hiệu danh dự lớn cho gia đình, hoặc là điềm báo sắp có con quý.', act: 'Hôm nay hãy sắp xếp trước việc gia đình hoặc cuộc hẹn quan trọng.' },
+    },
+    '호랑이::쫓아옴': {
+      en: { label: 'Chased by a Tiger', one: 'Being chased by a tiger warns of a heavy task or tension with someone in authority.', act: 'Ask today to move the deadline of one task you took on reluctantly.' },
+      th: { label: 'ถูกเสือไล่', one: 'ฝันว่าถูกเสือไล่เตือนถึงงานที่หนักเกินไป หรือความตึงเครียดกับผู้มีอำนาจ', act: 'วันนี้ลองขอเลื่อนกำหนดงานที่ฝืนรับไว้หนึ่งเรื่อง' },
+      vi: { label: 'Bị hổ đuổi', one: 'Mơ bị hổ đuổi nhắc bạn về việc quá sức hoặc căng thẳng với người có quyền.', act: 'Hôm nay hãy xin dời hạn một việc bạn đã miễn cưỡng nhận.' },
+    },
+    '호랑이::물렸다': {
+      en: { label: 'Bitten by a Tiger', one: 'A tiger bite is a good sign: strong authority and luck attach to you, pointing to promotion or passing an exam.', act: 'Check the first line of your interview or presentation notes today.' },
+      th: { label: 'ถูกเสือกัด', one: 'ฝันว่าถูกเสือกัดเป็นฝันดี หมายถึงบารมีและโชคเข้ามาหา นำไปสู่การเลื่อนตำแหน่งหรือสอบผ่าน', act: 'วันนี้ตรวจประโยคแรกของเอกสารสัมภาษณ์หรืองานนำเสนอ' },
+      vi: { label: 'Bị hổ cắn', one: 'Bị hổ cắn lại là điềm lành: uy thế và vận may đến với bạn, dễ thăng chức hoặc thi đỗ.', act: 'Hôm nay hãy xem lại câu mở đầu bài phỏng vấn hoặc thuyết trình.' },
+    },
+    '호랑이::흰 호랑이(백호)': {
+      en: { label: 'White Tiger', one: 'A white tiger is a rare and auspicious dream of great power and noble honor.', act: 'Take one step today toward the exam, application, or big role you have put off.' },
+      th: { label: 'เสือขาว', one: 'ฝันเห็นเสือขาวเป็นฝันมงคลที่หาได้ยาก หมายถึงอำนาจใหญ่และเกียรติอันสูงส่ง', act: 'วันนี้เริ่มก้าวแรกกับการสอบ ใบสมัคร หรือตำแหน่งใหญ่ที่ผัดไว้' },
+      vi: { label: 'Hổ trắng', one: 'Hổ trắng là điềm lành hiếm gặp, tượng trưng cho quyền thế lớn và danh dự cao quý.', act: 'Hôm nay hãy bước một bước tới kỳ thi, hồ sơ hoặc vị trí lớn bạn còn trì hoãn.' },
+    },
+    '호랑이::호랑이를 안음': {
+      en: { label: 'Holding a Tiger', one: 'Holding a tiger in your arms is a good sign of a strong child to come or a dependable supporter.', act: 'Ask a senior or partner you trust for advice today.' },
+      th: { label: 'กอดเสือ', one: 'ฝันว่าได้กอดเสือเป็นฝันดี หมายถึงจะได้ลูกที่เข้มแข็งหรือมีผู้สนับสนุนที่พึ่งได้', act: 'วันนี้ลองปรึกษารุ่นพี่หรือคนร่วมงานที่ไว้ใจ' },
+      vi: { label: 'Ôm hổ', one: 'Ôm hổ trong lòng là điềm lành, báo hiệu sắp có con khỏe mạnh hoặc có người nâng đỡ vững vàng.', act: 'Hôm nay hãy hỏi ý kiến một người đi trước mà bạn tin tưởng.' },
+    },
+    '돼지::안김·안음': {
+      en: { label: 'Holding a Pig', one: 'Holding a pig is a good sign of a precious baby or a large share of money coming to your hands.', act: 'Send a hello first today to someone you have grown close to.' },
+      th: { label: 'กอดหมู', one: 'ฝันว่าได้กอดหมูเป็นฝันดี หมายถึงข่าวลูกน้อยหรือเงินก้อนใหญ่ที่จะมาถึงมือ', act: 'วันนี้ทักทายคนที่เริ่มสนิทกันก่อน' },
+      vi: { label: 'Ôm lợn', one: 'Ôm lợn là điềm lành, báo hiệu có con quý hoặc một khoản tiền lớn về tay.', act: 'Hôm nay hãy chủ động hỏi thăm người bạn vừa thân hơn.' },
+    },
+    '돼지::돼지 떼·여러 마리': {
+      en: { label: 'Many Pigs', one: 'A crowd of pigs means money and results arriving from several directions at once.', act: 'Look at two or more income options today instead of tying yourself to one.' },
+      th: { label: 'หมูหลายตัว', one: 'ฝันเห็นหมูมาหลายตัวหมายถึงเงินและผลงานเข้ามาพร้อมกันจากหลายทาง', act: 'วันนี้ลองดูช่องทางรายได้มากกว่าหนึ่งทาง ไม่ผูกไว้ทางเดียว' },
+      vi: { label: 'Đàn lợn', one: 'Đàn lợn kéo đến báo hiệu tiền bạc và kết quả cùng về từ nhiều hướng.', act: 'Hôm nay hãy xem hơn một nguồn thu nhập, đừng chỉ dựa vào một nơi.' },
+    },
+    '돼지::뒤따라옴': {
+      en: { label: 'Followed by a Pig', one: 'A pig following you means money, a job, or a promotion is already close behind.', act: 'Read the terms of any offer that comes today before turning it down.' },
+      th: { label: 'หมูเดินตาม', one: 'ฝันว่ามีหมูเดินตามหมายถึงเงิน งาน หรือการเลื่อนตำแหน่งอยู่ใกล้ตัวแล้ว', act: 'วันนี้อ่านเงื่อนไขของข้อเสนอที่เข้ามาก่อนจะปฏิเสธ' },
+      vi: { label: 'Lợn đi theo', one: 'Lợn đi theo sau báo hiệu tiền bạc, việc làm hoặc cơ hội thăng chức đã đến gần.', act: 'Hôm nay hãy đọc kỹ điều kiện của lời đề nghị trước khi từ chối.' },
+    },
+    '돼지::물렸다': {
+      en: { label: 'Bitten by a Pig', one: 'A pig bite is a good sign: money and a good position hold on to you and do not let go.', act: 'Check your rights and contract papers for the work in progress today.' },
+      th: { label: 'ถูกหมูกัด', one: 'ฝันว่าถูกหมูกัดเป็นฝันดี หมายถึงเงินและตำแหน่งดีจะติดตัวไม่หลุดไป', act: 'วันนี้ตรวจสิทธิ์และเอกสารสัญญาของงานที่ทำอยู่' },
+      vi: { label: 'Bị lợn cắn', one: 'Bị lợn cắn lại là điềm lành: tiền bạc và vị trí tốt bám chặt lấy bạn.', act: 'Hôm nay hãy kiểm tra quyền lợi và giấy tờ hợp đồng đang làm.' },
+    },
+    '돼지::잡거나 죽임': {
+      en: { label: 'Catching a Pig', one: 'Catching or killing a pig means you collect the full result and money your work has earned.', act: 'Finish one overdue task today and settle the result.' },
+      th: { label: 'จับหมูได้', one: 'ฝันว่าจับหรือฆ่าหมูหมายถึงได้รับผลงานและเงินจากที่ลงแรงไว้อย่างเต็มที่', act: 'วันนี้ทำงานที่ค้างให้เสร็จหนึ่งอย่าง' },
+      vi: { label: 'Bắt được lợn', one: 'Bắt hoặc giết lợn báo hiệu bạn nhận trọn thành quả và tiền bạc từ công sức bỏ ra.', act: 'Hôm nay hãy làm xong một việc còn tồn đọng.' },
+    },
+    '돼지::도망감·놓침': {
+      en: { label: 'The Pig Ran Away', one: 'A pig running away warns that money or work in front of you may slip through your hands.', act: 'Check the contract or payment you are about to decide on once more today.' },
+      th: { label: 'หมูหนีไป', one: 'ฝันว่าหมูหนีไปเตือนว่าเงินหรืองานที่อยู่ตรงหน้าอาจหลุดมือ', act: 'วันนี้ตรวจสัญญาหรือรายจ่ายที่กำลังจะตัดสินใจอีกครั้ง' },
+      vi: { label: 'Lợn chạy mất', one: 'Lợn chạy mất nhắc rằng tiền bạc hoặc công việc trước mắt có thể tuột khỏi tay.', act: 'Hôm nay hãy xem lại hợp đồng hoặc khoản chi sắp quyết định.' },
     },
     '부처님·보살::품에 안김·손위에 떨어짐': {
       en: { label: 'Held in Sacred Hands', one: 'Landing safely in the hands of a giant Buddha marks profound protection turning fear into peace.', act: 'Accept kind guidance or help from a wise elder today without hesitation.' },
@@ -1347,6 +1432,19 @@
     return wTr ? wTr.lbl : getSymName(symKo, lang);
   }
 
+  const PART_I18N = {
+    '발': { en: { name: 'feet', core: 'the strength to move forward' }, th: { name: 'เท้า', core: 'แรงก้าวไปข้างหน้า' }, vi: { name: 'bàn chân', core: 'sức bước tới' } },
+    '손': { en: { name: 'hands', core: 'your means of work' }, th: { name: 'มือ', core: 'เครื่องมือทำมาหากิน' }, vi: { name: 'bàn tay', core: 'phương tiện làm việc' } },
+    '얼굴': { en: { name: 'a face', core: 'reputation' }, th: { name: 'ใบหน้า', core: 'หน้าตาและชื่อเสียง' }, vi: { name: 'khuôn mặt', core: 'thể diện' } },
+  };
+
+  function plainName(symKo, lang, bodyPart, text) {
+    if (symKo === '손·발·얼굴' && bodyPart && PART_I18N[bodyPart]) return PART_I18N[bodyPart][lang].name;
+    const names = getSymName(symKo, lang).split(/\s*\/\s*/), low = String(text || '').toLowerCase();
+    const first = names.find(n => n.length >= 3 && low.includes(n.toLowerCase())) || names[0];
+    return (lang === 'th' || /^[A-Z]{2,}/.test(first)) ? first : (first[0] ? first[0].toLowerCase() + first.slice(1) : first);
+  }
+
   function buildPieceTranslation(symKo, b, lang) {
     const sName = getSymName(symKo, lang);
     const sEss = getSymEssence(symKo, lang);
@@ -1376,7 +1474,7 @@
       const wTr = wKey && WHEN_I18N[wKey] && WHEN_I18N[wKey][lang];
       if (wTr) {
         const one = lang === 'en'
-          ? (sName + ' ' + wTr.desc + ' carries a ' + tTone.toLowerCase() + ' signal.')
+          ? (sName + ' ' + wTr.desc + ' carries ' + (/^[aeiou]/i.test(tTone) ? 'an ' : 'a ') + tTone.toLowerCase() + ' signal.')
           : lang === 'th'
             ? (sName + 'ในลักษณะ' + wTr.desc + ' เป็นสัญญาณ' + tTone)
             : (sName + ' khi ' + wTr.desc + ' mang tín hiệu ' + tTone + '.');
@@ -1397,10 +1495,10 @@
 
     const baseLbl = lang === 'en' ? 'Core Meaning' : lang === 'th' ? 'ความหมายหลัก' : 'Ý nghĩa gốc';
     const one = lang === 'en'
-      ? (sName + ' highlights ' + sEss + ' (' + tTone + ').')
+      ? ('“' + sName.split(/\s*\/\s*/)[0] + '” in a dream points to ' + sEss + '.')
       : lang === 'th'
-        ? (sName + 'สื่อถึง' + sEss + ' (' + tTone + ')')
-        : (sName + ' nhấn mạnh ' + sEss + ' (' + tTone + ').');
+        ? ('ฝันถึง' + plainName(symKo, lang) + 'สื่อถึง' + sEss)
+        : ('Mơ thấy ' + plainName(symKo, lang) + ' tượng trưng cho ' + sEss + '.');
     return {
       label: baseLbl,
       oneLine: one,
@@ -1548,8 +1646,8 @@
           title: entry.title,
           area: tArea,
           tone: tTone,
-          oneLine: entry.one,
-          detail: entry.detail,
+          oneLine: (b.withMoney && entry.oneMoney) || entry.one,
+          detail: ((b.withMoney && entry.oneMoney) || entry.one) + ' ' + entry.detail,
           opposite: entry.opp || '',
           action: entry.act || '',
         };
@@ -1672,7 +1770,71 @@
     };
   }
 
+  function translateCombo(res, cards, lang) {
+    const c = res.combo;
+    const byKey = key => cards.find(b => b.key === key);
+    const head = card => {
+      if (card.key.indexOf('nar:') === 0) {
+        const entry = NARRATIVES_I18N[card.key.slice(4)];
+        return (entry && entry[lang] && entry[lang].core) || '';
+      }
+      if (card.symKo === '손·발·얼굴' && c.bodyPart) return PART_I18N[c.bodyPart][lang].core;
+      const ess = getSymEssence(card.symKo, lang);
+      return lang === 'th' ? ess.split(/\s+/)[0] : ess.split(lang === 'en' ? /,|\s+(?:and|or|alongside)\s+/ : /,|\s+(?:và|hoặc|hay)\s+/)[0].trim();
+    };
+    const means = symKo => {
+      const name = plainName(symKo, lang, c.bodyPart, res.parsed && res.parsed.text), ess = getSymEssence(symKo, lang);
+      return lang === 'en' ? ('“' + name[0].toUpperCase() + name.slice(1) + '” in a dream points to ' + ess + '.')
+        : lang === 'th' ? ('ฝันถึง' + name + 'สื่อถึง' + ess)
+        : ('Mơ thấy ' + name + ' tượng trưng cho ' + ess + '.');
+    };
+    const a = head(byKey('sym:' + res.primarySym) || cards[0]);
+    const partner = byKey(c.partnerKey);
+    const p = partner ? head(partner) : '';
+    if (!a) return null;
+    const w = c.warnKey && byKey(c.warnKey) ? head(byKey(c.warnKey)) : '';
+    let lead;
+    if (c.kind === 'turn') {
+      lead = lang === 'en' ? ('There are signs of ' + a + ', but ' + (c.looseEnd ? 'fix the loose end first.' : w ? 'check on ' + w + ' first.' : 'something needs your attention first.'))
+        : lang === 'th' ? ('ฝันนี้มีแววเรื่อง' + a + ' แต่' + (c.looseEnd ? 'ควรเก็บจุดที่ยังไม่เรียบร้อยก่อน' : w ? 'ควรดูเรื่อง' + w + 'ให้ดีก่อน' : 'มีเรื่องที่ควรดูให้ดีก่อน'))
+        : ('Giấc mơ này có dấu hiệu của ' + a + ', nhưng ' + (c.looseEnd ? 'hãy sửa chỗ còn sơ hở trước.' : w ? 'hãy để ý ' + w + ' trước.' : 'có việc cần để ý trước.'));
+    } else {
+      if (!p) return null;
+      lead = lang === 'en' ? ('This dream ties ' + a + ' to ' + p + '.')
+        : lang === 'th' ? ('ฝันนี้ผูกเรื่อง' + a + 'เข้ากับเรื่อง' + p)
+        : ('Giấc mơ này gắn ' + a + ' với ' + p + '.');
+    }
+    const lines = [means(res.primarySym)]
+      .concat(c.sceneKeys.map(k => (byKey(k) || {}).oneLine))
+      .concat(c.plainKeys.map(k => { const b = byKey(k); return b ? means(b.symKo) : ''; }))
+      .filter(Boolean);
+    const kept = [];
+    for (const ln of lines) {
+      if (kept.length && (kept.join(' ').length + 1 + ln.length) > 340) continue;
+      kept.push(ln);
+    }
+    const warn = c.kind === 'turn' && c.warnKey ? byKey(c.warnKey) : null;
+    return { lead, body: kept.join(' '), summary: lead + ' ' + kept.join(' '), todayAction: warn && warn.action ? warn.action : '' };
+  }
+
+  function actionFromPiece(res, lang) {
+    const ap = res.actionPiece;
+    if (!ap) return '';
+    return buildPieceTranslation(ap.symKo, { pieceLabel: ap.label, pieceWhen: ap.when, tone: ap.tone }, lang).action || '';
+  }
+
   function translateTextPair(arcType, res, translatedBreakdown, lang) {
+    const base = translateTextPairBase(arcType, res, translatedBreakdown, lang);
+    if (arcType !== 'standard' || !translatedBreakdown.length) return base;
+    const own = translatedBreakdown.find(x => x.action);
+    const act = (own && own.action) || actionFromPiece(res, lang) || base.todayAction;
+    const out = { ...base, todayAction: act };
+    const combo = res.combo ? translateCombo(res, translatedBreakdown, lang) : null;
+    if (!combo) return out;
+    return { ...combo, todayAction: combo.todayAction || act };
+  }
+
+  function translateTextPairBase(arcType, res, translatedBreakdown, lang) {
     const pKo = res.primarySym || '';
     const pName = getSymName(pKo, lang) || (lang === 'en' ? 'key figure' : lang === 'th' ? 'สัญลักษณ์หลัก' : 'biểu tượng chính');
     const pEss = getSymEssence(pKo, lang);
@@ -2242,7 +2404,7 @@
       if (prefix) headParts.push(prefix);
       if (pName && !headParts.includes(pName)) headParts.push(pName);
       if (!headParts.length && result.breakdown[0] && result.breakdown[0].title) {
-        headParts.push(result.breakdown[0].title);
+        headParts.push(translateBreakdownCard(result.breakdown[0], result, lang).title);
       }
       if (!headParts.length) headParts.push(UI[lang].brandName);
       headline = headParts.join(' · ') + ' · ' + toneLabel;
@@ -2475,7 +2637,7 @@
     if (translatedRes.todayAction) lines.push(u.actionLabel + ': ' + translatedRes.todayAction);
     lines.push('');
     const e = translatedRes.energy;
-    lines.push(u.dayEnergyLbl + ' ' + e.dominantLabel + ' / ' + u.colorLbl + ' ' + e.advice.color + ' / ' + u.numLbl + ' ' + e.numbers.join(', '));
+    lines.push(u.dayEnergyLbl + ' ' + e.dominantLabel + ' / ' + u.colorLbl + ' ' + e.advice.color + (e.numbers && e.numbers.length ? ' / ' + u.numLbl + ' ' + e.numbers.join(', ') : ''));
     return lines.join('\n');
   }
 

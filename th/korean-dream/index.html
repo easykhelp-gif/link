@@ -234,8 +234,22 @@ details.energy-acc>summary{display:flex;align-items:center;justify-content:space
 .mini-cell small{display:block;font-size:12.5px;color:var(--ink3);margin-bottom:6px}
 .mini-val{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:var(--ink)}
 .color-swatch{width:14px;height:14px;border-radius:50%;flex:none}
-.num-pills{display:flex;gap:6px;flex-wrap:wrap}
-.num-pill{display:grid;place-items:center;min-width:32px;height:32px;padding:0 6px;border-radius:50%;border:1px solid var(--hair-2);font-size:14px;font-weight:600;color:var(--ink)}
+.vibe{margin-top:34px}
+.lucky{margin-top:22px;padding:18px 0 16px;border-top:1px solid var(--hair)}
+.vibe .energy-acc{margin-top:0}
+.mini-cell.wide{grid-column:1/-1}
+.lucky-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 12px}
+.lucky-lbl{margin:0;font-size:13px;font-weight:600;color:var(--ink)}
+.lucky-balls{display:flex;gap:6px}
+.lucky-ball{position:relative;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--bc,var(--hair-2));border-radius:50%;font-size:12.5px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;color:var(--bc,var(--ink));animation:ballFloat 4.2s ease-in-out calc(var(--i,0) * .35s) infinite}
+.lucky-ball::after{content:'';position:absolute;inset:-1px;border-radius:50%;box-shadow:0 0 14px 2px var(--bc),inset 0 0 9px -1px var(--bc);opacity:0;animation:ballGlow 5.4s ease-in-out calc(1.6s + var(--i,0) * .5s) infinite}
+@keyframes ballFloat{0%,100%{translate:0 1px}50%{translate:0 -2.5px}}
+@keyframes ballGlow{0%,34%,100%{opacity:0}12%{opacity:.95}}
+@keyframes ballIn{from{opacity:0;scale:.3}70%{opacity:1;scale:1.14}to{opacity:1;scale:1}}
+.lucky-src{display:flex;flex-wrap:wrap;gap:2px 12px;margin:10px 0 0;font-size:12px;line-height:1.6;color:var(--ink3)}
+.lucky-src span::before{content:'';display:inline-block;width:5px;height:5px;margin-right:6px;border-radius:50%;background:var(--bc);vertical-align:middle}
+.play .lucky-ball{animation:ballIn .6s var(--ease) calc(1.7s + var(--i,0) * .13s) both,ballFloat 4.2s ease-in-out calc(2.4s + var(--i,0) * .35s) infinite}
+.play .lucky-ball::after{animation-delay:calc(3.1s + var(--i,0) * .5s)}
 .energy-detail{margin-top:16px;padding-bottom:8px;font-size:15px;line-height:1.75;color:var(--ink2)}
 .el-bar-list{display:grid;gap:8px;margin:14px 0}
 .el-row{display:grid;grid-template-columns:64px 1fr 22px;align-items:center;gap:10px;font-size:14px}
@@ -265,8 +279,11 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
 .kc-foot{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:26px 22px calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--hair);text-align:center;font-size:13px;line-height:1.7;color:var(--ink3)}
 .kc-foot p{margin:0}
 .kc-foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0}
-.kc-foot a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--hair);border-radius:999px;color:var(--ink2);text-decoration:none}
-.kc-foot a:hover{border-color:var(--hair-2);color:var(--ink)}
+.kc-foot a{--c:143,185,236;display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 15px;border:1px solid rgba(var(--c),.42);border-radius:999px;background:rgba(var(--c),.09);font-size:14px;font-weight:600;color:rgb(var(--c));text-decoration:none;transition:background .2s,border-color .2s}
+.kc-foot a::after{content:'';width:6px;height:6px;border-top:1.6px solid;border-right:1.6px solid;transform:rotate(45deg);opacity:.75}
+.kc-foot a:nth-child(2){--c:240,166,142}
+.kc-foot a:nth-child(3){--c:232,207,142}
+.kc-foot a:hover,.kc-foot a:active{border-color:rgb(var(--c));background:rgba(var(--c),.18)}
 .kc-foot .kc-copy{font-size:12px}
 
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -335,6 +352,7 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
         </div>
       </div>
     </details>
+
   </section>
 
   <section id="resultView" hidden>
@@ -358,15 +376,31 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
   <p class="kc-copy">© 2026 Kori Care. All rights reserved.</p>
 </footer>
 
-<script src="../../korean-dream/dream_data.js?v=20261221"></script>
-<script src="../../korean-dream/dream_engine.js?v=20261221"></script>
-<script src="../../korean-dream/dream_i18n.js?v=20261221"></script>
+<script src="../../korean-dream/dream_data.js?v=20261224"></script>
+<script src="../../korean-dream/dream_engine.js?v=20261224"></script>
+<script src="../../korean-dream/dream_i18n.js?v=20261224"></script>
+<script src="../../korean-dream/dream_lucky.js?v=20261224"></script>
 <script>
 (function () {
   'use strict';
   const DATA = window.DREAM_DATA_V2;
   const ENGINE = window.DREAM_ENGINE_V2;
   const I18N = window.DREAM_I18N_V2;
+  const LUCKY = window.DREAM_LUCKY_V2;
+
+  const LUCKY_UI = {
+    ko: { title: '꿈 숫자', next: '상생' },
+    en: { title: 'Dream Numbers', next: 'next element' },
+    th: { title: 'เลขเด็ดจากความฝัน', next: 'ธาตุที่หนุนต่อ' },
+    vi: { title: 'Con số từ giấc mơ', next: 'hành được sinh' },
+  };
+  const LUCKY_WORDS = {
+    '파랑': { en: 'Blue', th: 'สีน้ำเงิน', vi: 'Xanh dương' }, '초록': { en: 'Green', th: 'สีเขียว', vi: 'Xanh lá' },
+    '빨강': { en: 'Red', th: 'สีแดง', vi: 'Đỏ' }, '노랑': { en: 'Yellow', th: 'สีเหลือง', vi: 'Vàng' },
+    '흰색': { en: 'White', th: 'สีขาว', vi: 'Trắng' }, '검정': { en: 'Black', th: 'สีดำ', vi: 'Đen' },
+    '좋음': { en: 'Joy', th: 'ความสุข', vi: 'Vui' }, '슬픔': { en: 'Sadness', th: 'ความเศร้า', vi: 'Buồn' }, '무서움': { en: 'Fear', th: 'ความกลัว', vi: 'Sợ hãi' },
+  };
+  const EL_BALL = { '목': '#9fd8b0', '화': '#f0a088', '토': '#e8cf8e', '금': '#e4e7ee', '수': '#8fb9ec' };
 
   const SITE = {"titles":{"ko":"코리케어 꿈해몽","en":"Korean Dream Interpretation: What Your Dream Means | Kori Care","th":"ทำนายฝันแบบเกาหลี ฝันเห็นงู หมู น้ำ หมายถึงอะไร | Kori Care","vi":"Giải mộng Hàn Quốc: Mơ thấy rắn, lợn, nước là điềm gì? | Kori Care"},"urls":{"en":"https://www.koricare.kr/link/korean-dream/","th":"https://www.koricare.kr/link/th/korean-dream/","vi":"https://www.koricare.kr/link/vi/korean-dream/"},"nav":{"ko":{"home":"https://www.koricare.kr/link/ko/","homeT":"생활 정보 링크","name":"https://www.koricare.kr/link/korean-name/","nameT":"내 한국 이름","calc":"https://www.koricare.kr/link/severance-calculator","calcT":"퇴직금 계산기"},"en":{"home":"https://www.koricare.kr/link/","homeT":"Useful Links","name":"https://www.koricare.kr/link/korean-name/","nameT":"Your Korean Name","calc":"https://www.koricare.kr/link/severance-calculator","calcT":"Severance Pay Calculator"},"th":{"home":"https://www.koricare.kr/link/th/","homeT":"ศูนย์รวมลิงก์สำคัญ","name":"https://www.koricare.kr/link/th/korean-name/","nameT":"ชื่อเกาหลีของคุณ","calc":"https://www.koricare.kr/link/th/severance-calculator","calcT":"คำนวณเงินชดเชย"},"vi":{"home":"https://www.koricare.kr/link/vi/","homeT":"Cổng liên kết thiết yếu","name":"https://www.koricare.kr/link/vi/korean-name/","nameT":"Tên Hàn của bạn","calc":"https://www.koricare.kr/link/vi/severance-calculator","calcT":"Tính trợ cấp thôi việc"}}};
 
@@ -697,6 +731,8 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
       hiddenItems: state.hiddenItems,
       nowDate: new Date(),
     });
+    const lucky = LUCKY.forResult(rawRes, DATA);
+    if (rawRes.energy) rawRes.energy.numbers = lucky ? lucky.numbers : [];
     const res = I18N.translateResult(rawRes, state.lang);
     state.lastResult = res;
     const u = ui();
@@ -769,6 +805,70 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
       '</section>';
     }
 
+    let luckyHtml = '';
+    if (lucky) {
+      const lu = LUCKY_UI[state.lang] || LUCKY_UI.en;
+      const elIdx = el => DATA.FIVE_ELEMENTS.byCode[el];
+      const elName = el => (e.elementNames || DATA.FIVE_ELEMENTS.names)[elIdx(el)] || el;
+      const elOf = n => Object.keys(LUCKY.ENDS).find(k => LUCKY.ENDS[k].indexOf(n % 10) >= 0);
+      const srcName = s => s.kind === 'sym' ? I18N.getSymName(s.ko, state.lang)
+        : s.kind === 'next' ? lu.next
+        : (state.lang === 'ko' ? s.ko : ((LUCKY_WORDS[s.ko] || {})[state.lang] || s.ko));
+      luckyHtml = '<div class="lucky">' +
+        '<div class="lucky-row"><p class="lucky-lbl">' + esc(lu.title) + '</p>' +
+        '<div class="lucky-balls">' + lucky.numbers.map((n, i) =>
+          '<span class="lucky-ball" style="--i:' + i + ';--bc:' + EL_BALL[elOf(n)] + '">' + n + '</span>').join('') + '</div></div>' +
+        '<p class="lucky-src">' + lucky.sources.map(s =>
+          '<span style="--bc:' + EL_BALL[s.el] + '">' + esc(srcName(s)) + ' ' + esc(elName(s.el)) + '</span>').join('') + '</p>' +
+      '</div>';
+    }
+
+    const maxElCount = Math.max(1, ...(e.counts || [1]));
+    const domColor = elColors[e.dominantIdx || 0] || '#86b6ec';
+    const compSwatch = compSwatches[e.complementIdx || 0] || '#8fd1a8';
+    html += '<section class="blk vibe">' +
+      '<p class="blk-lbl">' + esc(u.energyCardTitle || '오늘의 기운 · 오행 밸런스') + '</p>' +
+      '<div class="el-orbs">' +
+        elNames.map((n, i) => {
+          const val = e.counts[i] || 0;
+          const fillPct = val > 0 ? Math.max(24, Math.round((val / maxElCount) * 100)) : 0;
+          const isDom = i === (e.dominantIdx || 0) && val > 0;
+          return '<div class="el-orb-item' + (isDom ? ' dom' : '') + (val === 0 ? ' zero' : '') + '" style="--oc:' + elColors[i] + '">' +
+            '<div class="el-orb"><span class="el-orb-fill" style="height:' + fillPct + '%"></span><span class="el-orb-hz">' + EL_HANJA[i] + '</span></div>' +
+            '<span class="el-orb-lbl">' + esc(n) + '</span>' +
+            '<span class="el-orb-num">' + val + '</span>' +
+          '</div>';
+        }).join('') +
+      '</div>' +
+      luckyHtml +
+      '<details class="energy-acc">' +
+        '<summary><span>' + esc(String(u.energyFoot || '').replace(/\s*[▾▼]\s*$/, '')) + '</span><span class="acc-arrow" aria-hidden="true">+</span></summary>' +
+        '<div class="mini-grid">' +
+          '<div class="mini-cell wide"><small>' + esc(u.miniDom) + '</small><div class="mini-val"><span class="color-swatch" style="background:' + domColor + '"></span><span>' + esc(e.dominantLabel) + '</span></div></div>' +
+          '<div class="mini-cell"><small>' + esc(u.miniDay) + '</small><div class="mini-val"><span>' + esc(dayPillar) + '</span></div></div>' +
+          '<div class="mini-cell"><small>' + esc(u.miniColor) + '</small><div class="mini-val"><span class="color-swatch" style="background:' + compSwatch + '"></span><span>' + esc(e.advice.color.split('이나')[0]) + '</span></div></div>' +
+        '</div>' +
+        '<div class="energy-detail">' +
+          (res.sixDream ? '<div class="info-block" style="margin-top:0"><strong>' + esc(u.sixLbl) + ' (' + esc(res.sixDream.name) + '):</strong> ' + esc(res.sixDream.desc) + '</div>' : '') +
+          (e.elementInteraction ? '<div class="info-block"><strong>' + esc(u.elPairLbl) + '</strong> ' + esc(e.elementInteraction) + '</div>' : '') +
+          '<div class="el-bar-list">' +
+            elNames.map((n, i) => {
+              const val = e.counts[i] || 0;
+              const pct = val > 0 ? Math.max(12, Math.round((val / maxElCount) * 100)) : 4;
+              return '<div class="el-row">' +
+                '<span class="el-row-name"><i class="el-dot" style="background:' + elColors[i] + '"></i>' + esc(n) + '</span>' +
+                '<div class="el-track"><div class="el-fill" style="width:' + pct + '%;background:' + elColors[i] + ';opacity:' + (val > 0 ? '1' : '.28') + '"></div></div>' +
+                '<span class="el-row-val">' + val + '</span>' +
+              '</div>';
+            }).join('') +
+          '</div>' +
+          '<p style="margin:6px 0 0">' + esc(e.dominantDesc) + '</p>' +
+          (e.bodySignal ? '<div class="info-block"><strong>' + esc(u.bodyLbl) + '</strong> ' + esc(e.bodySignal) + '</div>' : '') +
+          '<div class="info-block"><strong>' + esc(u.todayLbl) + '</strong> ' + esc(e.todayRelText) + '</div>' +
+          '<div class="info-block"><strong>' + esc(u.compLbl) + ' (' + esc(e.complementLabel) + '):</strong> ' + esc(e.advice.color) + ' / ' + esc(e.advice.food) + ' / ' + esc(e.advice.dir) + '<br><strong>' + esc(u.recActionLbl) + '</strong> ' + esc(e.advice.action) + '</div>' +
+        '</div>' +
+      '</details></section>';
+
     html += '<section class="clues"><div class="chip-slot"></div>' +
       (res.appliedClues && res.appliedClues.length
         ? '<div class="clue-row">' + res.appliedClues.filter(cl => cl.kind === 'mood' || !res.breakdown.some(bd => bd.title.split(' (')[0].includes(cl.label || cl.ko))).map(cl =>
@@ -839,52 +939,6 @@ details.raw-acc summary{display:flex;align-items:center;justify-content:space-be
         ).join('') +
         '</div></details></section>';
     }
-
-    const maxElCount = Math.max(1, ...(e.counts || [1]));
-    const domColor = elColors[e.dominantIdx || 0] || '#86b6ec';
-    const compSwatch = compSwatches[e.complementIdx || 0] || '#8fd1a8';
-    html += '<section class="blk">' +
-      '<p class="blk-lbl">' + esc(u.energyCardTitle || '오늘의 기운 · 오행 밸런스') + '</p>' +
-      '<div class="el-orbs">' +
-        elNames.map((n, i) => {
-          const val = e.counts[i] || 0;
-          const fillPct = val > 0 ? Math.max(24, Math.round((val / maxElCount) * 100)) : 0;
-          const isDom = i === (e.dominantIdx || 0) && val > 0;
-          return '<div class="el-orb-item' + (isDom ? ' dom' : '') + (val === 0 ? ' zero' : '') + '" style="--oc:' + elColors[i] + '">' +
-            '<div class="el-orb"><span class="el-orb-fill" style="height:' + fillPct + '%"></span><span class="el-orb-hz">' + EL_HANJA[i] + '</span></div>' +
-            '<span class="el-orb-lbl">' + esc(n) + '</span>' +
-            '<span class="el-orb-num">' + val + '</span>' +
-          '</div>';
-        }).join('') +
-      '</div>' +
-      '<details class="energy-acc">' +
-        '<summary><span>' + esc(String(u.energyFoot || '').replace(/\s*[▾▼]\s*$/, '')) + '</span><span class="acc-arrow" aria-hidden="true">+</span></summary>' +
-        '<div class="mini-grid">' +
-          '<div class="mini-cell"><small>' + esc(u.miniDom) + '</small><div class="mini-val"><span class="color-swatch" style="background:' + domColor + '"></span><span>' + esc(e.dominantLabel) + '</span></div></div>' +
-          '<div class="mini-cell"><small>' + esc(u.miniDay) + '</small><div class="mini-val"><span>' + esc(dayPillar) + '</span></div></div>' +
-          '<div class="mini-cell"><small>' + esc(u.miniColor) + '</small><div class="mini-val"><span class="color-swatch" style="background:' + compSwatch + '"></span><span>' + esc(e.advice.color.split('이나')[0]) + '</span></div></div>' +
-          '<div class="mini-cell"><small>' + esc(u.miniNum) + '</small><div class="num-pills">' + e.numbers.map(n => '<span class="num-pill">' + esc(n) + '</span>').join('') + '</div></div>' +
-        '</div>' +
-        '<div class="energy-detail">' +
-          (res.sixDream ? '<div class="info-block" style="margin-top:0"><strong>' + esc(u.sixLbl) + ' (' + esc(res.sixDream.name) + '):</strong> ' + esc(res.sixDream.desc) + '</div>' : '') +
-          (e.elementInteraction ? '<div class="info-block"><strong>' + esc(u.elPairLbl) + '</strong> ' + esc(e.elementInteraction) + '</div>' : '') +
-          '<div class="el-bar-list">' +
-            elNames.map((n, i) => {
-              const val = e.counts[i] || 0;
-              const pct = val > 0 ? Math.max(12, Math.round((val / maxElCount) * 100)) : 4;
-              return '<div class="el-row">' +
-                '<span class="el-row-name"><i class="el-dot" style="background:' + elColors[i] + '"></i>' + esc(n) + '</span>' +
-                '<div class="el-track"><div class="el-fill" style="width:' + pct + '%;background:' + elColors[i] + ';opacity:' + (val > 0 ? '1' : '.28') + '"></div></div>' +
-                '<span class="el-row-val">' + val + '</span>' +
-              '</div>';
-            }).join('') +
-          '</div>' +
-          '<p style="margin:6px 0 0">' + esc(e.dominantDesc) + '</p>' +
-          (e.bodySignal ? '<div class="info-block"><strong>' + esc(u.bodyLbl) + '</strong> ' + esc(e.bodySignal) + '</div>' : '') +
-          '<div class="info-block"><strong>' + esc(u.todayLbl) + '</strong> ' + esc(e.todayRelText) + '</div>' +
-          '<div class="info-block"><strong>' + esc(u.compLbl) + ' (' + esc(e.complementLabel) + '):</strong> ' + esc(e.advice.color) + ' / ' + esc(e.advice.food) + ' / ' + esc(e.advice.dir) + '<br><strong>' + esc(u.recActionLbl) + '</strong> ' + esc(e.advice.action) + '</div>' +
-        '</div>' +
-      '</details></section>';
 
     html += '<section class="blk">';
     html += '<details class="raw-acc"><summary><span>' + esc(u.rawAcc) + '</span><span class="acc-arrow" aria-hidden="true">+</span></summary><div class="raw-echo">' + highlightRaw(state.text, res.highlightTokens) + '</div></details>';
