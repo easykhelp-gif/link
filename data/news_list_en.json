@@ -1,5 +1,21 @@
 [
   {
+    "id": "hotnews_en_5732f149",
+    "date": "2026-12-26",
+    "ts": 1798322412000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515520005100_P2.jpg",
+    "title": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
+    "link": "https://en.yna.co.kr/view/AEN20261222005300320"
+  },
+  {
+    "id": "hotnews_en_868a45d0",
+    "date": "2026-12-26",
+    "ts": 1798322407000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000800315_01_i_P2.jpg",
+    "title": "(Yearender) From trial to trial: ex-president gets life sentence, chief justice is impeached",
+    "link": "https://en.yna.co.kr/view/AEN20261223000800315"
+  },
+  {
     "id": "hotnews_en_c3e4fd06",
     "date": "2026-12-26",
     "ts": 1798285183000,
@@ -152,6 +168,14 @@
     "link": "https://www.koreaherald.com/article/10980565"
   },
   {
+    "id": "hotnews_en_50adff6e",
+    "date": "2026-12-26",
+    "ts": 1798260928000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226021123_84_e.jpg",
+    "title": "Lee Urges Opposition to Drop Filibuster Plan Over Expiring Bills",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206402"
+  },
+  {
     "id": "hotnews_en_3472d236",
     "date": "2026-12-26",
     "ts": 1798260140000,
@@ -222,6 +246,14 @@
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P2.jpg",
     "title": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
     "link": "https://en.yna.co.kr/view/AEN20261226000800315"
+  },
+  {
+    "id": "hotnews_en_de5e783c",
+    "date": "2026-12-26",
+    "ts": 1798250973000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/26/rcv.YNA.20261225.PYH2026122505400001300_T1.jpg",
+    "title": "Wind chill hits minus 20 degrees in Seoul",
+    "link": "https://www.koreaherald.com/article/10980515"
   },
   {
     "id": "hotnews_en_70148d3d",
@@ -366,37 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/25/news-p.v1.20261225.ef020ae882e545b8a7b613346ab679ed_T1.jpg",
     "title": "K-pop stars walk red carpet at SBS Gayo Daejeon",
     "link": "https://www.koreaherald.com/article/10980372"
-  },
-  {
-    "id": "hotnews_en_c752f002",
-    "date": "2026-12-25",
-    "ts": 1798180199000,
-    "image": "https://img.yna.co.kr/photo/cms/2016/10/30/01/C0A8CA3C0000015812C81E040004F60D_P2.jpeg",
-    "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-    "link": "https://en.yna.co.kr/view/AEN20261225002200315"
-  },
-  {
-    "id": "hotnews_en_3a15305e",
-    "date": "2026-12-25",
-    "ts": 1798180045000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202011/201105100311_30.jpg",
-    "title": "Data Breach at Customs Service May Have Affected Personal Information of 860,000 Travelers",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206395"
-  },
-  {
-    "id": "hotnews_en_1161932d",
-    "date": "2026-12-25",
-    "ts": 1798179699000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261225013127_91_k.jpg",
-    "title": "Christmas Tunes Struggle on Charts: Holiday Classics See Notable Decline",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206394"
-  },
-  {
-    "id": "hotnews_en_79f30112",
-    "date": "2026-12-25",
-    "ts": 1798178561000,
-    "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
-    "title": "Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers",
-    "link": "https://en.yna.co.kr/view/AEN20261225002400315"
   }
 ]
