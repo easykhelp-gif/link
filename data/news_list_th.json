@@ -1,5 +1,45 @@
 [
   {
+    "id": "hotnews_th_ea745a0c",
+    "date": "2026-12-27",
+    "ts": 1798408928000,
+    "image": "",
+    "title": "เสียงเตือนจากคนรุ่นใหม่เกาหลีใต้ปกป้องอิสรภาพศาล",
+    "link": "https://en.yna.co.kr/view/AEN20261228000600315"
+  },
+  {
+    "id": "hotnews_th_2400a567",
+    "date": "2026-12-27",
+    "ts": 1798408899000,
+    "image": "",
+    "title": "ส, U.N. เข้าสู่ปี 2027 ไร้เลขาธิการตัวจริง",
+    "link": "https://en.yna.co.kr/view/AEN20261228000500315"
+  },
+  {
+    "id": "hotnews_th_3b2320db",
+    "date": "2026-12-27",
+    "ts": 1798408871000,
+    "image": "",
+    "title": "พาดหัวข่าวหนังสือพิมพ์เกาหลีใต้ประจำวันที่ 28 ธันวาคม",
+    "link": "https://en.yna.co.kr/view/AEN20261228000400315"
+  },
+  {
+    "id": "hotnews_th_caeda1bc",
+    "date": "2026-12-27",
+    "ts": 1798403400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.5cc5dc614f6e44b5831133890b9fa738_T1.jpg",
+    "title": "นักศึกษากาญจน์ในเกาหลีเดินขบวนประท้วงอย่างสงบเพื่อปกป้องตุลาการ",
+    "link": "https://www.koreaherald.com/article/10980971"
+  },
+  {
+    "id": "hotnews_th_b7a41915",
+    "date": "2026-12-27",
+    "ts": 1798403400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.a60633e4a65e4afa87642b69baa27744_T1.jpg",
+    "title": "หนังสือใหม่เล่าเรื่องชุมชนเกาหลีในนิวโมเดลและสันติภาพ",
+    "link": "https://www.koreaherald.com/article/10980972"
+  },
+  {
     "id": "hotnews_th_e9703bf0",
     "date": "2026-12-27",
     "ts": 1798374464000,
@@ -48,6 +88,22 @@
     "link": "https://en.yna.co.kr/view/AEN20261227000752315"
   },
   {
+    "id": "hotnews_th_7f2bbcd4",
+    "date": "2026-12-27",
+    "ts": 1798359560000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705840001300_P2.jpg",
+    "title": "นักเทนนิส มิร์รา อันดรีวา คว้าแชมป์รายการพิเศษในเกาหลีใต้",
+    "link": "https://en.yna.co.kr/view/AEN20261227002200315"
+  },
+  {
+    "id": "hotnews_th_8e939f89",
+    "date": "2026-12-27",
+    "ts": 1798357546000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261224.PYH2026122416370001300_T1.jpg",
+    "title": "นักท่องเที่ยวจีนในเกาหลีใต้พุ่งสูงสุดในรอบ 10 ปี",
+    "link": "https://www.koreaherald.com/article/10980963"
+  },
+  {
     "id": "hotnews_th_9974f7ac",
     "date": "2026-12-27",
     "ts": 1798357117000,
@@ -62,6 +118,30 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.148521b5d4834bc084f37733dc507ab9_T1.jpg",
     "title": "ราย,ได้ภาพยนตร์เกาหลีลดลง, หันพึ่งแพลตฟอร์มสตรีมมิ่ง",
     "link": "https://www.koreaherald.com/article/10980953"
+  },
+  {
+    "id": "hotnews_th_8e214ee6",
+    "date": "2026-12-27",
+    "ts": 1798352161000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.9640679101d04293a99c455b690f21f7_T1.png",
+    "title": "เกาหลีใต้และสหรัฐฯ หารือโอนย้าย OPCON แต่แผนปฏิบัติการรบยังไม่ลงตัว",
+    "link": "https://www.koreaherald.com/article/10980941"
+  },
+  {
+    "id": "hotnews_th_ee6f1789",
+    "date": "2026-12-27",
+    "ts": 1798352069000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.53ef79fd6b70451e9aac0385fe2dbc16_T1.png",
+    "title": "ตลาดรถยนต์เกาหลีปี 2027 เดือด แบรนด์จีนรุกหนัก",
+    "link": "https://www.koreaherald.com/article/10980938"
+  },
+  {
+    "id": "hotnews_th_feaa4c8a",
+    "date": "2026-12-27",
+    "ts": 1798352056000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.df48719f68924de8a5dd8ff7b61270cf_T1.png",
+    "title": "บริษัทเกาหลีเตรียมเปิดตัวหุ่นยนต์ฮิวแมนนอยด์ในงาน CES",
+    "link": "https://www.koreaherald.com/article/10980937"
   },
   {
     "id": "hotnews_th_63062a2a",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226001351315_01_i_P2.jpg",
     "title": "ประธานาธิบดีอีแจมยองจี้พรรคฝ่ายค้านยกเลิกฟิลิบัสเตอร์กฎหมายสำคัญ",
     "link": "https://en.yna.co.kr/view/AEN20261226001351315"
-  },
-  {
-    "id": "hotnews_th_0ddbb321",
-    "date": "2026-12-26",
-    "ts": 1798261201000,
-    "image": "",
-    "title": "เหตุการณ์สำคัญในประวัติศาสตร์เกาหลีที่เกิดขึ้นในวันนี้",
-    "link": "https://en.yna.co.kr/view/AEN20261226000600315"
-  },
-  {
-    "id": "hotnews_th_50adff6e",
-    "date": "2026-12-26",
-    "ts": 1798260928000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226021123_84_e.jpg",
-    "title": "ลีฮยอกชวนฝ่ายค้านยกเลิกแผนฟิลิบัสเตอร์กฎหมายใกล้หมดอายุ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206402"
-  },
-  {
-    "id": "hotnews_th_3472d236",
-    "date": "2026-12-26",
-    "ts": 1798260140000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226020832_83_e.jpg",
-    "title": "นักเรียนมัธยมเตรียมเดินขบวนที่ยออีโดคัดค้านการถอดถอนโจ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206401"
-  },
-  {
-    "id": "hotnews_th_51bf0c2c",
-    "date": "2026-12-26",
-    "ts": 1798259912000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226020657_35_e.jpg",
-    "title": "เกิดเหตุน้ำมันบังเกอร์ซีรั่วไหลนอกชายฝั่งจินโดหลังเรือชนกัน",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206400"
-  },
-  {
-    "id": "hotnews_th_e74df005",
-    "date": "2026-12-26",
-    "ts": 1798259878000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226020733_20_e.jpg",
-    "title": "ลีระบุเกาหลีใต้มีความสามารถสร้างเรือดำน้ำนิวเคลียร์",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206399"
-  },
-  {
-    "id": "hotnews_th_fd50f111",
-    "date": "2026-12-26",
-    "ts": 1798259541000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/26/rcv.YNA.20261226.PYH2026122601940005400_T1.jpg",
-    "title": "เด็ก 3 พี่น้องเสียชีวิตในเหตุไฟไหม้บ้านวันคริสต์มาส",
-    "link": "https://www.koreaherald.com/article/10980556"
-  },
-  {
-    "id": "hotnews_th_629ab89a",
-    "date": "2026-12-26",
-    "ts": 1798254830000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226121713_95_e.jpg",
-    "title": "คลื่นความหนาวเย็นในเกาหลีใต้จะดำเนินต่อไปในวันอาทิตย์นี้",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206397"
-  },
-  {
-    "id": "hotnews_th_6b3d299b",
-    "date": "2026-12-26",
-    "ts": 1798254824000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261226121843_96_e.jpg",
-    "title": "เที่ยวบินที่สนามบินนานาชาติเชจู กลับมาให้บริการตามปกติแล้ว",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206396"
-  },
-  {
-    "id": "hotnews_th_70148d3d",
-    "date": "2026-12-26",
-    "ts": 1798245596000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226000700315_01_i_P2.jpg",
-    "title": "เกาหลีใต้เผชิญคลื่นความหนาวจัด อุณหภูมิกรุงโซลลดต่ำกว่า -20 องศา",
-    "link": "https://en.yna.co.kr/view/AEN20261226000700315"
-  },
-  {
-    "id": "hotnews_th_eb8e7840",
-    "date": "2026-12-25",
-    "ts": 1798204662000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225003900315_01_i_P2.jpg",
-    "title": "เที่ยวบินไป-กลับเกาะเชจูกว่า 100 เที่ยวถูกยกเลิกเนื่องจากลมแรง",
-    "link": "https://en.yna.co.kr/view/AEN20261225003900315"
   }
 ]

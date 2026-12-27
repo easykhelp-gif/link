@@ -1,5 +1,45 @@
 [
   {
+    "id": "hotnews_en_ea745a0c",
+    "date": "2026-12-27",
+    "ts": 1798408928000,
+    "image": "",
+    "title": "(EDITORIAL from Korea JoongAng Daily on Dec. 28)",
+    "link": "https://en.yna.co.kr/view/AEN20261228000600315"
+  },
+  {
+    "id": "hotnews_en_2400a567",
+    "date": "2026-12-27",
+    "ts": 1798408899000,
+    "image": "",
+    "title": "(EDITORIAL from Korea Times on Dec. 28)",
+    "link": "https://en.yna.co.kr/view/AEN20261228000500315"
+  },
+  {
+    "id": "hotnews_en_3b2320db",
+    "date": "2026-12-27",
+    "ts": 1798408871000,
+    "image": "",
+    "title": "Top headlines in major S. Korean newspapers",
+    "link": "https://en.yna.co.kr/view/AEN20261228000400315"
+  },
+  {
+    "id": "hotnews_en_caeda1bc",
+    "date": "2026-12-27",
+    "ts": 1798403400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.5cc5dc614f6e44b5831133890b9fa738_T1.jpg",
+    "title": "[Man-Ki Kim] It's our turn to learn from students",
+    "link": "https://www.koreaherald.com/article/10980971"
+  },
+  {
+    "id": "hotnews_en_b7a41915",
+    "date": "2026-12-27",
+    "ts": 1798403400000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.a60633e4a65e4afa87642b69baa27744_T1.jpg",
+    "title": "[Lee Kyong-hee] New Malden to Kaesong: Echoes of peace and unity",
+    "link": "https://www.koreaherald.com/article/10980972"
+  },
+  {
     "id": "hotnews_en_e9703bf0",
     "date": "2026-12-27",
     "ts": 1798374464000,
@@ -358,45 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/27/AEN20261227000800320_04_i_P2.jpg",
     "title": "Atlas Air joint venture opens heavy maintenance hangar at Incheon airport",
     "link": "https://en.yna.co.kr/view/AEN20261227000800320"
-  },
-  {
-    "id": "hotnews_en_6a040730",
-    "date": "2026-12-27",
-    "ts": 1798335736000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/27/AEN20261227000700315_01_i_P2.jpg",
-    "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
-    "link": "https://en.yna.co.kr/view/AEN20261227000700315"
-  },
-  {
-    "id": "hotnews_en_c7084ac8",
-    "date": "2026-12-27",
-    "ts": 1798335607000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.3a8a8929d39a44ec810ab1eb427db48b_T1.jpg",
-    "title": "Kim Ju-ae returns to slopes in leather, fur and Swiss skis",
-    "link": "https://www.koreaherald.com/article/10980808"
-  },
-  {
-    "id": "hotnews_en_fd9fcb6f",
-    "date": "2026-12-27",
-    "ts": 1798334844000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.a416f3b395944d3c97e73a41be9da520_T1.jpg",
-    "title": "A part-timer’s viral video sends Isaac Toast sales soaring",
-    "link": "https://www.koreaherald.com/article/10980802"
-  },
-  {
-    "id": "hotnews_en_82297b4f",
-    "date": "2026-12-27",
-    "ts": 1798334508000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.56c2e06f57b849a398188f66aaa011ae_T1.jpg",
-    "title": "Chips lose their shine as medical schools regain ground",
-    "link": "https://www.koreaherald.com/article/10980797"
-  },
-  {
-    "id": "hotnews_en_ef2af765",
-    "date": "2026-12-27",
-    "ts": 1798333019000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/27/AEN20261227000600320_02_i_P2.jpg",
-    "title": "Samsung Display to unveil world's fastest OLED monitor panel at CES 2027",
-    "link": "https://en.yna.co.kr/view/AEN20261227000600320"
   }
 ]
