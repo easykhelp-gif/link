@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_1276bfca",
+    "date": "2026-12-30",
+    "ts": 1798612552000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005100320_02_i_P2.jpg",
+    "title": "หุ้นโซลร่วงกว่า 1% ในวันซื้อขายสุดท้ายของปีจากมาตรการคุมชิป",
+    "link": "https://en.yna.co.kr/view/AEN20261230005100320"
+  },
+  {
+    "id": "hotnews_th_fee61445",
+    "date": "2026-12-30",
+    "ts": 1798612515000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005700315_01_i_P2.jpg",
+    "title": "ประธานาธิบดีอี แจ-มยอง ปฏิเสธเสียงวิจารณ์ปรับลดภาษีเล็กน้อย",
+    "link": "https://en.yna.co.kr/view/AEN20261230005700315"
+  },
+  {
+    "id": "hotnews_th_a03f43a9",
+    "date": "2026-12-30",
+    "ts": 1798612357000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.ee285c662671463296718997bcc1ef19_T1.jpg",
+    "title": "คณะกรรมการการค้าที่เป็นธรรมระงับดีลควบรวม Naver-Dunamu",
+    "link": "https://www.koreaherald.com/article/10984366"
+  },
+  {
+    "id": "hotnews_th_7369f392",
+    "date": "2026-12-30",
+    "ts": 1798611120000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005300315_01_i_P2.jpg",
+    "title": "วง BESTie เตรียมดำเนินคดีหลังเพลงถูกเผยแพร่โดยไม่ได้รับอนุญาต",
+    "link": "https://en.yna.co.kr/view/AEN20261230005300315"
+  },
+  {
+    "id": "hotnews_th_7fea6a2d",
+    "date": "2026-12-30",
+    "ts": 1798610769000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.0e2f53c1db1c4ce4aceed2e2cd3be68d_T1.jpg",
+    "title": "ข้อมูลชาวต่างชาติหลุดเกาหลี แนะวิธีป้องกันตัว",
+    "link": "https://www.koreaherald.com/article/10984314"
+  },
+  {
+    "id": "hotnews_th_81f473ed",
+    "date": "2026-12-30",
+    "ts": 1798605587000,
+    "image": "https://img.yna.co.kr/photo/cms/2025/09/25/80/PCM20250925000080990_P2.jpg",
+    "title": "คณะกรรมการการแข่งขันทางการค้าเกาหลีใต้สั่งคัดค้านการควบรวมกิจการระหว่าง Naver Financial และ Dunamu",
+    "link": "https://en.yna.co.kr/view/AEN20261230003551320"
+  },
+  {
+    "id": "hotnews_th_b36d69d9",
+    "date": "2026-12-30",
+    "ts": 1798601296000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110604900006500_P2.jpg",
+    "title": "ส,ซ,บ, ตกลงเรื่องค่าแรงแล้ว",
+    "link": "https://en.yna.co.kr/view/AEN20261230004300320"
+  },
+  {
+    "id": "hotnews_th_909feffa",
+    "date": "2026-12-30",
+    "ts": 1798599625000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230002100320_01_i_P2.jpg",
+    "title": "เกาหลีใต้เลือกธนาคาร 10 แห่งเป็นผู้ดูแลสภาพคล่องตลาดวอน-หยวนปี 2027",
+    "link": "https://en.yna.co.kr/view/AEN20261230002100320"
+  },
+  {
+    "id": "hotnews_th_b13c63f7",
+    "date": "2026-12-30",
+    "ts": 1798598336000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.f58a9797296d423c9b4cc733440aa15e_T1.jpg",
+    "title": "JYP ขอโทษหลังแชร์โพสต์เท็จเรื่องฮยอนจิน Stray Kids",
+    "link": "https://www.koreaherald.com/article/10984038"
+  },
+  {
+    "id": "hotnews_th_7636886c",
+    "date": "2026-12-30",
+    "ts": 1798597831000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/rcv.YNA.20261230.PAP20261230027301009_T1.jpg",
+    "title": "พายุใหญ่ถล่มแคลิฟอร์เนีย ฝนตกหนักและหิมะทับถมสูง",
+    "link": "https://www.koreaherald.com/article/10984007"
+  },
+  {
     "id": "hotnews_th_fefa7963",
     "date": "2026-12-29",
     "ts": 1798556357000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/28/ams.V01.photo.HDN.P.20250916.P12025091608195729469008364_T1.jpg",
     "title": "อัยการเกาหลีสอบสวนบังชีฮยอก ปมโกงหุ้น IPO ของ Hybe",
     "link": "https://www.koreaherald.com/article/10981679"
-  },
-  {
-    "id": "hotnews_th_ea745a0c",
-    "date": "2026-12-27",
-    "ts": 1798408928000,
-    "image": "",
-    "title": "เสียงเตือนจากคนรุ่นใหม่เกาหลีใต้ปกป้องอิสรภาพศาล",
-    "link": "https://en.yna.co.kr/view/AEN20261228000600315"
-  },
-  {
-    "id": "hotnews_th_2400a567",
-    "date": "2026-12-27",
-    "ts": 1798408899000,
-    "image": "",
-    "title": "ส, U.N. เข้าสู่ปี 2027 ไร้เลขาธิการตัวจริง",
-    "link": "https://en.yna.co.kr/view/AEN20261228000500315"
-  },
-  {
-    "id": "hotnews_th_3b2320db",
-    "date": "2026-12-27",
-    "ts": 1798408871000,
-    "image": "",
-    "title": "พาดหัวข่าวหนังสือพิมพ์เกาหลีใต้ประจำวันที่ 28 ธันวาคม",
-    "link": "https://en.yna.co.kr/view/AEN20261228000400315"
-  },
-  {
-    "id": "hotnews_th_caeda1bc",
-    "date": "2026-12-27",
-    "ts": 1798403400000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.5cc5dc614f6e44b5831133890b9fa738_T1.jpg",
-    "title": "นักศึกษากาญจน์ในเกาหลีเดินขบวนประท้วงอย่างสงบเพื่อปกป้องตุลาการ",
-    "link": "https://www.koreaherald.com/article/10980971"
-  },
-  {
-    "id": "hotnews_th_b7a41915",
-    "date": "2026-12-27",
-    "ts": 1798403400000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.a60633e4a65e4afa87642b69baa27744_T1.jpg",
-    "title": "หนังสือใหม่เล่าเรื่องชุมชนเกาหลีในนิวโมเดลและสันติภาพ",
-    "link": "https://www.koreaherald.com/article/10980972"
-  },
-  {
-    "id": "hotnews_th_e9703bf0",
-    "date": "2026-12-27",
-    "ts": 1798374464000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/27/AEN20261227002500320_01_i_P2.jpg",
-    "title": "ประธานาธิบดีอี แจมยอง หนุนย้ายสำนักงานใหญ่ BOK ไปเมืองเซจอง",
-    "link": "https://en.yna.co.kr/view/AEN20261227002500320"
-  },
-  {
-    "id": "hotnews_th_f0ee2a3c",
-    "date": "2026-12-27",
-    "ts": 1798368703000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122709200001300_P2.jpg",
-    "title": "โซลเผชิญอากาศหนาวจัดและหิมะตกสะสมหนา",
-    "link": "https://en.yna.co.kr/view/AEN20261227002300320"
-  },
-  {
-    "id": "hotnews_th_91007e99",
-    "date": "2026-12-27",
-    "ts": 1798368168000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PYH2026122708410006000_T1.jpg",
-    "title": "เกาหลีใต้เตรียมรับมือหิมะตกหนักและอากาศหนาวจัดวันจันทร์นี้",
-    "link": "https://www.koreaherald.com/article/10981001"
-  },
-  {
-    "id": "hotnews_th_fa746207",
-    "date": "2026-12-27",
-    "ts": 1798367998000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261224.PYH2026122410760001300_T1.jpg",
-    "title": "ประธานาธิบดีอีแจมยองเร่งสร้างเรือดำน้ําพลังงานนิวเคลียร์",
-    "link": "https://www.koreaherald.com/article/10981000"
-  },
-  {
-    "id": "hotnews_th_0ec1f0a5",
-    "date": "2026-12-27",
-    "ts": 1798362049000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.1c8a0d35cbb44e1e99229352a7798cfd_T1.jpg",
-    "title": "เจ้าหน้าที่เมืองเกาหลีถูกคุมตัวในกัมพูชาปมค้ามนุษย์",
-    "link": "https://www.koreaherald.com/article/10980977"
   }
 ]

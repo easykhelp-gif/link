@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_1276bfca",
+    "date": "2026-12-30",
+    "ts": 1798612552000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005100320_02_i_P2.jpg",
+    "title": "Chứng khoán Seoul giảm hơn 1% trong phiên cuối năm",
+    "link": "https://en.yna.co.kr/view/AEN20261230005100320"
+  },
+  {
+    "id": "hotnews_vi_fee61445",
+    "date": "2026-12-30",
+    "ts": 1798612515000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005700315_01_i_P2.jpg",
+    "title": "Tổng thống Lee Jae Myung bác bỏ chỉ trích về thuế thu nhập",
+    "link": "https://en.yna.co.kr/view/AEN20261230005700315"
+  },
+  {
+    "id": "hotnews_vi_a03f43a9",
+    "date": "2026-12-30",
+    "ts": 1798612357000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.ee285c662671463296718997bcc1ef19_T1.jpg",
+    "title": "FTC chặn vụ sáp nhập Naver-Dunamu vì lo ngại độc quyền",
+    "link": "https://www.koreaherald.com/article/10984366"
+  },
+  {
+    "id": "hotnews_vi_7369f392",
+    "date": "2026-12-30",
+    "ts": 1798611120000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005300315_01_i_P2.jpg",
+    "title": "Nhóm nhạc BESTie kiện vụ phát tán nhạc trái phép",
+    "link": "https://en.yna.co.kr/view/AEN20261230005300315"
+  },
+  {
+    "id": "hotnews_vi_7fea6a2d",
+    "date": "2026-12-30",
+    "ts": 1798610769000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.0e2f53c1db1c4ce4aceed2e2cd3be68d_T1.jpg",
+    "title": "Lộ thông tin nhập cảnh tại Hàn Quốc: Cách bảo vệ bản thân",
+    "link": "https://www.koreaherald.com/article/10984314"
+  },
+  {
+    "id": "hotnews_vi_81f473ed",
+    "date": "2026-12-30",
+    "ts": 1798605587000,
+    "image": "https://img.yna.co.kr/photo/cms/2025/09/25/80/PCM20250925000080990_P2.jpg",
+    "title": "FTC Hàn Quốc bác vụ sáp nhập Naver Financial và Dunamu",
+    "link": "https://en.yna.co.kr/view/AEN20261230003551320"
+  },
+  {
+    "id": "hotnews_vi_b36d69d9",
+    "date": "2026-12-30",
+    "ts": 1798601296000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110604900006500_P2.jpg",
+    "title": "Công đoàn Samsung Biologics thông qua thỏa thuận lương mới",
+    "link": "https://en.yna.co.kr/view/AEN20261230004300320"
+  },
+  {
+    "id": "hotnews_vi_909feffa",
+    "date": "2026-12-30",
+    "ts": 1798599625000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230002100320_01_i_P2.jpg",
+    "title": "Hàn Quốc chọn 10 ngân hàng tạo lập thị trường won-nhân dân tệ",
+    "link": "https://en.yna.co.kr/view/AEN20261230002100320"
+  },
+  {
+    "id": "hotnews_vi_b13c63f7",
+    "date": "2026-12-30",
+    "ts": 1798598336000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.f58a9797296d423c9b4cc733440aa15e_T1.jpg",
+    "title": "JYP xin lỗi vì bài viết sai sự thật về Hyunjin Stray Kids",
+    "link": "https://www.koreaherald.com/article/10984038"
+  },
+  {
+    "id": "hotnews_vi_7636886c",
+    "date": "2026-12-30",
+    "ts": 1798597831000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/rcv.YNA.20261230.PAP20261230027301009_T1.jpg",
+    "title": "Bão lớn tấn công California với lượng mưa và tuyết khổng lồ",
+    "link": "https://www.koreaherald.com/article/10984007"
+  },
+  {
     "id": "hotnews_vi_fefa7963",
     "date": "2026-12-29",
     "ts": 1798556357000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/28/ams.V01.photo.HDN.P.20250916.P12025091608195729469008364_T1.jpg",
     "title": "Chủ tịch Hybe Bang Si-hyuk bị tra hỏi về vụ lừa đảo IPO",
     "link": "https://www.koreaherald.com/article/10981679"
-  },
-  {
-    "id": "hotnews_vi_ea745a0c",
-    "date": "2026-12-27",
-    "ts": 1798408928000,
-    "image": "",
-    "title": "Giới trẻ Hàn Quốc biểu tình phản đối luận tội Chánh án Jo Hee-de",
-    "link": "https://en.yna.co.kr/view/AEN20261228000600315"
-  },
-  {
-    "id": "hotnews_vi_2400a567",
-    "date": "2026-12-27",
-    "ts": 1798408899000,
-    "image": "",
-    "title": "Liên Hợp Quốc đối mặt khủng hoảng trầm trọng khi thiếu lãnh đạo",
-    "link": "https://en.yna.co.kr/view/AEN20261228000500315"
-  },
-  {
-    "id": "hotnews_vi_3b2320db",
-    "date": "2026-12-27",
-    "ts": 1798408871000,
-    "image": "",
-    "title": "Các tiêu đề chính trên báo chí Hàn Quốc ngày 28 tháng 12",
-    "link": "https://en.yna.co.kr/view/AEN20261228000400315"
-  },
-  {
-    "id": "hotnews_vi_caeda1bc",
-    "date": "2026-12-27",
-    "ts": 1798403400000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.5cc5dc614f6e44b5831133890b9fa738_T1.jpg",
-    "title": "Thế hệ sinh viên Hàn Quốc và phong trào biểu tình ôn hòa",
-    "link": "https://www.koreaherald.com/article/10980971"
-  },
-  {
-    "id": "hotnews_vi_b7a41915",
-    "date": "2026-12-27",
-    "ts": 1798403400000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.a60633e4a65e4afa87642b69baa27744_T1.jpg",
-    "title": "Cuốn sách truyền cảm hứng về cộng đồng người Hàn tại Anh",
-    "link": "https://www.koreaherald.com/article/10980972"
-  },
-  {
-    "id": "hotnews_vi_e9703bf0",
-    "date": "2026-12-27",
-    "ts": 1798374464000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/27/AEN20261227002500320_01_i_P2.jpg",
-    "title": "Tổng thống Lee Jae Myung yêu cầu BOK ủng hộ chuyển trụ sở",
-    "link": "https://en.yna.co.kr/view/AEN20261227002500320"
-  },
-  {
-    "id": "hotnews_vi_f0ee2a3c",
-    "date": "2026-12-27",
-    "ts": 1798368703000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122709200001300_P2.jpg",
-    "title": "Seoul tuyết rơi dày và rét đậm trong ngày chủ nhật",
-    "link": "https://en.yna.co.kr/view/AEN20261227002300320"
-  },
-  {
-    "id": "hotnews_vi_91007e99",
-    "date": "2026-12-27",
-    "ts": 1798368168000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PYH2026122708410006000_T1.jpg",
-    "title": "Hàn Quốc đối mặt với thời tiết giá lạnh và tuyết rơi dày",
-    "link": "https://www.koreaherald.com/article/10981001"
-  },
-  {
-    "id": "hotnews_vi_fa746207",
-    "date": "2026-12-27",
-    "ts": 1798367998000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261224.PYH2026122410760001300_T1.jpg",
-    "title": "Tổng thống Lee thúc đẩy đóng tàu ngầm hạt nhân trước 2030",
-    "link": "https://www.koreaherald.com/article/10981000"
-  },
-  {
-    "id": "hotnews_vi_0ec1f0a5",
-    "date": "2026-12-27",
-    "ts": 1798362049000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.1c8a0d35cbb44e1e99229352a7798cfd_T1.jpg",
-    "title": "Quan chức Gyeongju bị bắt tại Campuchia vì buôn người",
-    "link": "https://www.koreaherald.com/article/10980977"
   }
 ]
