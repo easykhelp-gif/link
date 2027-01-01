@@ -1,5 +1,29 @@
 [
   {
+    "id": "hotnews_en_2687fc64",
+    "date": "2027-01-01",
+    "ts": 1798800364000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072203960001300_P2.jpg",
+    "title": "Volvo Car Korea says clients' personal data possibly leaked in hacking attack",
+    "link": "https://en.yna.co.kr/view/AEN20270101003900315"
+  },
+  {
+    "id": "hotnews_en_e233d4b3",
+    "date": "2027-01-01",
+    "ts": 1798798086000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101002651315_01_i_P2.jpg",
+    "title": "N.K. leader calls for more 'vigorous struggle' at New Year's celebrations",
+    "link": "https://en.yna.co.kr/view/AEN20270101002651315"
+  },
+  {
+    "id": "hotnews_en_a2f371c5",
+    "date": "2027-01-01",
+    "ts": 1798788559000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.9665f2c066524c82889b5f30d373b10e_T1.jpg",
+    "title": "From Kenya to S. Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
+    "link": "https://www.koreaherald.com/article/10986030"
+  },
+  {
     "id": "hotnews_en_07dc8235",
     "date": "2027-01-01",
     "ts": 1798786801000,
@@ -112,12 +136,36 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206494"
   },
   {
+    "id": "hotnews_en_4113c4bf",
+    "date": "2027-01-01",
+    "ts": 1798775788000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.c7d0c07fbeb7477f8e2a4e19f4c5f5e2_T1.jpg",
+    "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+    "link": "https://www.koreaherald.com/article/10985967"
+  },
+  {
     "id": "hotnews_en_ceea0270",
     "date": "2027-01-01",
     "ts": 1798774686000,
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218090150_31_k.jpg",
     "title": "BTS Thanks Fans in New Year’s Message, Looks Ahead to 2027 Activities",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206493"
+  },
+  {
+    "id": "hotnews_en_9330a368",
+    "date": "2027-01-01",
+    "ts": 1798774212000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261222121841_20_k.jpg",
+    "title": "N. Korean Leader Voices Support for Cuba after US Strikes",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206492"
+  },
+  {
+    "id": "hotnews_en_bed6f337",
+    "date": "2027-01-01",
+    "ts": 1798773961000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.a92900891e594d02ad47ec9a7c6f284f_T1.png",
+    "title": "BTS promises more memories with fans in 2027",
+    "link": "https://www.koreaherald.com/article/10985959"
   },
   {
     "id": "hotnews_en_1990c9ea",
@@ -142,6 +190,14 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.4e411e71b5a44b40b5dee0ba48a3e0b4_T1.jpg",
     "title": "SK Telecom CEO vows to accelerate AI shift in telecom business",
     "link": "https://www.koreaherald.com/article/10985949"
+  },
+  {
+    "id": "hotnews_en_79432d97",
+    "date": "2027-01-01",
+    "ts": 1798771577000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.5f64c636382045afbaeb6ce4320381c0_T1.jpg",
+    "title": "Korea's monthly exports hit $141.3b in December on record chip sales",
+    "link": "https://www.koreaherald.com/article/10985947"
   },
   {
     "id": "hotnews_en_26c6bfdf",
@@ -176,12 +232,28 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206490"
   },
   {
+    "id": "hotnews_en_2f7b0b40",
+    "date": "2027-01-01",
+    "ts": 1798767495000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.6f4f9f63f7ac4cdb8d2cc2798ea02705_T1.jpg",
+    "title": "Seven out of 10 Korean Ph.D. holders in US unwilling to return home: survey",
+    "link": "https://www.koreaherald.com/article/10985922"
+  },
+  {
     "id": "hotnews_en_1df4ffc4",
     "date": "2027-01-01",
     "ts": 1798766491000,
     "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123010840001300_P2.jpg",
     "title": "Seven out of 10 S. Korean Ph.D. holders in U.S. unwilling to return home: survey",
     "link": "https://en.yna.co.kr/view/AEN20270101001600320"
+  },
+  {
+    "id": "hotnews_en_418a7669",
+    "date": "2027-01-01",
+    "ts": 1798763337000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111350001300_P2.jpg",
+    "title": "Lee vows to address economic polarization in New Year's address",
+    "link": "https://en.yna.co.kr/view/AEN20261231007751315"
   },
   {
     "id": "hotnews_en_df2f8a02",
@@ -326,77 +398,5 @@
     "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261231120010_74_j.jpg",
     "title": "Gov’t Selects Busan, Incheon as Candidates to Host 2 Domed Stadiums",
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206489"
-  },
-  {
-    "id": "hotnews_en_433a65e1",
-    "date": "2026-12-31",
-    "ts": 1798707604000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107390001300_P2.jpg",
-    "title": "Seoul to lift gasoline price cap from January",
-    "link": "https://en.yna.co.kr/view/AEN20261231004700320"
-  },
-  {
-    "id": "hotnews_en_a5ca91fb",
-    "date": "2026-12-31",
-    "ts": 1798706053000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/31/AEN20261231007800320_01_i_P2.jpg",
-    "title": "Watchdog urges financial sector to remain alert over hacks during holidays",
-    "link": "https://en.yna.co.kr/view/AEN20261231007800320"
-  },
-  {
-    "id": "hotnews_en_f1ac819c",
-    "date": "2026-12-31",
-    "ts": 1798705928000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261231031128_51_e.jpg",
-    "title": "Nation to Ring in New Year with Freezing Cold, Plus Rain or Snow",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206487"
-  },
-  {
-    "id": "hotnews_en_86eb522f",
-    "date": "2026-12-31",
-    "ts": 1798704220000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/31/AEN20261231007600315_01_i_P2.jpg",
-    "title": "Yonhap News Summary",
-    "link": "https://en.yna.co.kr/view/AEN20261231007600315"
-  },
-  {
-    "id": "hotnews_en_1c000816",
-    "date": "2026-12-31",
-    "ts": 1798704157000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202112/211227010808_40.jpg",
-    "title": "Some 12,200 Police Officers to Patrol New Year’s Holiday Crowds at over 300 Locations",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206486"
-  },
-  {
-    "id": "hotnews_en_3340af48",
-    "date": "2026-12-31",
-    "ts": 1798704002000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122803160001300_P2.jpg",
-    "title": "Gov't to tackle economic polarization, foster new growth engines in 2027",
-    "link": "https://en.yna.co.kr/view/AEN20261231006200320"
-  },
-  {
-    "id": "hotnews_en_ff505690",
-    "date": "2026-12-31",
-    "ts": 1798702918000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123110940001300_P2.jpg",
-    "title": "University student coalition threatens to hold another rally next week over chief justice impeachment",
-    "link": "https://en.yna.co.kr/view/AEN20261231006300315"
-  },
-  {
-    "id": "hotnews_en_8cef1196",
-    "date": "2026-12-31",
-    "ts": 1798701449000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-a.v1.20261231.b01d2dc81120421d8663224066492482_T1.jpg",
-    "title": "Who were Korea's top TV entertainers of 2026?",
-    "link": "https://www.koreaherald.com/article/10985607"
-  },
-  {
-    "id": "hotnews_en_f0f2d411",
-    "date": "2026-12-31",
-    "ts": 1798701049000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/31/AEN20261231005051315_04_i_P2.jpg",
-    "title": "Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
-    "link": "https://en.yna.co.kr/view/AEN20261231005051315"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "id": "hotnews_vi_2687fc64",
+    "date": "2027-01-01",
+    "ts": 1798800364000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072203960001300_P2.jpg",
+    "title": "Volvo Car Korea đối mặt nguy cơ lộ thông tin khách hàng do hacker",
+    "link": "https://en.yna.co.kr/view/AEN20270101003900315"
+  },
+  {
+    "id": "hotnews_vi_e233d4b3",
+    "date": "2027-01-01",
+    "ts": 1798798086000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101002651315_01_i_P2.jpg",
+    "title": "Triều Tiên tổ chức mừng năm mới và kêu gọi đấu tranh mạnh mẽ hơn",
+    "link": "https://en.yna.co.kr/view/AEN20270101002651315"
+  },
+  {
+    "id": "hotnews_vi_a2f371c5",
+    "date": "2027-01-01",
+    "ts": 1798788559000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.9665f2c066524c82889b5f30d373b10e_T1.jpg",
+    "title": "Thế giới chào đón năm mới 2027 với pháo hoa và hòa bình",
+    "link": "https://www.koreaherald.com/article/10986030"
+  },
+  {
     "id": "hotnews_vi_07dc8235",
     "date": "2027-01-01",
     "ts": 1798786801000,
@@ -8,12 +32,44 @@
     "link": "https://www.koreaherald.com/article/10985653"
   },
   {
+    "id": "hotnews_vi_5bbbc9d0",
+    "date": "2027-01-01",
+    "ts": 1798786800000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.1fabacdfbadb43938c90ca7949f52843_T1.jpg",
+    "title": "AI thay đổi thị trường việc làm và giáo dục tại Hàn Quốc",
+    "link": "https://www.koreaherald.com/article/10985353"
+  },
+  {
+    "id": "hotnews_vi_10d71f11",
+    "date": "2027-01-01",
+    "ts": 1798786800000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261230.c1ff0c8ea9ea48f1b59320d2882a810c_T1.jpg",
+    "title": "Whisky Nhật Bản ngược dòng thị trường đồ uống tại Hàn Quốc",
+    "link": "https://www.koreaherald.com/article/10985282"
+  },
+  {
     "id": "hotnews_vi_bcbf862e",
     "date": "2027-01-01",
     "ts": 1798782853000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101002600315_01_i_P2.jpg",
     "title": "Lãnh đạo Triều Tiên kêu gọi đấu tranh mạnh mẽ hơn dịp năm mới",
     "link": "https://en.yna.co.kr/view/AEN20270101002600315"
+  },
+  {
+    "id": "hotnews_vi_88c51b45",
+    "date": "2027-01-01",
+    "ts": 1798779600000,
+    "image": "",
+    "title": "Điểm lại các sự kiện lịch sử Hàn Quốc ngày hôm nay",
+    "link": "https://en.yna.co.kr/view/AEN20270101001500320"
+  },
+  {
+    "id": "hotnews_vi_e89f8cb2",
+    "date": "2027-01-01",
+    "ts": 1798779245000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.0a17a91f1a8d4157b313bf234e8067c0_T1.jpg",
+    "title": "Chủ tịch Shinsegae dự tiệc năm mới của ông Trump tại Mar-a-Lago",
+    "link": "https://www.koreaherald.com/article/10985984"
   },
   {
     "id": "hotnews_vi_1349f2a4",
@@ -32,6 +88,14 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206494"
   },
   {
+    "id": "hotnews_vi_4113c4bf",
+    "date": "2027-01-01",
+    "ts": 1798775788000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.c7d0c07fbeb7477f8e2a4e19f4c5f5e2_T1.jpg",
+    "title": "Kim Jong-un ca ngợi tên lửa phòng không Triều Tiên",
+    "link": "https://www.koreaherald.com/article/10985967"
+  },
+  {
     "id": "hotnews_vi_ceea0270",
     "date": "2027-01-01",
     "ts": 1798774686000,
@@ -40,12 +104,28 @@
     "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206493"
   },
   {
+    "id": "hotnews_vi_bed6f337",
+    "date": "2027-01-01",
+    "ts": 1798773961000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.a92900891e594d02ad47ec9a7c6f284f_T1.png",
+    "title": "BTS hứa hẹn thêm nhiều kỷ niệm đẹp với người hâm mộ vào năm 2027",
+    "link": "https://www.koreaherald.com/article/10985959"
+  },
+  {
     "id": "hotnews_vi_1990c9ea",
     "date": "2027-01-01",
     "ts": 1798772650000,
     "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101001800320_01_i_P2.jpg",
     "title": "Ngành chip Hàn Quốc tiếp tục tăng trưởng vào năm 2027",
     "link": "https://en.yna.co.kr/view/AEN20270101001800320"
+  },
+  {
+    "id": "hotnews_vi_79432d97",
+    "date": "2027-01-01",
+    "ts": 1798771577000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/01/news-p.v1.20270101.5f64c636382045afbaeb6ce4320381c0_T1.jpg",
+    "title": "Xuất khẩu tháng 12 của Hàn Quốc đạt kỷ lục 141,3 tỷ USD",
+    "link": "https://www.koreaherald.com/article/10985947"
   },
   {
     "id": "hotnews_vi_26c6bfdf",
@@ -318,85 +398,5 @@
     "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005152320_03_i_P2.jpg",
     "title": "Chứng khoán Seoul giảm hơn 1% trong phiên cuối năm",
     "link": "https://en.yna.co.kr/view/AEN20261230005152320"
-  },
-  {
-    "id": "hotnews_vi_1276bfca",
-    "date": "2026-12-30",
-    "ts": 1798612552000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005100320_02_i_P2.jpg",
-    "title": "Chứng khoán Seoul giảm hơn 1% trong phiên cuối năm",
-    "link": "https://en.yna.co.kr/view/AEN20261230005100320"
-  },
-  {
-    "id": "hotnews_vi_fee61445",
-    "date": "2026-12-30",
-    "ts": 1798612515000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005700315_01_i_P2.jpg",
-    "title": "Tổng thống Lee Jae Myung bác bỏ chỉ trích về thuế thu nhập",
-    "link": "https://en.yna.co.kr/view/AEN20261230005700315"
-  },
-  {
-    "id": "hotnews_vi_a03f43a9",
-    "date": "2026-12-30",
-    "ts": 1798612357000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.ee285c662671463296718997bcc1ef19_T1.jpg",
-    "title": "FTC chặn vụ sáp nhập Naver-Dunamu vì lo ngại độc quyền",
-    "link": "https://www.koreaherald.com/article/10984366"
-  },
-  {
-    "id": "hotnews_vi_7369f392",
-    "date": "2026-12-30",
-    "ts": 1798611120000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005300315_01_i_P2.jpg",
-    "title": "Nhóm nhạc BESTie kiện vụ phát tán nhạc trái phép",
-    "link": "https://en.yna.co.kr/view/AEN20261230005300315"
-  },
-  {
-    "id": "hotnews_vi_7fea6a2d",
-    "date": "2026-12-30",
-    "ts": 1798610769000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.0e2f53c1db1c4ce4aceed2e2cd3be68d_T1.jpg",
-    "title": "Lộ thông tin nhập cảnh tại Hàn Quốc: Cách bảo vệ bản thân",
-    "link": "https://www.koreaherald.com/article/10984314"
-  },
-  {
-    "id": "hotnews_vi_81f473ed",
-    "date": "2026-12-30",
-    "ts": 1798605587000,
-    "image": "https://img.yna.co.kr/photo/cms/2025/09/25/80/PCM20250925000080990_P2.jpg",
-    "title": "FTC Hàn Quốc bác vụ sáp nhập Naver Financial và Dunamu",
-    "link": "https://en.yna.co.kr/view/AEN20261230003551320"
-  },
-  {
-    "id": "hotnews_vi_b36d69d9",
-    "date": "2026-12-30",
-    "ts": 1798601296000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110604900006500_P2.jpg",
-    "title": "Công đoàn Samsung Biologics thông qua thỏa thuận lương mới",
-    "link": "https://en.yna.co.kr/view/AEN20261230004300320"
-  },
-  {
-    "id": "hotnews_vi_909feffa",
-    "date": "2026-12-30",
-    "ts": 1798599625000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230002100320_01_i_P2.jpg",
-    "title": "Hàn Quốc chọn 10 ngân hàng tạo lập thị trường won-nhân dân tệ",
-    "link": "https://en.yna.co.kr/view/AEN20261230002100320"
-  },
-  {
-    "id": "hotnews_vi_b13c63f7",
-    "date": "2026-12-30",
-    "ts": 1798598336000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.f58a9797296d423c9b4cc733440aa15e_T1.jpg",
-    "title": "JYP xin lỗi vì bài viết sai sự thật về Hyunjin Stray Kids",
-    "link": "https://www.koreaherald.com/article/10984038"
-  },
-  {
-    "id": "hotnews_vi_7636886c",
-    "date": "2026-12-30",
-    "ts": 1798597831000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/rcv.YNA.20261230.PAP20261230027301009_T1.jpg",
-    "title": "Bão lớn tấn công California với lượng mưa và tuyết khổng lồ",
-    "link": "https://www.koreaherald.com/article/10984007"
   }
 ]
