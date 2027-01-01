@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_vi_07dc8235",
+    "date": "2027-01-01",
+    "ts": 1798786801000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.165d26db10d94cc29800bc7cd538845b_T1.jpg",
+    "title": "Vai trò của nhà nước Hàn Quốc trong kỷ nguyên AI",
+    "link": "https://www.koreaherald.com/article/10985653"
+  },
+  {
+    "id": "hotnews_vi_bcbf862e",
+    "date": "2027-01-01",
+    "ts": 1798782853000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101002600315_01_i_P2.jpg",
+    "title": "Lãnh đạo Triều Tiên kêu gọi đấu tranh mạnh mẽ hơn dịp năm mới",
+    "link": "https://en.yna.co.kr/view/AEN20270101002600315"
+  },
+  {
+    "id": "hotnews_vi_1349f2a4",
+    "date": "2027-01-01",
+    "ts": 1798779194000,
+    "image": "https://img.yna.co.kr/photo/cms/2023/12/26/39/PCM20231226000339990_P2.jpg",
+    "title": "Lộ thông tin cá nhân của sinh viên và giảng viên SNU do hack",
+    "link": "https://en.yna.co.kr/view/AEN20270101002500320"
+  },
+  {
+    "id": "hotnews_vi_18d2800d",
+    "date": "2027-01-01",
+    "ts": 1798775917000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261231102623_1_k.jpg",
+    "title": "Trump tăng thuế xe hơi Canada lên 35%",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206494"
+  },
+  {
+    "id": "hotnews_vi_ceea0270",
+    "date": "2027-01-01",
+    "ts": 1798774686000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218090150_31_k.jpg",
+    "title": "BTS gửi lời cảm ơn người hâm mộ và hướng tới năm 2027",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206493"
+  },
+  {
+    "id": "hotnews_vi_1990c9ea",
+    "date": "2027-01-01",
+    "ts": 1798772650000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101001800320_01_i_P2.jpg",
+    "title": "Ngành chip Hàn Quốc tiếp tục tăng trưởng vào năm 2027",
+    "link": "https://en.yna.co.kr/view/AEN20270101001800320"
+  },
+  {
+    "id": "hotnews_vi_26c6bfdf",
+    "date": "2027-01-01",
+    "ts": 1798768883000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/01/AEN20270101001700315_01_i_P2.jpg",
+    "title": "Kim Jong-un tuyên bố đạt đột phá về tên lửa phòng không",
+    "link": "https://en.yna.co.kr/view/AEN20270101001700315"
+  },
+  {
+    "id": "hotnews_vi_d167a931",
+    "date": "2027-01-01",
+    "ts": 1798767871000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202608/260809050656_13_k.jpg",
+    "title": "Tổng thống Lee cam kết dốc sức giải quyết phân cực xã hội",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206490"
+  },
+  {
+    "id": "hotnews_vi_1df4ffc4",
+    "date": "2027-01-01",
+    "ts": 1798766491000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123010840001300_P2.jpg",
+    "title": "70% tiến sĩ Hàn Quốc tại Mỹ không muốn về nước",
+    "link": "https://en.yna.co.kr/view/AEN20270101001600320"
+  },
+  {
+    "id": "hotnews_vi_1f17247f",
+    "date": "2026-12-31",
+    "ts": 1798755994000,
+    "image": "https://img.yna.co.kr/photo/yna/YH/2018/11/07/PYH2018110702310004200_P2.jpg",
+    "title": "Kim Jong-un ủng hộ chủ quyền của Cuba trước Mỹ",
+    "link": "https://en.yna.co.kr/view/AEN20270101000300315"
+  },
+  {
     "id": "hotnews_vi_9379040d",
     "date": "2026-12-31",
     "ts": 1798716753000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/rcv.YNA.20261230.PAP20261230027301009_T1.jpg",
     "title": "Bão lớn tấn công California với lượng mưa và tuyết khổng lồ",
     "link": "https://www.koreaherald.com/article/10984007"
-  },
-  {
-    "id": "hotnews_vi_fefa7963",
-    "date": "2026-12-29",
-    "ts": 1798556357000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.93ec308f55bb4967935433ffdeddfd19_T1.png",
-    "title": "Nhân viên Lush Korea năng động gây chú ý trên mạng xã hội",
-    "link": "https://www.koreaherald.com/article/10983490"
-  },
-  {
-    "id": "hotnews_vi_fbeb2351",
-    "date": "2026-12-29",
-    "ts": 1798551484000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/29/rcv.YNA.20261228.PYH2026122807560001300_T1.jpg",
-    "title": "Quy định mới về cách tái chế hộp sữa tại Hàn Quốc",
-    "link": "https://www.koreaherald.com/article/10983485"
-  },
-  {
-    "id": "hotnews_vi_f6049c6c",
-    "date": "2026-12-29",
-    "ts": 1798548418000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915690001300_P2.jpg",
-    "title": "Tòa án Hiến pháp mở phiên chuẩn bị luận tội Chánh án Jo Hee-de",
-    "link": "https://en.yna.co.kr/view/AEN20261229002255315"
-  },
-  {
-    "id": "hotnews_vi_a4cf1f95",
-    "date": "2026-12-29",
-    "ts": 1798540206000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/29/AEN20261229009600315_01_i_P2.jpg",
-    "title": "Lộ thông tin cá nhân của gần 400.000 người nước ngoài tại Hàn Quốc",
-    "link": "https://en.yna.co.kr/view/AEN20261229009600315"
-  },
-  {
-    "id": "hotnews_vi_37f693a2",
-    "date": "2026-12-29",
-    "ts": 1798532045000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.9dcf0d104e0e486381d43d6a586d3299_T1.png",
-    "title": "Karina (Aespa) và V (BTS) dẫn đầu sao K-pop trong top 100 gương mặt đẹp",
-    "link": "https://www.koreaherald.com/article/10983328"
-  },
-  {
-    "id": "hotnews_vi_edfcd680",
-    "date": "2026-12-29",
-    "ts": 1798531644000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.b1be2e2e342645b8bbbc2d5c68554b4f_T1.jpg",
-    "title": "Vụ bắt giữ quan chức Gyeongju và rủi ro lao động thời vụ",
-    "link": "https://www.koreaherald.com/article/10983318"
-  },
-  {
-    "id": "hotnews_vi_90555a87",
-    "date": "2026-12-29",
-    "ts": 1798530709000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261229044918_23_e.jpg",
-    "title": "Văn phòng Tổng thống đề xuất nâng mức thuế thu nhập",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206451"
-  },
-  {
-    "id": "hotnews_vi_32716eaf",
-    "date": "2026-12-29",
-    "ts": 1798530588000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/29/AEN20261229007800315_02_i_P2.jpg",
-    "title": "Không kích Cuba khiến Triều Tiên thêm hoài nghi Mỹ",
-    "link": "https://en.yna.co.kr/view/AEN20261229007800315"
-  },
-  {
-    "id": "hotnews_vi_956d7f36",
-    "date": "2026-12-29",
-    "ts": 1798528949000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052614110001300_P2.jpg",
-    "title": "Hàn - Mỹ đẩy nhanh thỏa thuận nhiên liệu tàu ngầm hạt nhân",
-    "link": "https://en.yna.co.kr/view/AEN20261229007200315"
-  },
-  {
-    "id": "hotnews_vi_35455620",
-    "date": "2026-12-29",
-    "ts": 1798528200000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.ea6bf92abab842c69d07c8b836db1767_T1.png",
-    "title": "Hải quan Hàn Quốc phát hiện tội phạm tài chính thương mại",
-    "link": "https://www.koreaherald.com/article/10983247"
   }
 ]
