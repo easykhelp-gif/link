@@ -425,6 +425,30 @@
     return re.test(text);
   }
 
+  const NEW_NOUN_RE = new RegExp('(?:^|[\\s,])새\\s+(?:(?:하얀|흰|검은|까만|빨간|노란|파란|초록|은|검정|빨강|노랑)색?\\s+)?' +
+    '(?:집안|집|아파트|주택|건물|방|가게|사무실|회사|직장|학교|자동차|승용차|외제차|스포츠카|오토바이|바이크|자전거|트럭|버스|포르쉐|벤츠|차|' +
+    '옷|신발|구두|운동화|양복|정장|드레스|모자|안경|시계|반지|목걸이|신랑|신부|신|가방|지갑|핸드폰|휴대폰|휴대전화|스마트폰|폰|컴퓨터|노트북|냉장고|세탁기|' +
+    '침대|이불|가구|책|칼|열쇠|지폐|돈|물건|그릇|장난감|출발|시작|일자리|일|남자친구|여자친구|남친|여친|친구|애인|연인|남편|아내|엄마|아빠|가족|식구|이웃|선생님|' +
+    '해|날|아침|사람|생명|것|거|아기|이빨|치아|이(?=가?\\s*(?:나|났|자라|돋))|머리\\s*(?:스타일|모양)|길|문|계약|통장|카드|인생|삶)' +
+    '(?!(?:에|으로|로)\\s*(?:안으로\\s*|안에\\s*)?(?:들어오는|들어온|날아|날라|앉|부딪|똥))' +
+    '(?=$|[\\s,]|이|가|을|를|은|는|도|에|의|으로|로|랑|와|과|만|까지|처럼)', 'g');
+
+  const CAR_BUY_KO = /(?:^|[\s,])(?:자동차|승용차|외제차|수입차|스포츠카|슈퍼카|트럭|오토바이|포르쉐|포르셰|벤츠|아우디|페라리|람보르기니|차)(?:를|을)?\s*(?:(?:한\s*대|두\s*대|새로|바로|직접|드디어|결국|싸게|비싸게|그냥|현금으로|할부로|망설이지\s*않고|망설임\s*없이|고민\s*없이|큰맘\s*먹고|매장에서|대리점에서)\s*){0,3}(?:샀|사는(?=\s*(?:꿈|거|것|$))|사서|산\s*꿈|구입하|구입했|구입해|구매하|구매했|구매해|계약하|계약했|계약해|뽑았|뽑는)/;
+  const CAR_BUY_KO_NOT = /중고|장난감|못\s*(?:샀|사)|안\s*(?:샀|사)|사지\s*(?:못|않)|(?:친구|남편|아내|엄마|아빠|어머니|아버지|동생|오빠|형|누나|언니|남자친구|여자친구|애인|누가|누군가|사람|이웃|동료)(?:가|이|는|은|께서)\s/;
+  const CAR_WORD_EN = '(?:car|suv|truck|motorcycle|motorbike|porsche|ferrari|lamborghini|mercedes|bmw)';
+  const CAR_BUY_EN = new RegExp('(?:\\bi\\s+(?:just\\s+|finally\\s+|suddenly\\s+)?(?:bought|purchased)|^\\s*(?:i\\s+)?(?:dream(?:ed|t|ing)?\\s+(?:of|about)\\s+|i\\s+was\\s+)?(?:buying|purchasing))\\s+(?:myself\\s+)?(?:an?\\s+|the\\s+|my\\s+)?(?:[a-z-]+\\s+){0,3}?' + CAR_WORD_EN + '\\b(?!\\s+(?:seat|wash|key|keys|part|parts|insurance))', 'i');
+  const CAR_BUY_EN_NOT = /\b(?:used|second[- ]?hand|toy|for\s+(?:my|his|her)|from\s+(?:my|his|her))\b/i;
+  const CAR_BUY_TH = /(?:ซื้อ|ออก)รถ(?!เข็น|ของเล่น|มือสอง)/;
+  const CAR_BUY_TH_NOT = /มือสอง|ของเล่น|ไม่ได้ซื้อ|ไม่ซื้อ|อยากซื้อ|(?:เพื่อน|พ่อ|แม่|แฟน|พี่|น้อง|สามี|ภรรยา|เมีย|ผัว|เขา)\s*(?:ซื้อ|ออก)/;
+  const CAR_BUY_VI = /(?:^|[\s,])mua\s+(?:được\s+)?(?:(?:một|1)\s+)?(?:chiếc\s+|cái\s+)?(?:xe|ô\s*tô|oto)(?=$|[\s,])(?!\s+(?:đạp|lăn|đẩy|đồ\s+chơi|cũ))/i;
+  const CAR_BUY_VI_NOT = /(?:^|[\s,])(?:không|chưa|muốn|định)\s+mua|xe\s+(?:\S+\s+)?cũ|đồ\s+chơi|(?:bạn\s+(?:tôi|trai|gái|mình|em)|bố|mẹ|chồng|vợ|anh\s+trai|chị\s+gái|người)\s+(?:\S+\s+){0,2}mua/i;
+  function isCarBought(s) {
+    return (CAR_BUY_KO.test(s) && !CAR_BUY_KO_NOT.test(s)) ||
+      (CAR_BUY_EN.test(s) && !CAR_BUY_EN_NOT.test(s)) ||
+      (CAR_BUY_TH.test(s) && !CAR_BUY_TH_NOT.test(s)) ||
+      (CAR_BUY_VI.test(s) && !CAR_BUY_VI_NOT.test(s));
+  }
+
   const WORD_META_CACHE = Object.create(null);
   function getWordMeta(word) {
     let meta = WORD_META_CACHE[word];
@@ -545,7 +569,7 @@
     if (kind === 'sym' && symKo === '말·백마') return applyMask(t, MASKS.HORSE_SPEECH);
     if (kind === 'sym' && symKo === '손·발·얼굴') {
       return applyMask(applyMask(applyMask(t, MASKS.SHIP_STOMACH), MASKS.BRIDGE_LEG), MASKS.RAINBOW_BRIDGE)
-        .replace(/발을\s*헛디|발을\s*동동|발이\s*안\s*떨어|두\s*손으로|두\s*팔을|รองเท้า|มือถือ/g, m => ' '.repeat(m.length));
+        .replace(/발을\s*헛디|발을\s*동동|발이\s*안\s*떨어|두\s*손으로|두\s*팔을|รองเท้า|มือถือ|มือสอง/g, m => ' '.repeat(m.length));
     }
     if (kind === 'sym' && symKo === '개·강아지') {
       return applyMask(t, MASKS.COUNT_GAE).replace(/(?:^|[\s,])(?:chó\s+sói|cho\s+soi)(?=$|[\s,])/gi, m => ' '.repeat(m.length));
@@ -583,8 +607,9 @@
       return t.replace(/\b(?:fingernails?|toenails?|nails?|hair|teeth|tooth|eyelash(?:es)?|eyebrows?|skin|scabs?|fingers?|toes?|hands?|feet|foot|arms?|legs?|ears?|nose|lips?|limbs?)\s+(?:were\s+|was\s+|are\s+|is\s+)?(?:falling|fell|fall|falls|dropped|dropping)\s+(?:off|out)\b|\bfalling\s+out\b|\bfell\s+off\s+(?:my\s+|a\s+|the\s+)?(?:bike|bicycle|motorcycle|scooter|horse)\b|(?:손톱|발톱|머리카락|속눈썹|눈썹|딱지|각질|피부|살점|이빨|치아|손가락|발가락|귀|코)(?:이|가|들|들이)?\s*(?:다\s*|막\s*|계속\s*)?떨어[지졌져]/gi, m => ' '.repeat(m.length));
     }
     if (kind === 'sym' && symKo === '자동차') {
-      return t.replace(/차\s*마시|차를\s*마시|차\s*한\s*잔|녹차|홍차|보리차|유자차|밥상\s*차리|차리는|차이는|발로\s*차|차였/g, m => ' '.repeat(m.length));
+      return t.replace(/차(?:를)?\s*마[시셨셔신]|차\s*한\s*잔|녹차|홍차|보리차|유자차|밥상\s*차리|차리는|차이는|발로\s*차|차였/g, m => ' '.repeat(m.length));
     }
+    if (kind === 'sym' && symKo === '비행기') return t.replace(/(?:비행기|제트기|전투기|헬기|헬리콥터)\s*(?:처럼|마냥)|\b(?:seats?|back|inside|shaped|looked|looks|was|felt)\s+like\s+(?:in\s+)?(?:an?\s+)?(?:small\s+|fighter\s+|private\s+)?(?:jet|plane|airplane|helicopter)\b|เหมือน(?:กับ)?เครื่องบิน(?:เจ็ต|รบ)?|giống\s+(?:như\s+)?(?:chiếc\s+)?máy\s+bay/gi, m => ' '.repeat(m.length));
     if (kind === 'sym' && symKo === '다리·터널') return applyMask(t, MASKS.RAINBOW_BRIDGE);
     if (kind === 'sym' && symKo === '과일') {
       let ft = applyMask(t, MASKS.APOLOGY);
@@ -893,6 +918,11 @@
         out.act.push('잃었다');
       }
     }
+    if (isCarBought(carSrc)) {
+      if (!out.sym.includes('자동차')) out.sym.push('자동차');
+      if (!out.act.includes('받았다')) out.act.push('받았다');
+      if (!/계약서|서류|문서|도장|서명|사인|contract|document|สัญญา|เอกสาร|hợp đồng|giấy tờ/i.test(t)) out.sym = out.sym.filter(s => s !== '문서·계약서');
+    }
     if (matchNounVerb(t, 'person_kill', ['사람', '누군가', '남', '아빠', '엄마', '친구', '적', '괴한', '도둑'], KO_VERB_FORMS.kill, true)) {
       if (!out.sym.includes('죽음·장례')) out.sym.push('죽음·장례');
       if (!out.act.includes('죽였다')) out.act.push('죽였다');
@@ -975,7 +1005,7 @@
     }
     if (!out.sym.includes('새')) {
       const bSrc = maskAllForKind(t, 'sym', '새')
-        .replace(/(?:^|[\s,])새\s+(?:집|차|옷|신발|양복|신|가방|지갑|출발|시작|일|친구|해|날|아침|사람|생명|것|거|신랑|신부|아기|집안)(?=$|[\s,]|이|가|을|를|은|는|도|에|의)/g, m => ' '.repeat(m.length));
+        .replace(NEW_NOUN_RE, m => ' '.repeat(m.length));
       if (/(?:^|[\s,])새(?:가|를|는|도|와|랑)?(?=$|[\s,])/.test(bSrc)) out.sym.push('새');
     }
     if (!out.sym.includes('배')) {

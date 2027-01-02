@@ -1032,6 +1032,11 @@
       th: { label: 'ขึ้นเครื่องบินมุ่งหน้าสู่จุดหมาย', one: 'การขึ้นเครื่องบินอย่างมั่นคงสื่อถึงการย้ายงาน การเดินทาง หรือการก้าวสู่เวทีใหม่ที่ราบรื่น', act: 'เตรียมเอกสารและสิ่งจำเป็นสำหรับความเปลี่ยนแปลงที่กำลังจะมาถึงให้พร้อม' },
       vi: { label: 'Lên máy bay hướng tới đích mới', one: 'Lên máy bay ổn định báo hiệu bước chuyển sang môi trường mới như công việc mới, chuyến đi hoặc dự án lớn.', act: 'Chuẩn bị chu đáo giấy tờ và hành trang cho giai đoạn chuyển đổi.' },
     },
+    '자동차::새 자동차를 얻거나 선물 받음': {
+      en: { label: 'Getting a New Car', one: 'Buying or being given a new car is read as a good sign: a new role or a solid way to earn is coming your way.', act: 'Put a new role or tool you recently took on to real use today.' },
+      th: { label: 'ได้รถคันใหม่', one: 'การซื้อหรือได้รับรถคันใหม่ถือเป็นฝันดี สื่อถึงหน้าที่ใหม่หรือช่องทางทำมาหากินที่มั่นคง', act: 'วันนี้ลองใช้หน้าที่หรือเครื่องมือใหม่ที่เพิ่งได้มาให้เต็มที่' },
+      vi: { label: 'Có xe mới', one: 'Mua hoặc được tặng xe mới được xem là điềm lành: một vai trò mới hoặc phương tiện làm ăn vững chắc đang đến.', act: 'Hôm nay hãy tận dụng vai trò hoặc công cụ mới mà bạn vừa nhận.' },
+    },
     '비행기::비행기가 추락·고장·비상착륙함': {
       en: { label: 'Crash / Malfunction / Emergency Landing', one: 'An airplane crashing or making an emergency landing warns of heavy anxiety over overstretched goals or sudden shifts.', act: 'Pause overambitious commitments today and reinforce practical safety margins first.' },
       th: { label: 'เครื่องบินตก·ขัดข้อง·ลงจอดฉุกเฉิน', one: 'เครื่องบินตกหรือขัดข้องเตือนว่าเป้าหมายที่สูงเกินไปหรือความเปลี่ยนแปลงฉับพลันกำลังสร้างแรงกดดันหนัก', act: 'ชะลอแผนที่เร่งเกินกำลังและตรวจระบบความปลอดภัยของแผนงานก่อน' },
