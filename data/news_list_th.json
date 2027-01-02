@@ -1,5 +1,85 @@
 [
   {
+    "id": "hotnews_th_e511d56c",
+    "date": "2027-01-02",
+    "ts": 1798867393000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/02/news-p.v1.20270102.2aba19018ac24d719543b5c112a7e8ef_T1.png",
+    "title": "ต้นสังกัดยืนยัน พัคโบยอง และ กองมยอง กำลังคบหาดูใจกันอยู่",
+    "link": "https://www.koreaherald.com/article/10986246"
+  },
+  {
+    "id": "hotnews_th_71ca1e96",
+    "date": "2027-01-02",
+    "ts": 1798867367000,
+    "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102000951315_05_i_P2.jpg",
+    "title": "เกาหลีใต้เพิ่มมาตรการปกป้องคนเกาหลีในตะวันออกกลาง",
+    "link": "https://en.yna.co.kr/view/AEN20270102000951315"
+  },
+  {
+    "id": "hotnews_th_f7f86c93",
+    "date": "2027-01-02",
+    "ts": 1798866000000,
+    "image": "",
+    "title": "เหตุการณ์สำคัญในประวัติศาสตร์เกาหลีใต้ที่เกิดขึ้นในวันนี้",
+    "link": "https://en.yna.co.kr/view/AEN20270102001000315"
+  },
+  {
+    "id": "hotnews_th_086f4104",
+    "date": "2027-01-02",
+    "ts": 1798865451000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261105050446_44_e.jpg",
+    "title": "พรรคจินโบเรียกร้องให้ทบทวนการขยายพื้นที่ปฏิบัติการของหน่วยชองแฮ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206509"
+  },
+  {
+    "id": "hotnews_th_8b6927b2",
+    "date": "2027-01-02",
+    "ts": 1798864703000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202110/211004044045_6.jpg",
+    "title": "ศาลจีนประกาศให้บริษัทลูกหลักของ Evergrande ล้มละลาย",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206508"
+  },
+  {
+    "id": "hotnews_th_e85457f7",
+    "date": "2027-01-02",
+    "ts": 1798861814000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202602/260227101833_30_k.jpg",
+    "title": "พรรค PPP วิจารณ์ประธานาธิบดีอี นิ่งเฉยเรื่องถอดถอนประธานศาลสูงสุด",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206505"
+  },
+  {
+    "id": "hotnews_th_efa6d5e0",
+    "date": "2027-01-02",
+    "ts": 1798860614000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261202095145_96_k.jpg",
+    "title": "ทรัมป์มุ่งสร้างความสำเร็จเพื่อปี 2027 ที่ยิ่งใหญ่ที่สุดในประวัติศาสตร์สหรัฐฯ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206503"
+  },
+  {
+    "id": "hotnews_th_7ca6d8db",
+    "date": "2027-01-02",
+    "ts": 1798859504000,
+    "image": "https://img.yna.co.kr/photo/etc/af/2027/01/02/PAF20270102051301009_P2.jpg",
+    "title": "สสหรัฐฯ และอิสราเอลเปิดฉากโจมตีอิหร่านครั้งใหม่",
+    "link": "https://en.yna.co.kr/view/AEN20270102001151315"
+  },
+  {
+    "id": "hotnews_th_311c0a99",
+    "date": "2027-01-02",
+    "ts": 1798857201000,
+    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261230021104_45_k.jpg",
+    "title": "กองทัพอิหร่านยืนยันสหรัฐและอิสราเอลกลับมาโจมตีทางอากาศ",
+    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206501"
+  },
+  {
+    "id": "hotnews_th_a391e821",
+    "date": "2027-01-02",
+    "ts": 1798855492000,
+    "image": "https://wimg.heraldcorp.com/news/cms/2027/01/02/rcv.YNA.20261220.PYH2026122005540001300_T1.jpg",
+    "title": "ยอดผู้ชมโรงหนังเกาหลีใต้เดือนธันวาคมต่ำสุดในรอบ 5 ปี",
+    "link": "https://www.koreaherald.com/article/10986201"
+  },
+  {
     "id": "hotnews_th_2687fc64",
     "date": "2027-01-01",
     "ts": 1798800364000,
@@ -318,85 +398,5 @@
     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.1c0a1165b3b64925a6fe405373f35051_T1.png",
     "title": "อดีตดาวดัง MLB มาร์ก เทกเซรา เสนอตัวไกล่เกลี่ยข้อพิพาทแรงงาน",
     "link": "https://www.koreaherald.com/article/10985098"
-  },
-  {
-    "id": "hotnews_th_3699bb85",
-    "date": "2026-12-30",
-    "ts": 1798630372000,
-    "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P2.jpg",
-    "title": "คกก. สื่อเกาหลีใต้เพิกถอนสถานะผู้ถือหุ้นใหญ่ YTN ของ Eugene ENT",
-    "link": "https://en.yna.co.kr/view/AEN20261230008651315"
-  },
-  {
-    "id": "hotnews_th_2a624abd",
-    "date": "2026-12-30",
-    "ts": 1798626759000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.e83a6ff7bb1348d8857b17c2b9b2d065_T1.jpg",
-    "title": "กระทรวงยุติธรรมเกาหลีปรับปรุงเว็บไซต์ตรวจคนเข้าเมืองหลังข้อมูลรั่วไหล",
-    "link": "https://www.koreaherald.com/article/10984632"
-  },
-  {
-    "id": "hotnews_th_a05abb4f",
-    "date": "2026-12-30",
-    "ts": 1798624582000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202611/261110013146_47_k.jpg",
-    "title": "กระทรวงต่างประเทศแจงขยายพื้นที่หน่วยชองแฮไม่ใช่ร่วมสงคราม",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206477"
-  },
-  {
-    "id": "hotnews_th_8d01e48a",
-    "date": "2026-12-30",
-    "ts": 1798623113000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230008400320_01_i_P2.jpg",
-    "title": "Samsung SDI เตรียมซื้อหุ้นทั้งหมดในโรงงานแบตเตอรี่ที่สหรัฐฯ",
-    "link": "https://en.yna.co.kr/view/AEN20261230008400320"
-  },
-  {
-    "id": "hotnews_th_e41243cb",
-    "date": "2026-12-30",
-    "ts": 1798622076000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261218024855_50_k.jpg",
-    "title": "เกาหลีใต้เตรียมเผชิญสภาพอากาศหนาวจัดในวันส่งท้ายปีเก่า",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206475"
-  },
-  {
-    "id": "hotnews_th_f5aee236",
-    "date": "2026-12-30",
-    "ts": 1798620829000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202512/251220050838_25_k.jpg",
-    "title": "รัฐบาลประกาศนโยบายตรวจคนเข้าเมืองใหม่ให้นักศึกษาต่างชาติอยู่ต่อ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206474"
-  },
-  {
-    "id": "hotnews_th_887e10b4",
-    "date": "2026-12-30",
-    "ts": 1798619581000,
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-a.v1.20261230.f2b46a08adc6471293dc9315cb8e7b18_T1.png",
-    "title": "เกาหลีใต้เปิดตัวหนังต่อต้านยาเสพติดรูปแบบอินเทอร์แอกทีฟ",
-    "link": "https://www.koreaherald.com/article/10984556"
-  },
-  {
-    "id": "hotnews_th_7bdd1052",
-    "date": "2026-12-30",
-    "ts": 1798617687000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230006900315_01_i_P2.jpg",
-    "title": "เกาหลีเตรียมปรับนโยบายวีซ่า ดึงดูดนักศึกษาต่างชาติเข้าทำงาน",
-    "link": "https://en.yna.co.kr/view/AEN20261230006900315"
-  },
-  {
-    "id": "hotnews_th_026a28d9",
-    "date": "2026-12-30",
-    "ts": 1798617649000,
-    "image": "https://worldimg.kbs.co.kr/src/images/news/202612/261230033514_35_k.jpg",
-    "title": "ประธานาธิบดี Lee เสนอชื่ออัยการสูงสุดรักษาการ",
-    "link": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206472"
-  },
-  {
-    "id": "hotnews_th_c8bb89f2",
-    "date": "2026-12-30",
-    "ts": 1798616205000,
-    "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/30/AEN20261230005152320_03_i_P2.jpg",
-    "title": "หุ้นเกาหลีร่วงกว่า 1% วันสุดท้ายของปีจากชิปและคิวบา",
-    "link": "https://en.yna.co.kr/view/AEN20261230005152320"
   }
 ]
